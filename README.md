@@ -29,6 +29,9 @@ A complete, position-by-position plan for taking a high school player to college
 | `10-calculator-and-honest-odds.md` | The calculator, week-by-week ranges, and why 75-95% comes from offers, not a plan |
 | `11-camps-and-resources.md` | Camp types, whether camps are worth the money, what to spend on instead, exact camp timing |
 | `12-what-makes-a-good-player.md` | Every piece of being a good player at each position, with a 1-5 rating tracker (`trackers/skills.csv`) |
+| `13-coaches-guide.md` | Coaches: coverage map for items 1-15, load management, film audit, vouching, tier placement, core-course audit, outreach template, staff time-saver |
+| `14-players-guide.md` | Players: items 16-30, laser vs hand timing, tape, camp day, self-film grading, supplements, profile, visit questions |
+| `15-parents-guide.md` | Parents: items 31-40, roles, budget, aid, offer types, home habits, eligibility checklist, red flags |
 | `calculator/index.html` | **D1 probability calculator** (open in a browser; works offline) |
 | `ROADMAP.md` + `roadmap/<POS>.md` | **Start here for execution:** week-by-week checklists, test-week scorecards and pace targets for all 11 positions |
 | `site/` | The roadmap as an interactive web page (`index.html` + `roadmap-data.json`; rebuild data with `node tools/build_site_data.js`) |
