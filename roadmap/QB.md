@@ -47,46 +47,253 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
 
 - [ ] **Wk 1 · Aug 3** · pace: Velo 48 · 40 5.00
   - [ ] Map 4-yr NCAA core courses with counselor
-- [ ] **Wks 2-15 · Aug 10 to Nov 9** · steady training weeks · pace: Velo 48 · 40 5.00 → Velo 49 · 40 4.99
+  - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Map 4-yr NCAA core courses with counselor: confirm done and note the date
+- [ ] **Wk 2 · Aug 10** · pace: Velo 48 · 40 5.00
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 3 · Aug 17** · pace: Velo 48 · 40 5.00
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 4 · Aug 24** · pace: Velo 48 · 40 5.00
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 5 · Aug 31** · pace: Velo 48 · 40 5.00
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 6 · Sep 7** · pace: Velo 48 · 40 5.00
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 7 · Sep 14** · pace: Velo 48 · 40 5.00
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 8 · Sep 21** · pace: Velo 48 · 40 4.99
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 9 · Sep 28** · pace: Velo 48 · 40 4.99
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 10 · Oct 5** · pace: Velo 49 · 40 4.99
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 11 · Oct 12** · pace: Velo 49 · 40 4.99
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 12 · Oct 19** · pace: Velo 49 · 40 4.99
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 13 · Oct 26** · pace: Velo 49 · 40 4.99
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 14 · Nov 2** · pace: Velo 49 · 40 4.99
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+- [ ] **Wk 15 · Nov 9** · pace: Velo 49 · 40 4.99
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
 - [ ] **Wk 16 · Nov 16** · pace: Velo 49 · 40 4.99
   - [ ] Season highlight + 2 full games ready
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Milestone check: Season highlight + 2 full games ready: confirm done and note the date
 
 ### Grade 9 · Base block (mobility, tempo, technique) · weeks 17-26
 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
-- [ ] **Wks 17-19 · Nov 23 to Dec 7** · steady training weeks · pace: Velo 49 · 40 4.99 → Velo 49 · 40 4.98
+- [ ] **Wk 17 · Nov 23** · pace: Velo 49 · 40 4.99
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 18 · Nov 30** · pace: Velo 49 · 40 4.99
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+- [ ] **Wk 19 · Dec 7** · pace: Velo 49 · 40 4.98
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Velo 49 · 40 4.98
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
-- [ ] **Wks 21-24 · Dec 21 to Jan 11** · steady training weeks · pace: Velo 49 · 40 4.98
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
+- [ ] **Wk 21 · Dec 21** · pace: Velo 49 · 40 4.98
+  - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+- [ ] **Wk 22 · Dec 28** · pace: Velo 49 · 40 4.98
+  - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+- [ ] **Wk 23 · Jan 4** · pace: Velo 49 · 40 4.98
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 24 · Jan 11** · pace: Velo 49 · 40 4.98
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Velo 49 · 40 4.98
-- [ ] **Wk 26 · Jan 25** · steady training week · pace: Velo 49 · 40 4.98
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+- [ ] **Wk 26 · Jan 25** · pace: Velo 49 · 40 4.98
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
 
 ### Grade 9 · Build block (strength + speed) · weeks 27-44
 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
-- [ ] **Wks 27-29 · Feb 1 to Feb 15** · steady training weeks · pace: Velo 49 · 40 4.97
+- [ ] **Wk 27 · Feb 1** · pace: Velo 49 · 40 4.97
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 28 · Feb 8** · pace: Velo 49 · 40 4.97
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+- [ ] **Wk 29 · Feb 15** · pace: Velo 49 · 40 4.97
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Velo 49 · 40 4.97
-- [ ] **Wks 31-34 · Mar 1 to Mar 22** · steady training weeks · pace: Velo 49 · 40 4.96 → Velo 50 · 40 4.96
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+- [ ] **Wk 31 · Mar 1** · pace: Velo 49 · 40 4.96
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 32 · Mar 8** · pace: Velo 50 · 40 4.96
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+- [ ] **Wk 33 · Mar 15** · pace: Velo 50 · 40 4.96
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 34 · Mar 22** · pace: Velo 50 · 40 4.96
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Velo 50 · 40 4.95
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Velo 50 · 40 4.95
   - [ ] TEST: full battery
-- [ ] **Wks 37-39 · Apr 12 to Apr 26** · steady training weeks · pace: Velo 50 · 40 4.95 → Velo 50 · 40 4.94
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
+- [ ] **Wk 37 · Apr 12** · pace: Velo 50 · 40 4.95
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+- [ ] **Wk 38 · Apr 19** · pace: Velo 50 · 40 4.94
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+- [ ] **Wk 39 · Apr 26** · pace: Velo 50 · 40 4.94
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Velo 50 · 40 4.94
-- [ ] **Wks 41-44 · May 10 to May 31** · steady training weeks · pace: Velo 50 · 40 4.94 → Velo 51 · 40 4.93
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+- [ ] **Wk 41 · May 10** · pace: Velo 50 · 40 4.94
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 42 · May 17** · pace: Velo 50 · 40 4.93
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+- [ ] **Wk 43 · May 24** · pace: Velo 51 · 40 4.93
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+- [ ] **Wk 44 · May 31** · pace: Velo 51 · 40 4.93
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
 
 ### Grade 9 · Peak block (camps, testing) · weeks 45-52
 
 **Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Velo 51 · 40 4.93
-- [ ] **Wk 46 · Jun 14** · steady training week · pace: Velo 51 · 40 4.92
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+- [ ] **Wk 46 · Jun 14** · pace: Velo 51 · 40 4.92
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Velo 51 · 40 4.92
   - [ ] TEST: pre-camp numbers, post verified results
-- [ ] **Wks 48-49 · Jun 28 to Jul 5** · steady training weeks · pace: Velo 51 · 40 4.92
+  - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
+- [ ] **Wk 48 · Jun 28** · pace: Velo 51 · 40 4.92
+  - *Look for:* Technique holding up late in the day when tired
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+- [ ] **Wk 49 · Jul 5** · pace: Velo 51 · 40 4.92
+  - *Look for:* Verified numbers recorded and added to the profile (75)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Velo 51 · 40 4.92
-- [ ] **Wks 51-52 · Jul 19 to Jul 26** · steady training weeks · pace: Velo 51 · 40 4.91
+  - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+- [ ] **Wk 51 · Jul 19** · pace: Velo 51 · 40 4.91
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+- [ ] **Wk 52 · Jul 26** · pace: Velo 51 · 40 4.91
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
 
 <details><summary>Full data: grade 9, all 52 weeks, every column from <code>weekly/QB.csv</code></summary>
 
@@ -175,63 +382,321 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
 
 - [ ] **Wk 1 · Aug 3** · pace: Velo 51 · 40 4.91
   - [ ] Update Hudl bio + title card; confirm cores on pace
-- [ ] **Wks 2-3 · Aug 10 to Aug 17** · steady training weeks · pace: Velo 51 · 40 4.91
+  - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Milestone check: Update Hudl bio + title card; confirm cores on pace: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 2 · Aug 10** · pace: Velo 51 · 40 4.91
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 3 · Aug 17** · pace: Velo 51 · 40 4.91
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 4 · Aug 24** · pace: Velo 51 · 40 4.91
   - [ ] Eligibility Center: check task list / NCAA ID
-- [ ] **Wks 5-9 · Aug 31 to Sep 28** · steady training weeks · pace: Velo 51 · 40 4.91 → Velo 51 · 40 4.90
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Eligibility Center: check task list / NCAA ID: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 5 · Aug 31** · pace: Velo 51 · 40 4.91
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 6 · Sep 7** · pace: Velo 51 · 40 4.91
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 7 · Sep 14** · pace: Velo 51 · 40 4.91
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 8 · Sep 21** · pace: Velo 51 · 40 4.90
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 9 · Sep 28** · pace: Velo 51 · 40 4.90
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 10 · Oct 5** · pace: Velo 51 · 40 4.90
   - [ ] Mid-season cutup after 3-4 games
-- [ ] **Wks 11-15 · Oct 12 to Nov 9** · steady training weeks · pace: Velo 51 · 40 4.90 → Velo 52 · 40 4.90
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Mid-season cutup after 3-4 games: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 11 · Oct 12** · pace: Velo 51 · 40 4.90
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 12 · Oct 19** · pace: Velo 51 · 40 4.90
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 13 · Oct 26** · pace: Velo 51 · 40 4.90
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 14 · Nov 2** · pace: Velo 52 · 40 4.90
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 15 · Nov 9** · pace: Velo 52 · 40 4.90
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 16 · Nov 16** · pace: Velo 52 · 40 4.90
   - [ ] Season highlight + 2 full games ready
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Season highlight + 2 full games ready: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 
 ### Grade 10 · Base block (mobility, tempo, technique) · weeks 17-26
 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
-- [ ] **Wks 17-18 · Nov 23 to Nov 30** · steady training weeks · pace: Velo 52 · 40 4.90
+- [ ] **Wk 17 · Nov 23** · pace: Velo 52 · 40 4.90
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 18 · Nov 30** · pace: Velo 52 · 40 4.90
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 19 · Dec 7** · pace: Velo 52 · 40 4.89
   - [ ] Send full-season tape to full target list
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* Milestone check: Send full-season tape to full target list: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Velo 52 · 40 4.89
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
-- [ ] **Wks 21-22 · Dec 21 to Dec 28** · steady training weeks · pace: Velo 52 · 40 4.89
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 21 · Dec 21** · pace: Velo 52 · 40 4.89
+  - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 22 · Dec 28** · pace: Velo 52 · 40 4.89
+  - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus
 - [ ] **Wk 23 · Jan 4** · pace: Velo 52 · 40 4.89
   - [ ] 4-6 week follow-up with new fact
-- [ ] **Wk 24 · Jan 11** · steady training week · pace: Velo 52 · 40 4.89
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Milestone check: 4-6 week follow-up with new fact: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 24 · Jan 11** · pace: Velo 52 · 40 4.89
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus, then contact period: coaches can visit schools
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Velo 52 · 40 4.89
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 26 · Jan 25** · pace: Velo 52 · 40 4.89
   - [ ] Junior days / unofficial visits (check calendar)
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Milestone check: Junior days / unofficial visits (check calendar): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 
 ### Grade 10 · Build block (strength + speed) · weeks 27-44
 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
-- [ ] **Wks 27-29 · Feb 1 to Feb 15** · steady training weeks · pace: Velo 52 · 40 4.88
+- [ ] **Wk 27 · Feb 1** · pace: Velo 52 · 40 4.88
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 28 · Feb 8** · pace: Velo 52 · 40 4.88
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 29 · Feb 15** · pace: Velo 52 · 40 4.88
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Velo 52 · 40 4.88
   - [ ] Spring evaluation: coach gives head coach your one-pager
-- [ ] **Wks 31-34 · Mar 1 to Mar 22** · steady training weeks · pace: Velo 52 · 40 4.87 → Velo 53 · 40 4.87
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Milestone check: Spring evaluation: coach gives head coach your one-pager: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 31 · Mar 1** · pace: Velo 52 · 40 4.87
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 32 · Mar 8** · pace: Velo 52 · 40 4.87
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 33 · Mar 15** · pace: Velo 53 · 40 4.87
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 34 · Mar 22** · pace: Velo 53 · 40 4.87
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Velo 53 · 40 4.86
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Velo 53 · 40 4.86
   - [ ] TEST: full battery
-- [ ] **Wk 37 · Apr 12** · steady training week · pace: Velo 53 · 40 4.86
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 37 · Apr 12** · pace: Velo 53 · 40 4.86
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 38 · Apr 19** · pace: Velo 53 · 40 4.85
   - [ ] Register/plan summer camps (target + foundation staffs)
-- [ ] **Wk 39 · Apr 26** · steady training week · pace: Velo 53 · 40 4.85
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Milestone check: Register/plan summer camps (target + foundation staffs): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 39 · Apr 26** · pace: Velo 53 · 40 4.85
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Velo 53 · 40 4.85
-- [ ] **Wks 41-44 · May 10 to May 31** · steady training weeks · pace: Velo 53 · 40 4.85 → Velo 53 · 40 4.84
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 41 · May 10** · pace: Velo 53 · 40 4.85
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 42 · May 17** · pace: Velo 53 · 40 4.84
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 43 · May 24** · pace: Velo 53 · 40 4.84
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 44 · May 31** · pace: Velo 53 · 40 4.84
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus (camps and visits)
 
 ### Grade 10 · Peak block (camps, testing) · weeks 45-52
 
 **Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Velo 54 · 40 4.84
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 46 · Jun 14** · pace: Velo 54 · 40 4.83
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* Milestone check: CAMP WINDOW: on-campus camps; thank-you within 24 h: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Velo 54 · 40 4.83
   - [ ] TEST: pre-camp numbers, post verified results
-- [ ] **Wks 48-49 · Jun 28 to Jul 5** · steady training weeks · pace: Velo 54 · 40 4.83
+  - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
+- [ ] **Wk 48 · Jun 28** · pace: Velo 54 · 40 4.83
+  - *Look for:* Technique holding up late in the day when tired
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 49 · Jul 5** · pace: Velo 54 · 40 4.83
+  - *Look for:* Verified numbers recorded and added to the profile (75)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Velo 54 · 40 4.83
-- [ ] **Wks 51-52 · Jul 19 to Jul 26** · steady training weeks · pace: Velo 54 · 40 4.82
+  - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 51 · Jul 19** · pace: Velo 54 · 40 4.82
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 52 · Jul 26** · pace: Velo 54 · 40 4.82
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 
 <details><summary>Full data: grade 10, all 52 weeks, every column from <code>weekly/QB.csv</code></summary>
 
@@ -320,50 +785,267 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
 
 - [ ] **Wk 1 · Aug 3** · pace: Velo 54 · 40 4.82
   - [ ] Update Hudl bio + title card; confirm cores on pace
-- [ ] **Wks 2-3 · Aug 10 to Aug 17** · steady training weeks · pace: Velo 54 · 40 4.82
+  - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Update Hudl bio + title card; confirm cores on pace: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 2 · Aug 10** · pace: Velo 54 · 40 4.82
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 3 · Aug 17** · pace: Velo 54 · 40 4.82
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 4 · Aug 24** · pace: Velo 54 · 40 4.82
   - [ ] Eligibility Center: check task list / NCAA ID
-- [ ] **Wks 5-9 · Aug 31 to Sep 28** · steady training weeks · pace: Velo 54 · 40 4.82
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Milestone check: Eligibility Center: check task list / NCAA ID: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 5 · Aug 31** · pace: Velo 54 · 40 4.82
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 6 · Sep 7** · pace: Velo 54 · 40 4.82
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 7 · Sep 14** · pace: Velo 54 · 40 4.82
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 8 · Sep 21** · pace: Velo 54 · 40 4.82
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 9 · Sep 28** · pace: Velo 54 · 40 4.82
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 10 · Oct 5** · pace: Velo 54 · 40 4.81
   - [ ] Mid-season cutup after 3-4 games
-- [ ] **Wks 11-15 · Oct 12 to Nov 9** · steady training weeks · pace: Velo 54 · 40 4.81
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Milestone check: Mid-season cutup after 3-4 games: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 11 · Oct 12** · pace: Velo 54 · 40 4.81
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 12 · Oct 19** · pace: Velo 54 · 40 4.81
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 13 · Oct 26** · pace: Velo 54 · 40 4.81
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 14 · Nov 2** · pace: Velo 54 · 40 4.81
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 15 · Nov 9** · pace: Velo 54 · 40 4.81
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 16 · Nov 16** · pace: Velo 54 · 40 4.81
   - [ ] Season highlight + 2 full games ready
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Milestone check: Season highlight + 2 full games ready: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 
 ### Grade 11 · Base block (mobility, tempo, technique) · weeks 17-26
 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
-- [ ] **Wks 17-18 · Nov 23 to Nov 30** · steady training weeks · pace: Velo 54 · 40 4.81
+- [ ] **Wk 17 · Nov 23** · pace: Velo 54 · 40 4.81
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 18 · Nov 30** · pace: Velo 54 · 40 4.81
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 19 · Dec 7** · pace: Velo 54 · 40 4.81
   - [ ] Send full-season tape to full target list
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* Milestone check: Send full-season tape to full target list: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Velo 54 · 40 4.81
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
-- [ ] **Wks 21-22 · Dec 21 to Dec 28** · steady training weeks · pace: Velo 54 · 40 4.81
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 21 · Dec 21** · pace: Velo 54 · 40 4.81
+  - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 22 · Dec 28** · pace: Velo 54 · 40 4.81
+  - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus
 - [ ] **Wk 23 · Jan 4** · pace: Velo 55 · 40 4.81
   - [ ] 4-6 week follow-up with new fact
-- [ ] **Wk 24 · Jan 11** · steady training week · pace: Velo 55 · 40 4.80
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Milestone check: 4-6 week follow-up with new fact: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 24 · Jan 11** · pace: Velo 55 · 40 4.80
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus, then contact period: coaches can visit schools
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Velo 55 · 40 4.80
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 26 · Jan 25** · pace: Velo 55 · 40 4.80
   - [ ] Junior days / unofficial visits (check calendar)
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Milestone check: Junior days / unofficial visits (check calendar): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 
 ### Grade 11 · Build block (strength + speed) · weeks 27-44
 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
-- [ ] **Wks 27-29 · Feb 1 to Feb 15** · steady training weeks · pace: Velo 55 · 40 4.80
+- [ ] **Wk 27 · Feb 1** · pace: Velo 55 · 40 4.80
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 28 · Feb 8** · pace: Velo 55 · 40 4.80
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 29 · Feb 15** · pace: Velo 55 · 40 4.80
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Velo 55 · 40 4.79
   - [ ] Spring evaluation: coach gives head coach your one-pager
-- [ ] **Wks 31-34 · Mar 1 to Mar 22** · steady training weeks · pace: Velo 55 · 40 4.79
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Milestone check: Spring evaluation: coach gives head coach your one-pager: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 31 · Mar 1** · pace: Velo 55 · 40 4.79
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 32 · Mar 8** · pace: Velo 55 · 40 4.79
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 33 · Mar 15** · pace: Velo 55 · 40 4.79
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 34 · Mar 22** · pace: Velo 55 · 40 4.79
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Velo 55 · 40 4.78
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Velo 55 · 40 4.78
   - [ ] TEST: full battery
-- [ ] **Wk 37 · Apr 12** · steady training week · pace: Velo 55 · 40 4.78
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 37 · Apr 12** · pace: Velo 55 · 40 4.78
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 38 · Apr 19** · pace: Velo 55 · 40 4.78
   - [ ] Register/plan summer camps (target + foundation staffs)
-- [ ] **Wk 39 · Apr 26** · steady training week · pace: Velo 55 · 40 4.77
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Milestone check: Register/plan summer camps (target + foundation staffs): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 39 · Apr 26** · pace: Velo 55 · 40 4.77
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Velo 56 · 40 4.77
-- [ ] **Wks 41-44 · May 10 to May 31** · steady training weeks · pace: Velo 56 · 40 4.77 → Velo 56 · 40 4.76
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 41 · May 10** · pace: Velo 56 · 40 4.77
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 42 · May 17** · pace: Velo 56 · 40 4.77
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 43 · May 24** · pace: Velo 56 · 40 4.77
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 44 · May 31** · pace: Velo 56 · 40 4.76
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus (camps and visits)
 
 ### Grade 11 · Peak block (camps, testing) · weeks 45-52
 
@@ -371,13 +1053,55 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Velo 56 · 40 4.76
   - [ ] Deload week before camp run
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Milestone check: Deload week before camp run: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 46 · Jun 14** · pace: Velo 56 · 40 4.76
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* Milestone check: CAMP WINDOW: on-campus camps; thank-you within 24 h: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Velo 56 · 40 4.76
   - [ ] TEST: pre-camp numbers, post verified results
-- [ ] **Wks 48-49 · Jun 28 to Jul 5** · steady training weeks · pace: Velo 56 · 40 4.76
+  - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
+- [ ] **Wk 48 · Jun 28** · pace: Velo 56 · 40 4.76
+  - *Look for:* Technique holding up late in the day when tired
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 49 · Jul 5** · pace: Velo 56 · 40 4.76
+  - *Look for:* Verified numbers recorded and added to the profile (75)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Velo 56 · 40 4.75
-- [ ] **Wks 51-52 · Jul 19 to Jul 26** · steady training weeks · pace: Velo 56 · 40 4.75
+  - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 51 · Jul 19** · pace: Velo 56 · 40 4.75
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 52 · Jul 26** · pace: Velo 56 · 40 4.75
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 
 <details><summary>Full data: grade 11, all 52 weeks, every column from <code>weekly/QB.csv</code></summary>
 
@@ -466,52 +1190,269 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
 
 - [ ] **Wk 1 · Aug 3** · pace: Velo 56 · 40 4.75
   - [ ] Update Hudl bio + title card; confirm cores on pace
-- [ ] **Wks 2-3 · Aug 10 to Aug 17** · steady training weeks · pace: Velo 56 · 40 4.75
+  - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Milestone check: Update Hudl bio + title card; confirm cores on pace: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 2 · Aug 10** · pace: Velo 56 · 40 4.75
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 3 · Aug 17** · pace: Velo 56 · 40 4.75
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 4 · Aug 24** · pace: Velo 56 · 40 4.75
   - [ ] Eligibility Center: check task list / NCAA ID
-- [ ] **Wks 5-9 · Aug 31 to Sep 28** · steady training weeks · pace: Velo 56 · 40 4.75
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Eligibility Center: check task list / NCAA ID: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 5 · Aug 31** · pace: Velo 56 · 40 4.75
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 6 · Sep 7** · pace: Velo 56 · 40 4.75
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 7 · Sep 14** · pace: Velo 56 · 40 4.75
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 8 · Sep 21** · pace: Velo 56 · 40 4.75
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 9 · Sep 28** · pace: Velo 56 · 40 4.75
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 10 · Oct 5** · pace: Velo 56 · 40 4.75
   - [ ] Mid-season cutup after 3-4 games
-- [ ] **Wks 11-15 · Oct 12 to Nov 9** · steady training weeks · pace: Velo 56 · 40 4.75
+  - *Look for:* Discipline: few penalties, no false starts or late hits (53)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Mid-season cutup after 3-4 games: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 11 · Oct 12** · pace: Velo 56 · 40 4.75
+  - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 12 · Oct 19** · pace: Velo 56 · 40 4.75
+  - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 13 · Oct 26** · pace: Velo 56 · 40 4.75
+  - *Look for:* Body language on the sideline and after mistakes (134, 144)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 14 · Nov 2** · pace: Velo 56 · 40 4.75
+  - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
+- [ ] **Wk 15 · Nov 9** · pace: Velo 56 · 40 4.75
+  - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 16 · Nov 16** · pace: Velo 56 · 40 4.75
   - [ ] Season highlight + 2 full games ready
+  - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Milestone check: Season highlight + 2 full games ready: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 
 ### Grade 12 · Base block (mobility, tempo, technique) · weeks 17-26
 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
-- [ ] **Wk 17 · Nov 23** · steady training week · pace: Velo 56 · 40 4.75
+- [ ] **Wk 17 · Nov 23** · pace: Velo 56 · 40 4.75
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 18 · Nov 30** · pace: Velo 56 · 40 4.75
   - [ ] Early signing window (Dec 2-4 in 2026-27): decisions per 06 T3/T12
-- [ ] **Wk 19 · Dec 7** · steady training week · pace: Velo 56 · 40 4.75
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Milestone check: Early signing window (Dec 2-4 in 2026-27): decisions per 06 T3/T12: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 19 · Dec 7** · pace: Velo 56 · 40 4.75
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Velo 56 · 40 4.75
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
-- [ ] **Wks 21-22 · Dec 21 to Dec 28** · steady training weeks · pace: Velo 56 · 40 4.75
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 21 · Dec 21** · pace: Velo 56 · 40 4.75
+  - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 22 · Dec 28** · pace: Velo 56 · 40 4.75
+  - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus
 - [ ] **Wk 23 · Jan 4** · pace: Velo 56 · 40 4.75
   - [ ] 4-6 week follow-up with new fact
-- [ ] **Wk 24 · Jan 11** · steady training week · pace: Velo 56 · 40 4.75
+  - *Look for:* Mobility done daily: ankles, hips, upper back (8)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Milestone check: 4-6 week follow-up with new fact: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 24 · Jan 11** · pace: Velo 56 · 40 4.75
+  - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus, then contact period: coaches can visit schools
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Velo 56 · 40 4.75
+  - *Look for:* Lifting with clean form and tempo, no ego loads (19)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 26 · Jan 25** · pace: Velo 56 · 40 4.75
   - [ ] Junior days / unofficial visits (check calendar)
+  - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Milestone check: Junior days / unofficial visits (check calendar): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 
 ### Grade 12 · Build block (strength + speed) · weeks 27-44
 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
-- [ ] **Wks 27-29 · Feb 1 to Feb 15** · steady training weeks · pace: Velo 56 · 40 4.75 → Velo 56 · 40 4.74
+- [ ] **Wk 27 · Feb 1** · pace: Velo 56 · 40 4.75
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 28 · Feb 8** · pace: Velo 56 · 40 4.74
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 29 · Feb 15** · pace: Velo 56 · 40 4.74
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Velo 56 · 40 4.74
   - [ ] Spring evaluation: coach gives head coach your one-pager
-- [ ] **Wks 31-34 · Mar 1 to Mar 22** · steady training weeks · pace: Velo 57 · 40 4.74
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Milestone check: Spring evaluation: coach gives head coach your one-pager: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 31 · Mar 1** · pace: Velo 57 · 40 4.74
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 32 · Mar 8** · pace: Velo 57 · 40 4.74
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 33 · Mar 15** · pace: Velo 57 · 40 4.74
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
+- [ ] **Wk 34 · Mar 22** · pace: Velo 57 · 40 4.74
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Velo 57 · 40 4.74
   - [ ] Request final athletics certification (opens Apr 1)
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* Milestone check: Request final athletics certification (opens Apr 1): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Velo 57 · 40 4.74
   - [ ] TEST: full battery
-- [ ] **Wk 37 · Apr 12** · steady training week · pace: Velo 57 · 40 4.74
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 37 · Apr 12** · pace: Velo 57 · 40 4.74
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 38 · Apr 19** · pace: Velo 57 · 40 4.74
   - [ ] Register/plan summer camps (target + foundation staffs)
-- [ ] **Wk 39 · Apr 26** · steady training week · pace: Velo 57 · 40 4.74
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Milestone check: Register/plan summer camps (target + foundation staffs): confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 39 · Apr 26** · pace: Velo 57 · 40 4.74
+  - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Velo 57 · 40 4.74
-- [ ] **Wks 41-44 · May 10 to May 31** · steady training weeks · pace: Velo 57 · 40 4.74
+  - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 41 · May 10** · pace: Velo 57 · 40 4.74
+  - *Look for:* Single-leg strength and quality of change of direction (7, 20)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 42 · May 17** · pace: Velo 57 · 40 4.74
+  - *Look for:* Track-season results, if they run, logged as verified data (4)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
+- [ ] **Wk 43 · May 24** · pace: Velo 57 · 40 4.74
+  - *Look for:* Protein and water on practice days (137, 139, 140)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Throwing volume tracked and arm-care done before and after (10)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 44 · May 31** · pace: Velo 57 · 40 4.74
+  - *Look for:* Deload weeks honoured instead of skipped (21)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Ankle and knee stability when scrambling
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus (camps and visits)
 
 ### Grade 12 · Peak block (camps, testing) · weeks 45-52
 
@@ -519,14 +1460,57 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Velo 57 · 40 4.73
   - [ ] Deload week before camp run
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Milestone check: Deload week before camp run: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 46 · Jun 14** · pace: Velo 57 · 40 4.73
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Test week is next: steady sleep and water, no new heavy loads
+  - *Look for:* Milestone check: CAMP WINDOW: on-campus camps; thank-you within 24 h: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Velo 57 · 40 4.73
   - [ ] TEST: pre-camp numbers, post verified results
-- [ ] **Wks 48-49 · Jun 28 to Jul 5** · steady training weeks · pace: Velo 57 · 40 4.73
+  - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
+  - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
+- [ ] **Wk 48 · Jun 28** · pace: Velo 57 · 40 4.73
+  - *Look for:* Technique holding up late in the day when tired
+  - *Look for:* Footwork before arm: balanced base on every drop (34)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Test results from last week reviewed and the next block adjusted
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 49 · Jul 5** · pace: Velo 57 · 40 4.73
+  - *Look for:* Verified numbers recorded and added to the profile (75)
+  - *Look for:* Eyes on the key defender, not staring down the target (35)
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Velo 57 · 40 4.73
   - [ ] Final transcript; arrive early; strength block
-- [ ] **Wks 51-52 · Jul 19 to Jul 26** · steady training weeks · pace: Velo 57 · 40 4.73
+  - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
+  - *Look for:* Ball security in the pocket (44)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
+  - *Look for:* Milestone check: Final transcript; arrive early; strength block: confirm done and note the date
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 51 · Jul 19** · pace: Velo 57 · 40 4.73
+  - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
+  - *Look for:* Throws on the move and off-platform
+  - *Look for:* Accuracy at short, middle and deep levels under pressure
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
+- [ ] **Wk 52 · Jul 26** · pace: Velo 57 · 40 4.73
+  - *Look for:* Front of the line every rep at camps (118)
+  - *Look for:* Pre-snap read of front, coverage and hot routes (49)
+  - *Look for:* Leadership of the huddle and sideline (59)
+  - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 
 <details><summary>Full data: grade 12, all 52 weeks, every column from <code>weekly/QB.csv</code></summary>
 

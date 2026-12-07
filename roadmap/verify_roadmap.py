@@ -9,7 +9,9 @@ Checks per position:
   5. Scorecard: every test-week metric row carries the CSV floor/p25/target/p75/stretch/p4/peer values.
 Exit code 1 on any failure.
 """
-import csv, glob, os, re, sys
+import csv, glob, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+SITE = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'site', 'roadmap-data.json')))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 fails = []
@@ -75,14 +77,18 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             j = idx + 1
             while j < len(lines) and lines[j].startswith('  - [ ] '):
                 subs.append(lines[j][len('  - [ ] '):]); j += 1
-            items[a] = (line, subs, b)
+            looks = []
+            while j < len(lines) and lines[j].startswith('  - '):
+                if lines[j].startswith('  - *Look for:* '): looks.append(lines[j][len('  - *Look for:* '):])
+                j += 1
+            items[a] = (line, subs, b, looks)
         if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
         # 3/4. flags + actions
         for r in grows:
             w = int(r['week'])
             if r['test_week'] or r['deload'] or r['action']:
                 if w not in items or items[w][2] != w: fail(f'{pos} g{grade} wk{w}: flagged week not on its own line'); continue
-                line, subs, _ = items[w]
+                line, subs, _, _l = items[w]
                 if bool(r['test_week']) != ('TEST' in line): fail(f'{pos} g{grade} wk{w}: TEST flag mismatch')
                 if bool(r['deload']) != ('DELOAD' in line): fail(f'{pos} g{grade} wk{w}: DELOAD flag mismatch')
                 want = r['action'].split(' | ') if r['action'] else []
@@ -90,6 +96,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             else:
                 if any(a <= w <= v[2] and (v[2] > a) for a, v in items.items()) is False and w not in items:
                     fail(f'{pos} g{grade} wk{w}: plain week not in a run')
+        # 4b. look-for bullets match site/roadmap-data.json
+        site_rows = [x for x in SITE['pos'][pos]['rows'] if x[0] == grade]
+        for x in site_rows:
+            w = x[1]
+            if w not in items or items[w][2] != w: fail(f'{pos} g{grade} wk{w}: week not on its own line'); continue
+            if items[w][3] != x[-1] or not x[-1]: fail(f'{pos} g{grade} wk{w}: look-for bullets differ from site data')
         # 5. scorecard
         for r in [x for x in grows if x['test_week']]:
             metric_ids = sorted({c.split('_')[0] for c in header if c.endswith('_age_peer_avg')})

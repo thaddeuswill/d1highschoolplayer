@@ -3,6 +3,7 @@
 // Run: node tools/build_roadmap.js   then verify: python3 roadmap/verify_roadmap.py
 const fs = require('fs'), path = require('path');
 const M = require('../calculator/model.js');
+const { lookFor } = require('./lookfor.js');
 const root = path.join(__dirname, '..');
 fs.mkdirSync(path.join(root, 'roadmap'), { recursive: true });
 
@@ -57,23 +58,12 @@ POS.forEach((pos) => {
     phases.forEach((ph) => {
       const w0 = g(ph.rows[0], 'week'), w1 = g(ph.rows[ph.rows.length - 1], 'week');
       md += `### Grade ${grade} · ${ph.name} · weeks ${w0}-${w1}\n\n**Focus:** ${guideFor(ph.name)}\n\n`;
-      let run = [];
-      const flush = () => {
-        if (!run.length) return;
-        const a = run[0], b = run[run.length - 1];
-        md += run.length === 1
-          ? `- [ ] **Wk ${g(a, 'week')} · ${dlabel(g(a, 'week_of'))}** · steady training week · pace: ${pace(a)}\n`
-          : `- [ ] **Wks ${g(a, 'week')}-${g(b, 'week')} · ${dlabel(g(a, 'week_of'))} to ${dlabel(g(b, 'week_of'))}** · steady training weeks · pace: ${pace(a) === pace(b) ? pace(a) : pace(a) + ' → ' + pace(b)}\n`;
-        run = [];
-      };
       ph.rows.forEach((r) => {
         const tags = [g(r, 'test_week') ? 'TEST' : '', g(r, 'deload') ? 'DELOAD' : ''].filter(Boolean);
-        if (!tags.length && !g(r, 'action')) { run.push(r); return; }
-        flush();
         md += `- [ ] **Wk ${g(r, 'week')} · ${dlabel(g(r, 'week_of'))}**${tags.length ? ' · [' + tags.join(' + ') + ']' : ''} · pace: ${pace(r)}\n`;
         if (g(r, 'action')) g(r, 'action').split(' | ').forEach((a) => { md += `  - [ ] ${a}\n`; });
+        lookFor(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'week_of'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload'), g(r, 'action')).forEach((t) => { md += `  - *Look for:* ${t}\n`; });
       });
-      flush();
       md += '\n';
     });
     // full detail
