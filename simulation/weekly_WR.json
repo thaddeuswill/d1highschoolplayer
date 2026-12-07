@@ -1,0 +1,56 @@
+{
+ "control (adherence 0)": {
+  "position": "WR",
+  "adherence": 0.0,
+  "runs": 200,
+  "offer_probability_by_tier": {
+   "p4_scholarship": 0.02,
+   "g5_scholarship": 0.01,
+   "fcs_scholarship": 0.01,
+   "pwo_or_d2_d3": 0.04,
+   "no_college_football": 0.92
+  },
+  "p_d1_or_better": 0.04,
+  "bottleneck_share_of_weeks": {
+   "measurables": 0.06694711538461538,
+   "film": 0.1827403846153846,
+   "academics": 0.08331730769230769,
+   "outreach": 0.6669951923076923,
+   "health": 0.0
+  },
+  "bottleneck_at_end_of_grade_9": {
+   "measurables": 0.12,
+   "film": 0.675,
+   "academics": 0.205,
+   "outreach": 0.0,
+   "health": 0.0
+  }
+ },
+ "playbook (adherence 0.8)": {
+  "position": "WR",
+  "adherence": 0.8,
+  "runs": 200,
+  "offer_probability_by_tier": {
+   "p4_scholarship": 0.055,
+   "g5_scholarship": 0.06,
+   "fcs_scholarship": 0.055,
+   "pwo_or_d2_d3": 0.15,
+   "no_college_football": 0.68
+  },
+  "p_d1_or_better": 0.17,
+  "bottleneck_share_of_weeks": {
+   "measurables": 0.4223798076923077,
+   "film": 0.11548076923076923,
+   "academics": 0.2837980769230769,
+   "outreach": 0.17834134615384614,
+   "health": 0.0
+  },
+  "bottleneck_at_end_of_grade_9": {
+   "measurables": 0.355,
+   "film": 0.0,
+   "academics": 0.27,
+   "outreach": 0.375,
+   "health": 0.0
+  }
+ }
+}
