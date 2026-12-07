@@ -4,26 +4,26 @@
   "adherence": 0.0,
   "runs": 200,
   "offer_probability_by_tier": {
-   "p4_scholarship": 0.015,
-   "g5_scholarship": 0.02,
+   "p4_scholarship": 0.01,
+   "g5_scholarship": 0.03,
    "fcs_scholarship": 0.015,
-   "pwo_or_d2_d3": 0.055,
-   "no_college_football": 0.895
+   "pwo_or_d2_d3": 0.045,
+   "no_college_football": 0.9
   },
-  "p_d1_or_better": 0.05,
+  "p_d1_or_better": 0.055,
   "bottleneck_share_of_weeks": {
-   "measurables": 0.1619951923076923,
-   "film": 0.17028846153846153,
-   "academics": 0.05992788461538461,
-   "outreach": 0.6077884615384616,
-   "health": 0.0
+   "measurables": 0.15817307692307692,
+   "film": 0.14213942307692307,
+   "academics": 0.07057692307692308,
+   "outreach": 0.5615384615384615,
+   "health": 0.06757211538461538
   },
   "bottleneck_at_end_of_grade_9": {
-   "measurables": 0.25,
-   "film": 0.615,
-   "academics": 0.135,
+   "measurables": 0.235,
+   "film": 0.59,
+   "academics": 0.155,
    "outreach": 0.0,
-   "health": 0.0
+   "health": 0.02
   }
  },
  "playbook (adherence 0.8)": {
@@ -31,26 +31,26 @@
   "adherence": 0.8,
   "runs": 200,
   "offer_probability_by_tier": {
-   "p4_scholarship": 0.09,
-   "g5_scholarship": 0.07,
-   "fcs_scholarship": 0.02,
-   "pwo_or_d2_d3": 0.135,
-   "no_college_football": 0.685
+   "p4_scholarship": 0.1,
+   "g5_scholarship": 0.045,
+   "fcs_scholarship": 0.035,
+   "pwo_or_d2_d3": 0.14,
+   "no_college_football": 0.68
   },
   "p_d1_or_better": 0.18,
   "bottleneck_share_of_weeks": {
-   "measurables": 0.5454807692307693,
-   "film": 0.10302884615384615,
-   "academics": 0.21629807692307693,
-   "outreach": 0.1351923076923077,
-   "health": 0.0
+   "measurables": 0.5125,
+   "film": 0.07110576923076924,
+   "academics": 0.1998798076923077,
+   "outreach": 0.12879807692307693,
+   "health": 0.08771634615384616
   },
   "bottleneck_at_end_of_grade_9": {
-   "measurables": 0.55,
+   "measurables": 0.545,
    "film": 0.0,
-   "academics": 0.23,
-   "outreach": 0.22,
-   "health": 0.0
+   "academics": 0.21,
+   "outreach": 0.24,
+   "health": 0.005
   }
  }
 }

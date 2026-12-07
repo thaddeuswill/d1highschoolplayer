@@ -4,26 +4,26 @@
   "adherence": 0.0,
   "runs": 200,
   "offer_probability_by_tier": {
-   "p4_scholarship": 0.02,
-   "g5_scholarship": 0.015,
-   "fcs_scholarship": 0.02,
-   "pwo_or_d2_d3": 0.045,
-   "no_college_football": 0.9
+   "p4_scholarship": 0.015,
+   "g5_scholarship": 0.02,
+   "fcs_scholarship": 0.015,
+   "pwo_or_d2_d3": 0.055,
+   "no_college_football": 0.895
   },
-  "p_d1_or_better": 0.055,
+  "p_d1_or_better": 0.05,
   "bottleneck_share_of_weeks": {
-   "measurables": 0.1774519230769231,
-   "film": 0.1583173076923077,
-   "academics": 0.06367788461538462,
-   "outreach": 0.6005528846153846,
-   "health": 0.0
+   "measurables": 0.1726201923076923,
+   "film": 0.13319711538461537,
+   "academics": 0.07173076923076924,
+   "outreach": 0.5563221153846154,
+   "health": 0.0661298076923077
   },
   "bottleneck_at_end_of_grade_9": {
-   "measurables": 0.26,
-   "film": 0.605,
-   "academics": 0.135,
+   "measurables": 0.25,
+   "film": 0.59,
+   "academics": 0.145,
    "outreach": 0.0,
-   "health": 0.0
+   "health": 0.015
   }
  },
  "playbook (adherence 0.8)": {
@@ -32,24 +32,24 @@
   "runs": 200,
   "offer_probability_by_tier": {
    "p4_scholarship": 0.085,
-   "g5_scholarship": 0.07,
-   "fcs_scholarship": 0.025,
+   "g5_scholarship": 0.05,
+   "fcs_scholarship": 0.055,
    "pwo_or_d2_d3": 0.135,
-   "no_college_football": 0.685
+   "no_college_football": 0.675
   },
-  "p_d1_or_better": 0.18,
+  "p_d1_or_better": 0.19,
   "bottleneck_share_of_weeks": {
-   "measurables": 0.5402884615384616,
-   "film": 0.10204326923076923,
-   "academics": 0.22389423076923076,
-   "outreach": 0.13377403846153846,
-   "health": 0.0
+   "measurables": 0.5197836538461539,
+   "film": 0.07060096153846154,
+   "academics": 0.1965625,
+   "outreach": 0.12634615384615386,
+   "health": 0.08670673076923077
   },
   "bottleneck_at_end_of_grade_9": {
-   "measurables": 0.53,
+   "measurables": 0.56,
    "film": 0.0,
-   "academics": 0.235,
-   "outreach": 0.235,
+   "academics": 0.2,
+   "outreach": 0.24,
    "health": 0.0
   }
  }
