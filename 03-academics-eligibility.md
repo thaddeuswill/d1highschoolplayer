@@ -1,0 +1,69 @@
+# 03 · Academics and NCAA Eligibility
+
+Covers tips 86-105. **Confirm every rule on ncaa.org / your Eligibility Center account** (see `00`).
+
+## What is established
+
+- 16 NCAA core courses are required for D1 (English, math, science, social science, plus others). 
+- Core GPA matters: full-qualifier minimum is cited as 2.300 (verify current number).
+- ACT/SAT are **not** required for NCAA eligibility any more, but individual schools may still want them for admission or scholarships.
+- Not every class counts as a core course. **Only courses on your school's NCAA-approved list count.**
+
+## Four-year core-course map (template)
+
+| Subject | Needs (typical D1 count) | Notes |
+|---|---|---|
+| English | 4 | Honors where possible |
+| Math | 3 (Algebra I or higher) | Take the hardest sequence you can pass |
+| Natural/physical science | 2 (1 lab if offered) | |
+| Additional English/math/science | 1 | |
+| Social science | 2 | |
+| Additional courses | 4 (any of the above, foreign language, philosophy) | |
+
+Check with the counselor each semester that every course appears on the school's NCAA list.
+
+## Academic calendar
+
+| When | Do |
+|---|---|
+| Every semester | Print your core-course tracker, compare against NCAA list (tip 87) |
+| Freshman/Sophomore | Create Eligibility Center Certification account (90) |
+| By end of junior year | Finish 10 cores (be safe regardless of 10/7 wording). 7 of them in English/math/science (88) |
+| After junior year | Send official 6-semester transcript to NCAA; send scores only if schools ask (94) |
+| Senior fall | Take any needed retake; FAFSA when it opens (104) |
+| Apr 1 of senior year | Request amateurism certification (98) |
+| After graduation | Final transcript with graduation date to NCAA |
+
+## Rules of thumb
+
+- Grade-point floor you set yourself: **3.0 core GPA minimum, 3.3+ target**. Higher unlocks Ivy/Patriot/service academies and merit aid (86, 97).
+- Do not take credit-recovery or online courses until the counselor confirms they are NCAA-approved (91). Many are not.
+- **Send transcripts the day a coach asks.** Keep PDFs on your phone (99).
+- Learn the difference between school GPA and NCAA core GPA (103).
+- Senior slide kills offers (101).
+- Study blocks: a fixed 90-min block daily, phone away (102).
+- Sit front-row, hand things in on time (95, 96).
+
+## Test plan (tip 92-93, adjusted)
+
+1. List target schools; check each for test-required, test-optional, or test-blind admission.
+2. If any target (service academy, Ivy, Patriot, academic merit aid) needs it: plan **one** test in spring of junior year, one retake in summer or fall.
+3. Otherwise skip. Spend the hours on film and lifting.
+
+## Academic fit by tier
+
+| Tier | Approx core GPA that keeps doors open |
+|---|---|
+| Ivy/Patriot/service academies | 3.7+ and strong rigor (and tests where required) |
+| Power 4 / Group of 5 | NCAA qualifier plus school admission minimum, usually 2.5-3.2+ |
+| FCS / D2 / D3 / NAIA | 3.0+ unlocks academic merit money |
+| JUCO | Any qualifying route; JUCO is a path to restart eligibility |
+
+## Troubleshooting academics
+
+- Behind on cores: talk to counselor immediately; ask about approved summer courses and the NCAA approved list; consider a prep or extra year if needed.
+- Core GPA under 2.3: academic-redshirt-type route or JUCO route; consult the Eligibility Center.
+- Transferring schools mid-high-school: transcripts from each school are required; start the paperwork immediately.
+- Homeschool/online school: check the NCAA's accepted-program list before enrolling.
+
+See also `06` T8 (academic risk tree).

@@ -1,0 +1,101 @@
+# 02 · Physical Development, Nutrition, Sleep
+
+Covers tips 1-30 and 136-150. Position files add the specifics.
+
+## Principles
+
+1. Train **speed and power first**, endurance second. (1)
+2. **Measure** every 8-12 weeks with the same protocol and a laser timer. (2, 75)
+3. **Health is a recruiting asset.** A summer injury can erase a camp season. (10, 19, 28)
+
+## Annual training blocks
+
+| Block | Window | Focus | Lifting | Speed work | Conditioning |
+|---|---|---|---|---|---|
+| **A. Base** | Jan-Mar | Mobility, tissue quality, tempo, technique | 3-4x/wk, 8-12 reps, tempo eccentrics, unilateral work | 2x/wk acceleration, 10-20 m | Tempo runs, sled, bike |
+| **B. Build** | Apr-May | Strength and power | 3x/wk, 4-6 reps, hang cleans, trap-bar DL, RDL, hip thrust | 2x/wk to 30 m, plus track meets | Position-specific intervals |
+| **C. Peak** | Jun-Jul | Max power, camp readiness | 3x/wk, 2-5 reps, jumps, contrast sets | 2x/wk flying 20s, 5-10-5 | Camp simulation days |
+| **D. In-season** | Aug-Nov | Maintain | 2x/wk, 2-4 reps heavy, low volume | Practice is the speed | Game load |
+| **E. Deload** | Every 4-6 wks, 1 wk | Recovery | 50-60% volume | Light | Walk, swim |
+
+Rules: no max attempts with broken form (19); deload on schedule (21); growth spurts get reduced loads and extra hamstring/hip flexor work (14).
+
+## Every-week non-negotiables
+
+- **Mobility:** 15 min/day, ankles, hips, thoracic, shoulders (8)
+- **Neck and shoulders:** isometric neck 3x/wk, rotator cuff and scapular work 2-3x/wk (10)
+- **Core anti-rotation:** Pallof press, suitcase carry, ab-wheel, 2x/wk (16)
+- **Hamstring/groin eccentrics:** Nordics, Copenhagen planks 2x/wk (5, 28)
+- **Single-leg work:** Bulgarian split squat, single-arm DB press to find imbalances (20)
+- **Landing and fall mechanics** in warm-up (15)
+- **Grip:** farmer carries, towel pull-ups (13)
+- **Foot strength:** barefoot or minimal-shoe drills on turf in warm-up (18)
+- **Breathing:** nasal breathing in warm-up, 4-second exhale recovery between reps (23)
+
+## Testing protocol (base metrics)
+
+Test every 8-12 weeks, same surface, same shoes, same time of day, laser timing:
+
+| Test | Why | Tip |
+|---|---|---|
+| 10-yard split, 20-yard split, 40-yard (laser) | Acceleration and top speed | 2 |
+| Vertical, broad jump | Lower-body power | 12 |
+| 5-10-5 pro agility, L-drill | Change of direction, deceleration | 7 |
+| Height, weight, wingspan, hand size, arm length | Frame, which can't be trained | 11 |
+| Bench (OL/DL), squat or trap-bar DL (all) | Strength reference | 5 |
+| Position-specific (see position files) | | |
+| Movement screen (ankle, hip, shoulder) | Injury risk flags | 22 |
+
+Log in `trackers/testing.csv`. Retest quarterly. A change of less than 0.05 s in the 40 is noise; chase 0.1 s improvements per year during development.
+
+## Position-specific conditioning (17)
+
+- **OL/DL:** repeated 5-s bursts, 25-s rest, sets of 6-8, 2-3 sets
+- **LB/RB/TE/QB:** repeated 10-25 yd sprints, 45-60 s rest
+- **WR/DB:** 20-40 yd sprints, 60-90 s rest, plus backpedal/break work
+- **K/P/LS:** short-burst power plus mobility; low-volume lifting; kicking-leg care
+
+## Weight management (9)
+
+- Underweight: +1-2 lb/month lean, eat 300-500 kcal over maintenance, lift heavy, check scale weekly.
+- Overweight at your position: reduce through training, not crash diets. Ask an athletic trainer or registered dietitian. Never cut water.
+- Be honest on every listing (70).
+
+## Nutrition (136-143)
+
+| Item | Target |
+|---|---|
+| Protein | 0.8-1.0 g per lb body weight/day, 4-5 feedings (137) |
+| Breakfast | Daily, 30-40 g protein (138) |
+| Water | Half body weight in oz/day, add electrolytes in hot practice (139) |
+| Peri-training | Carbs + protein within ~45 min (140) |
+| Quality | Whole foods; limit fast food, soda, late-night junk (141) |
+| School bag | Sandwich, trail mix, bars, fruit (142) |
+| Supplements | NSF Certified for Sport only; creatine only with parent and doctor/dietitian sign-off (143) |
+
+Sample day for a 200-lb player (about 3,200 kcal, 180 g protein), as a starting point only; adjust with a dietitian:
+
+1. 6:45: 4 eggs, oats, banana, milk
+2. 10:00: PB sandwich, Greek yogurt
+3. 12:30: rice bowl, chicken, vegetables, fruit
+4. 3:00: shake or turkey wrap, trail mix
+5. After practice: chocolate milk and protein within 45 min
+6. 7:30: beef or fish, potatoes, vegetables
+7. 9:30: cottage cheese or yogurt and fruit
+
+## Sleep (136)
+
+- 8.5-9.5 h. Phone out of the bedroom, same wake time, cool dark room.
+- If you cannot hit 8.5 h on school nights, move a **20-30 min nap** into the afternoon.
+
+## Recovery (30, 24)
+
+- Contrast showers, foam rolling, easy walks on off days
+- Do not stack three private sessions on top of team practices (24)
+- Soreness vs injury rule (58): **pain that changes how you move, or lasts over 48 h, or involves a joint = see the athletic trainer.** Never "play through" head-injury symptoms; report concussion symptoms immediately.
+
+## Mindset (144-150)
+
+- 10-second reset ritual after each play: breathe out, one cue word, next play.
+- Weekly "controllables" list: sleep hours, lifts completed, film grades, emails sent.
+- Late bloomer protocol (147): if no offers by junior spring, extend the plan to a senior summer and a PWO/FCS/D2 path; see `06` T4.
