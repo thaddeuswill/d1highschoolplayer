@@ -15,9 +15,8 @@ for (const f of ['13-coaches-guide.md', '14-players-guide.md', '15-parents-guide
   md.split('\n').forEach((l) => { const m = l.match(/^\| (\d+) \| [^|]+ \| (.+) \|$/); if (m) where[+m[1]] = m[2].trim(); });
 }
 const out = items.map((it) => ({ ...it, detail: detail[it.id] || '', where: where[it.id] || '' }));
-fs.writeFileSync(path.join(root, 'site', 'manual.json'), JSON.stringify(out));
 const docs = fs.readdirSync(root).filter((f) => /^(\d\d)-.*\.md$/.test(f)).sort();
-const guides = docs.map((f) => { const md = fs.readFileSync(path.join(root, f), 'utf8'); return { id: f.slice(0, 2), file: f, title: (md.match(/^# (.*)$/m) || [0, f])[1], md }; });
+const guides = docs.filter((f) => !/^1[345]-/.test(f)).map((f) => { const md = fs.readFileSync(path.join(root, f), 'utf8'); return { id: f.slice(0, 2), file: f, title: (md.match(/^# (.*)$/m) || [0, f])[1], md }; });
 guides.unshift({ id: 'RM', file: 'README.md', title: 'README · how to use this playbook', md: fs.readFileSync(path.join(root, 'README.md'), 'utf8') });
 fs.writeFileSync(path.join(root, 'site', 'guides.json'), JSON.stringify(guides));
 console.log('manual items', out.length, 'with detail', out.filter((x) => x.detail).length, '| guides', guides.length, fs.statSync(path.join(root, 'site', 'guides.json')).size, 'bytes');

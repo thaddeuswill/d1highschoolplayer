@@ -9,5 +9,5 @@ let src = fs.readFileSync(path.join(root, 'site', 'terminal.src.html'), 'utf8');
 const parts = { '/*CSS*/': fs.readFileSync(path.join(root, 'site', 'terminal.css'), 'utf8'), '/*MODEL*/': rd('calculator/model.js'), '/*POSFIT*/': rd('calculator/posfit.js'), '/*CAMPS*/': rd('calculator/camps.js'), '/*APP*/': rd('site/terminal_app.js') };
 for (const [k, v] of Object.entries(parts)) { if (!src.includes(k)) throw new Error('placeholder missing ' + k); src = src.replace(k, () => v); }
 fs.writeFileSync(path.join(out, 'index.html'), src);
-for (const f of ['roadmap-data.json', 'manual.json', 'guides.json']) fs.copyFileSync(path.join(root, 'site', f), path.join(out, f));
+for (const f of ['roadmap-data.json', 'guides.json']) fs.copyFileSync(path.join(root, 'site', f), path.join(out, f));
 console.log('built site/terminal/index.html', fs.statSync(path.join(out, 'index.html')).size, 'bytes');

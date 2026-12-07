@@ -140,7 +140,7 @@
     const bar = $('baseline-diff-bar');
     if (S.baseline) { bar.classList.remove('hidden'); const bs = S.baseline, d = (a, c, dp, u, inv) => { const x = a - c; if (Math.abs(x) < 0.005) return '0'; const good = inv ? x < 0 : x > 0; return `<span style="color:${good ? 'var(--sig-green)' : 'var(--sig-red)'}">${x > 0 ? '+' : '−'}${Math.abs(x).toFixed(dp)}${u}</span>`; };
       $('baseline-diff-metrics').innerHTML = `<span>DIFF VS BASELINE (${esc(bs.name.toUpperCase())}):</span><span>D1 ${d(e.t.d1 * 100, bs.d1 * 100, 1, ' PTS')}</span><span>P4 ${d(e.t.p4 * 100, bs.p4 * 100, 2, ' PTS')}</span><span>GPA ${d(p.gpa, bs.gpa, 2, '')}</span>`; } else bar.classList.add('hidden');
-    renderBullets(e); renderTraj(e); renderFit(e); renderTop();
+    renderBullets(e); renderTraj(e); renderFit(e); renderDx(e); renderTop();
   }
   function renderTop() { $('metric-btns').innerHTML = posM(S.p.pos).filter((m) => m.id !== 'height').map((m) => `<button class="seg-opt ${chartMetric() === m.id ? 'active' : ''}" data-act="cm" data-m="${m.id}">${esc((m.id === 'forty' ? '40-YD' : m.label).toUpperCase())}</button>`).join(''); }
   const chartMetric = () => { const ms = posM(S.p.pos).filter((m) => m.id !== 'height'); return ms.some((m) => m.id === S.chartMetric) ? S.chartMetric : (ms.find((m) => m.id === 'forty') || ms[0]).id; };
@@ -163,7 +163,65 @@
     $('fit-tbody').innerHTML = r.ranked.map((x) => `<tr class="fitrow" ${x.pos === p.pos ? 'style="font-weight:700"' : ''}><td>${x.pos}${x.pos === p.pos ? ' (NOW)' : ''}</td><td style="width:42%"><div class="gbar"><span style="width:${Math.max(2, Math.round(100 * x.adjusted / top))}%"></span></div></td><td class="num">${(100 * x.adjusted).toFixed(1)}%</td><td class="num">${x.gaps.filter((q) => q.ok).length}/${x.gaps.length}</td></tr>`).join('') +
       (r.skippedList.length ? `<tr><td colspan="4" class="note">NOT SCORED: ${r.skippedList.map((x) => esc(x.pos + (x.why ? ' (' + x.why + ')' : ''))).join(', ')}. K, P, LS ARE CHOSEN BY SKILL.</td></tr>` : '') +
       `<tr><td colspan="4" class="note">APE INDEX (WINGSPAN − HEIGHT): ${r.ape == null ? 'ADD WINGSPAN' : (r.ape >= 0 ? '+' : '') + r.ape.toFixed(1) + ' IN' + (p.wing[p.pos] == null ? ' (DEFAULT: SET YOUR REAL WINGSPAN)' : '')}. THROW VELOCITY IS NEEDED TO SCORE QB.</td></tr>`;
-    $('fit-advice').textContent = ['K', 'P', 'LS'].includes(p.pos) ? 'Specialists are placed by kicking, punting and snapping skill; keep a field position as a backup (tip 48).' : r.advice;
+    $('fit-advice').textContent = ['K', 'P', 'LS'].includes(p.pos) ? 'Specialists are placed by kicking, punting and snapping skill; keep a field position as a backup.' : r.advice;
+  }
+  // ----- diagnosis: why D1 is under 50% and what raises it
+  const ptsS = (x) => { const v = x * 100; return (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(Math.abs(v) < 1 ? 2 : 1); };
+  const HOW = {
+    gpa: 'Raise the core GPA one band: tutor plan, weekly grade check, no late work.', cores: 'Audit cores now and fix any gap with credit recovery before the 10/7 deadline.',
+    honors: 'Earned on the field: all-conference or all-district production and film that shows it.', verified: 'Get a laser 40 and verified jumps at a credible event in a test week.',
+    camps: 'Go to 3 or more college-hosted camps at schools you actually fit (camp check).', outreach: 'Send 40 or more personal emails with the film link, then follow up.',
+    injury: 'Follow the lower-week version until cleared; trainer first, testing second.', metric: 'Run the weekly lift and skill blocks for this position; retest at the next test week.'
+  };
+  function renderDx(e) {
+    const p = S.p, g = p.grade, w = p.week, d1 = e.t.d1, det = e.r.detail.d1, rho = M.RELIABILITY[g];
+    const hasOff = (p.offers.p4 + p.offers.g5 + p.offers.fcs + p.offers.other) > 0, c = hasOff ? 0.3 : 0.5;
+    const raw = e.inp._raw, hand = p.timing === 'hand';
+    const base = (ov) => evalP(p, ov).r.p.d1;
+    const vals = (ch) => Object.assign({}, e.inp.values, ch || {});
+    const rows = [];
+    // academic and exposure factors
+    ['gpa', 'cores', 'honors', 'verified', 'camps', 'outreach', 'injury'].forEach((k) => {
+      const cur = e.inp[k + 'Idx'], F = M.FACTORS[k]; let best = 0; F.forEach((f, i) => { if (f[1] > F[best][1]) best = i; }); if (k === 'honors') best = 1;
+      if (F[cur][1] >= F[best][1]) return;
+      const ov = {}; ov[k + 'Idx'] = best; if (k === 'verified' && hand) ov.values = vals({ forty: raw.forty });
+      const gain = base(ov) - d1;
+      rows.push({ grp: k === 'honors' ? 'EARNED' : 'FIX NOW', name: { gpa: 'CORE GPA', cores: 'CORE COURSES', honors: 'RECOGNITION', verified: 'VERIFIED NUMBERS', camps: 'D1 CAMPS', outreach: 'OUTREACH', injury: 'HEALTH' }[k], now: F[cur][0], goal: F[best][0], x: F[cur][1], gain, how: HOW[k], tab: k === 'gpa' || k === 'cores' ? 'manual' : 'ledger', ov, order: 0 });
+    });
+    // athletic metrics
+    posM(p.pos).forEach((m) => {
+      if (m.id === 'height') return;
+      const v = e.inp.values[m.id], tg = rangeAt(m, g, w).target; if (m.dir * (v - tg) >= 0) return;
+      const per = det.per.find((x) => x.id === m.id), x = per ? Math.exp(c * rho * per.llr) : 1;
+      const gain = base({ values: vals({ [m.id]: tg }) }) - d1;
+      rows.push({ grp: 'TRAIN', name: m.label.toUpperCase(), now: `${fmtV(m, v)} ${m.unit}`, goal: `${fmtV(m, tg)} ${m.unit} (D1 target)`, x, gain, how: HOW.metric, tab: 'ledger', order: 1 });
+    });
+    rows.sort((a, b) => b.gain - a.gain);
+    const above = d1 >= 0.5;
+    $('dx-head').innerHTML = above ? `<span style="color:var(--sig-green)">ABOVE 50%</span> · D1 ${pctS(d1)}% NOW · THE ITEMS BELOW ARE WHAT WOULD PULL IT BACK DOWN` : `<span style="color:var(--sig-red)">UNDER 50%</span> · D1 ${pctS(d1)}% NOW · ${(50 - d1 * 100).toFixed(1)} POINTS SHORT`;
+    $('dx-meter').innerHTML = `<div class="meter-track" style="position:relative;height:10px"><div class="meter-fill" style="width:${Math.max(0.6, d1 * 100)}%;background-color:${above ? 'var(--sig-green)' : 'var(--sig-red)'}"></div><div style="position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--ink-primary)"></div></div><div class="prob-sub">BASE RATE 3.0% · YOU ${pctS(d1)}% · THRESHOLD 50%</div>`;
+    const why = [];
+    why.push(`Only 3.0% of high-school players sign D1, so every profile starts at 3.0% and has to earn its way up.`);
+    if (rho < 1) why.push(`Grade ${g} numbers count at ${Math.round(rho * 100)}% weight. Scouts discount young athletes, so the odds move more as you get older.`);
+    const worst = rows.filter((r) => r.gain > 0.0005).slice(0, 3);
+    if (worst.length) why.push(`Biggest drags on your number: ${worst.map((r) => r.name + ' (' + r.now + ')').join('; ')}.`);
+    else why.push('No single factor is dragging the number; the profile is simply not far enough above the typical D1 signee yet.');
+    if (!hasOff) why.push('You have no written offers. Offers are the strongest signal in the model, and most of the 50%+ cases include one.');
+    $('dx-why').innerHTML = why.map((x) => `<li>${esc(x)}</li>`).join('');
+    $('dx-tbody').innerHTML = rows.length ? rows.map((r) => `<tr><td><span class="mono" style="font-size:var(--text-meta);color:var(--ink-muted)">${r.grp}</span><br><b>${esc(r.name)}</b></td><td>${esc(r.now)}</td><td>${esc(r.goal)}</td><td class="num">×${r.x.toFixed(2)}</td><td class="num" style="font-weight:700;color:${r.gain > 0.0005 ? 'var(--sig-green)' : 'var(--ink-muted)'}">${ptsS(r.gain)} PTS</td><td>${esc(r.how)}<div style="margin-top:4px">${r.tab ? ` <button class="btn btn-sm" data-act="tab" data-tab="${r.tab}">${r.tab === 'ledger' ? 'WEEKLY LINE →' : 'OPEN →'}</button>` : ''}</div></td></tr>`).join('') : '<tr><td colspan="6" class="note">Every factor and metric is at or above its goal. Keep the weekly line and protect the numbers.</td></tr>';
+    // path to 50%
+    const fixes = {}; rows.filter((r) => r.ov && r.grp === 'FIX NOW').forEach((r) => Object.assign(fixes, r.ov));
+    const tv = (lv) => { const o = {}; posM(p.pos).forEach((m) => { if (m.id === 'height') return; const t = rangeAt(m, g, w, lv).target, v = e.inp.values[m.id]; o[m.id] = m.dir * (v - t) >= 0 ? v : t; }); return vals(o); };
+    const fx = (extra) => Object.assign({}, fixes, extra);
+    const withOffer = (k) => Object.assign({}, p.offers, { [k]: (p.offers[k] || 0) + 1 });
+    const sc = [
+      ['TODAY', d1], ['1 · FIX EVERY ACADEMIC, EXPOSURE AND HEALTH ITEM', base(fx({}))],
+      ['2 · STEP 1 + EVERY METRIC AT THE D1 TARGET LINE', base(fx({ values: tv('d1') }))],
+      ['3 · STEP 1 + EVERY METRIC AT THE POWER 4 TARGET LINE', base(fx({ values: tv('p4') }))],
+      ['4 · STEP 3 + ONE WRITTEN D1 OFFER (FCS OR FBS)', base(fx({ values: tv('p4'), offers: withOffer('fcs') }))]];
+    const first = sc.findIndex((x, i) => i > 0 && x[1] >= 0.5);
+    $('dx-path').innerHTML = sc.map((x, i) => `<tr ${i === first ? 'style="font-weight:700"' : ''}><td>${x[0]}</td><td class="num">${pctS(x[1])}%</td><td>${x[1] >= 0.5 ? '<span class="stamp stamp-green">AT OR ABOVE 50%</span>' : '<span class="stamp stamp-red">UNDER 50%</span>'}</td></tr>`).join('');
+    $('dx-verdict').textContent = above ? 'You are above the threshold. The job now is to keep every factor in place through signing day.' : first > 0 ? `The first step that crosses 50% is step ${first}. Work the table top to bottom: biggest gain first, and the weekly line carries each fix.` : 'Numbers, grades and exposure alone do not reach 50% for this profile, and the model says so plainly. A written D1 offer is what moves a player past 50%, so the job is to be seen: verified numbers, camps with D1 staff, and 40+ personal emails. Every step that raises the odds is listed above.';
   }
   // trajectory
   function renderTraj(e) {
@@ -203,6 +261,7 @@
   const mv = (r, i, col) => r[7 + i * 7 + D.cols.indexOf(col)];
   const dv = (r, i, col) => { const x = mv(r, i, col); return D.pos[S.led.pos].metrics[i].id === 'height' ? M.fmtHt(+x) : x; };
   const PHK = (n) => (n.startsWith('In-season') ? 'In-season' : n.startsWith('Base') ? 'Base block' : n.startsWith('Build') ? 'Build block' : 'Peak block');
+  const clean = (t) => String(t).replace(/\s*\((?:[A-Z]?\d+)(?:,\s*[A-Z]?\d+)*\)/g, '');   // drop the tip-number references after weekly lines
   function weekItems(pos, g, w) {
     const P = D.pos[pos], r = rowAt(pos, g, w), key = `${g}|${w}`, L = (k) => (P[k] || {})[key] || [], ph = PHK(r[3]);
     const focus = (P.phaseGuide || D.phaseGuide)[ph];
@@ -219,16 +278,16 @@
     const pos = S.led.pos, g = S.led.grade, w = S.led.week, r = rowAt(pos, g, w);
     $('hm-gr').textContent = g; $('ledger-pos').value = pos;
     $('ledger-grade').innerHTML = [9, 10, 11, 12].map((x) => `<button class="seg-opt ${x === g ? 'active' : ''}" data-act="lgrade" data-g="${x}">GR ${x}</button>`).join('');
-    const [d0, n0] = weekDone(pos, g, w); $('ledger-wk-tag').textContent = `WK ${String(w).padStart(2, '0')} · ${d0}/${n0} DONE`; $('ledger-wk-slider').value = w;
-    let hm = ''; for (let k = 1; k <= 52; k++) { const [d, n] = weekDone(pos, g, k); hm += `<div class="heat-cell ${d === n && n ? 'complete' : d ? 'partial' : ''} ${k === w ? 'current' : ''}" data-act="jump" data-w="${k}" title="WK ${k}: ${d}/${n}">${String(k).padStart(2, '0')}</div>`; }
+    const [d0, n0] = weekDone(pos, g, w); $('ledger-wk-tag').textContent = d0 === n0 && n0 ? 'WEEK DONE' : d0 ? 'IN PROGRESS' : 'NOT STARTED'; $('ledger-wk-slider').value = w;
+    let hm = ''; for (let k = 1; k <= 52; k++) { const [d, n] = weekDone(pos, g, k); hm += `<div class="heat-cell ${d === n && n ? 'complete' : d ? 'partial' : ''} ${k === w ? 'current' : ''}" data-act="jump" data-w="${k}" title="Week ${k}"></div>`; }
     $('heatmap-strip').innerHTML = hm;
     const dl = (s) => { const [mm, dd] = s.split('-'); return ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'][+mm - 1] + ' ' + +dd; };
-    $('week-banner').innerHTML = `<div class="panel-header"><div class="panel-title"><span class="sec-code">WK ${String(w).padStart(2, '0')}</span> ${esc(r[3].toUpperCase())} · MON ${dl(r[2])} · ${calFor(w)} PERIOD${r[4] ? ' · <span class="chip c-test">TEST WEEK</span>' : ''}${r[5] ? ' · <span class="chip c-warn">DELOAD</span>' : ''}</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">${pos} · GRADE ${g}${w === NOW ? ' · THIS WEEK' : ''}</span></div>` +
+    $('week-banner').innerHTML = `<div class="panel-header"><div class="panel-title">${esc(r[3].toUpperCase())} · MON ${dl(r[2])} · ${calFor(w)} PERIOD${r[4] ? ' · <span class="chip c-test">TEST WEEK</span>' : ''}${r[5] ? ' · <span class="chip c-warn">DELOAD</span>' : ''}</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">${pos} · GRADE ${g}${w === NOW ? ' · THIS WEEK' : ''}</span></div>` +
       (r[6] ? `<div class="panel-body"><b>${esc(r[6].split(' | ').join(' · '))}</b></div>` : '');
-    $('ledger-checklist-grid').innerHTML = weekItems(pos, g, w).map((c, ci) => `<div class="col-4"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">${c.code}</span> ${c.title}</div></div><div>${c.items.map((t, i) => { const dn = S.checks[ck(pos, g, w, ci, i)]; return `<div class="check-row ${dn ? 'done' : ''}" data-act="chk" data-c="${ci}" data-i="${i}"><div class="check-box">${dn ? '✓' : ''}</div><div class="check-text" style="font-size:13px;font-weight:500">${esc(t)}</div></div>`; }).join('')}</div></div></div>`).join('');
+    $('ledger-checklist-grid').innerHTML = weekItems(pos, g, w).map((c, ci) => `<div class="col-4"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title">${c.title}</div></div><div>${c.items.map((t, i) => { const dn = S.checks[ck(pos, g, w, ci, i)]; return `<div class="check-row ${dn ? 'done' : ''}" data-act="chk" data-c="${ci}" data-i="${i}"><div class="check-box">${dn ? '✓' : ''}</div><div class="check-text" style="font-size:13px;font-weight:500">${esc(clean(t))}</div></div>`; }).join('')}</div></div></div>`).join('');
     const days = (D.days || {})[`${g}|${w}`] || [];
     const xl = (k) => ((Pd()[k] || {})[`${g}|${w}`] || []);
-    $('ledger-extra').innerHTML = `<div class="grid-12"><div class="col-6" style="grid-column:span 6"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">EXTRA</span> OPTIONAL EXTRA WORK (ONLY IF RECOVERED)</div></div><div class="look"><ul>${xl('extra').map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div></div></div><div class="col-6" style="grid-column:span 6"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">LOWER</span> LOWER-WEEK VERSION (USE INSTEAD IF SICK, SORE OR TIRED)</div></div><div class="look"><ul>${xl('lower').map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div></div></div></div><div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">DAYS</span> DAY BY DAY THIS WEEK (EXACT DATES)</div></div><div class="look"><ul>${days.map((x) => `<li${String(x).startsWith('DATED:') ? ' style="font-weight:700"' : ''}>${esc(x)}</li>`).join('')}</ul></div></div>` + statsBlock(pos, g, w);
+    $('ledger-extra').innerHTML = `<div class="grid-12"><div class="col-6" style="grid-column:span 6"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">EXTRA</span> OPTIONAL EXTRA WORK (ONLY IF RECOVERED)</div></div><div class="look"><ul>${xl('extra').map((x) => '<li>' + esc(clean(x)) + '</li>').join('')}</ul></div></div></div><div class="col-6" style="grid-column:span 6"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">LOWER</span> LOWER-WEEK VERSION (USE INSTEAD IF SICK, SORE OR TIRED)</div></div><div class="look"><ul>${xl('lower').map((x) => '<li>' + esc(clean(x)) + '</li>').join('')}</ul></div></div></div></div><div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">DAYS</span> DAY BY DAY THIS WEEK (EXACT DATES)</div></div><div class="look"><ul>${days.map((x) => `<li${String(x).startsWith('DATED:') ? ' style="font-weight:700"' : ''}>${esc(clean(x))}</li>`).join('')}</ul></div></div>` + statsBlock(pos, g, w);
     // scorecard
     const mt = Pd().metrics, tst = !!r[4];
     $('score-tbody').innerHTML = mt.map((m, i) => { const have = S.results[`${pos}|${g}|${w}|${m.id}`]; const x = have != null ? M.parseMetric(posM(pos)[i], have) : NaN; let st = '';
@@ -241,7 +300,7 @@
   function stLoad() { try { return JSON.parse(ls.get('rm_stats') || '{}'); } catch (e) { return {}; } }
   function statsBlock(pos, g, w) {
     const PD = D.pos[pos], lines = (PD.stat || {})[`${g}|${w}`] || [], SD = PD.statDefs, gi = SD.games.indexOf(w);
-    let h = `<div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">STATS</span> GAME STATS &amp; SEASON PACE THIS WEEK</div></div><div class="look"><ul>${lines.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div>`;
+    let h = `<div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">STATS</span> GAME STATS &amp; SEASON PACE THIS WEEK</div></div><div class="look"><ul>${lines.map((x) => '<li>' + esc(clean(x)) + '</li>').join('')}</ul></div>`;
     if (gi >= 0) { const St = stLoad(), key = (ww, id) => `${pos}|${g}|${ww}|${id}`;
       h += '<div style="overflow-x:auto"><table class="data-table"><thead><tr><th>STAT</th><th class="num">THIS GAME</th><th class="num">SEASON</th><th class="num">PACE</th><th>STATUS</th></tr></thead><tbody>';
       SD.defs.forEach((d) => { const lv = d.lv[g]; let n = 0, sum = 0; for (let k = 0; k <= gi; k++) { const v = parseFloat(St[key(SD.games[k], d.id)]); if (!Number.isNaN(v)) { n++; sum += v; } }
@@ -255,7 +314,7 @@
 
   // ----- 03 manual
   function renderManual() {
-    renderCore(); renderOutreach(); renderPlaybook(); renderGuide();
+    renderCore(); renderOutreach(); renderGuide();
   }
   function renderCore() {
     $('core-tbody').innerHTML = CORE.map(([k, label, req, ems]) => `<tr><td><strong>${label}</strong> ${ems ? `<span class="mono" style="font-size:var(--text-meta);color:var(--ink-muted)">[${ems}]</span>` : ''}</td><td class="num">${req.toFixed(1)}</td><td class="num" style="font-weight:700">${S.ncaa[k].toFixed(1)}</td><td class="num"><button class="btn btn-sm" data-act="core" data-k="${k}" data-d="-0.5" aria-label="Decrease ${label}">−</button> <button class="btn btn-sm" data-act="core" data-k="${k}" data-d="0.5" aria-label="Increase ${label}">+</button></td></tr>`).join('');
@@ -271,13 +330,6 @@
     let bio = `${p.pos} | Class of ${cls} | ${ht} ${wt}${f ? ' | ' + f : ''} | ${p.gpa.toFixed(2)} GPA | ${hudl}`.replace(/\s+/g, ' ').trim();
     if (bio.length > 160) bio = bio.slice(0, 157) + '…'; $('x-bio-box').textContent = bio; $('x-len-tag').textContent = `${bio.length} / 160 CHARS`; $('x-len-tag').style.color = bio.length > 160 ? 'var(--sig-red)' : 'var(--ink-primary)';
     $('email-box').textContent = `Subject: ${p.name}, ${p.pos}, Class of ${cls}\n\nCoach ${coach},\n\nMy name is ${p.name}, a ${p.pos} in the class of ${cls}. I am ${ht}, ${wt}${f ? ', ' + f : ''}, with a ${p.gpa.toFixed(2)} core GPA. I am interested in ${school} because [one specific reason]. My film is here: ${hudl}.\n\nI will be at [camp or game date]. Could you tell me what you need to see from me to be evaluated?\n\nThank you for your time.\n${p.name}\n[Phone] · [Coach name and phone]`;
-  }
-  function renderPlaybook() {
-    const q = ($('pb-search').value || '').toLowerCase(), a = S.aud;
-    ['all', 'coach', 'player', 'parent'].forEach((k) => $('pb-aud-' + k).classList.toggle('active', a === k));
-    const list = MAN.filter((x) => (a === 'all' || x.aud === a) && (!q || (x.title + x.lead + x.body + x.tag).toLowerCase().includes(q)));
-    $('pb-count-tag').textContent = `SHOWING ${list.length} / 40`;
-    $('pb-grid').innerHTML = list.map((x) => `<div class="pb-card"><div class="pb-card-head"><span class="pb-num">${String(x.id).padStart(2, '0')}</span><span class="mono" style="font-size:var(--text-meta);font-weight:700;color:var(--ink-muted)">${esc(x.aud.toUpperCase())} · ${esc(x.tag)}</span></div><div class="pb-title">${esc(x.title)}</div><div class="pb-body"><span class="pb-lead">${esc(x.lead)}</span> ${esc(x.body)}</div>${x.where ? `<div class="tag-where">WHERE IN THE PLAYBOOK: ${esc(x.where.replace(/`/g, ''))}</div>` : ''}${x.detail ? `<details class="pbd"><summary>PLAYBOOK DETAIL</summary><div class="prose" style="padding:6px 0">${md(x.detail)}</div></details>` : ''}</div>`).join('') || '<div class="panel-body mono">NO MATCHES</div>';
   }
   function renderGuide() { const g = GUIDES.find((x) => x.id === S.guide) || GUIDES[0]; $('guide-sel').value = g.id; $('guide-view').innerHTML = md(g.md); }
   // markdown renderer (headings, lists, tables, code, quotes, bold, italics, inline code)
@@ -383,7 +435,7 @@
     else if (a === 'chk') { const k = ck(S.led.pos, S.led.grade, S.led.week, t.dataset.c, t.dataset.i); if (S.checks[k]) delete S.checks[k]; else S.checks[k] = 1; save(); renderLedger(); }
     else if (a === 'complete') { weekItems(S.led.pos, S.led.grade, S.led.week).forEach((c, ci) => c.items.forEach((_, i) => { S.checks[ck(S.led.pos, S.led.grade, S.led.week, ci, i)] = 1; })); save(); renderLedger(); }
     else if (a === 'loadlogged') loadLogged(); else if (a === 'core') { S.ncaa[t.dataset.k] = Math.max(0, S.ncaa[t.dataset.k] + +t.dataset.d); save(); renderAll(); }
-    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'aud') { S.aud = t.dataset.a; save(); renderPlaybook(); }
+    else if (a === 'copy') copyEl(t.dataset.el); 
     else if (a === 'campgo') campGo(); else if (a === 'sort') { S.rsort = { k: t.dataset.k, d: S.rsort.k === t.dataset.k ? -S.rsort.d : -1 }; save(); renderRoster(); }
     else if (a === 'loadr') { S.p = Object.assign(newProspect(), clone(S.roster[+t.dataset.i])); save(); init2(); tab('simulator'); } else if (a === 'delr') { S.roster.splice(+t.dataset.i, 1); save(); renderRoster(); }
     else if (a === 'cmdrun') { const it = cmdItems[+t.dataset.i]; closeCmd(); if (it) it[2](); }
@@ -411,8 +463,7 @@
     $('ledger-pos').addEventListener('change', () => { S.led.pos = $('ledger-pos').value; save(); renderLedger(); });
     $('ledger-wk-slider').addEventListener('input', () => { S.led.week = +$('ledger-wk-slider').value; save(); renderLedger(); });
     ['out-school', 'out-coach', 'out-hudl'].forEach((id) => $(id).addEventListener('input', () => renderOutreach()));
-    $('pb-search').addEventListener('input', renderPlaybook);
-    $('roster-search').addEventListener('input', renderRoster);
+        $('roster-search').addEventListener('input', renderRoster);
     $('guide-sel').addEventListener('change', () => { S.guide = $('guide-sel').value; save(); renderGuide(); });
     $('cmd-input').addEventListener('input', () => { cmdSel = 0; renderCmd(); });
     $('cmd-input').addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { cmdSel = Math.min(cmdItems.length - 1, cmdSel + 1); renderCmd(); e.preventDefault(); } else if (e.key === 'ArrowUp') { cmdSel = Math.max(0, cmdSel - 1); renderCmd(); e.preventDefault(); } else if (e.key === 'Enter') { const it = cmdItems[cmdSel]; closeCmd(); if (it) it[2](); } });
@@ -420,7 +471,7 @@
     document.addEventListener('keydown', (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if ($('cmd-modal').classList.contains('hidden')) openCmd(); else closeCmd(); return; }
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) { if (e.key === 'Escape') { closeCmd(); $('csv-modal').classList.add('hidden'); } return; }
-      if (e.key === '/') { e.preventDefault(); if (S.tab === 'manual') $('pb-search').focus(); else if (S.tab === 'roster') $('roster-search').focus(); else openCmd(); }
+      if (e.key === '/') { e.preventDefault(); if (S.tab === 'roster') $('roster-search').focus(); else openCmd(); }
       else if (e.key === '1') tab('simulator'); else if (e.key === '2') tab('ledger'); else if (e.key === '3') tab('manual'); else if (e.key === '4') tab('roster');
       else if (e.key.toLowerCase() === 't') theme(); else if (e.key.toLowerCase() === 'r') reset(); else if (e.key === 'Escape') { closeCmd(); $('csv-modal').classList.add('hidden'); }
     });
@@ -433,8 +484,8 @@
     buildPosStrip(); buildSliders(); syncInputs(); tab(S.tab);
   }
   function decodeRoadmap(d) { if (!d.enc) return d; const Sx = d.S, f = (a) => a.map((i) => Sx[i]); Object.keys(d.pos).forEach((k) => { const P = d.pos[k]; P.rows.forEach((r) => { for (let n = 1; n <= 4; n++) r[r.length - n] = f(r[r.length - n]); }); ['stat', 'recruit', 'train', 'fit', 'extra', 'lower'].forEach((m) => Object.keys(P[m]).forEach((x) => { P[m][x] = f(P[m][x]); })); }); Object.keys(d.days).forEach((x) => { d.days[x] = f(d.days[x]); }); d.enc = 0; d.S = null; return d; }
-  Promise.all([fetch('roadmap-data.json').then((r) => r.json()), fetch('manual.json').then((r) => r.json()), fetch('guides.json').then((r) => r.json())]).then(([d, m, g]) => {
-    D = decodeRoadmap(d); MAN = m; GUIDES = g; $('loading').classList.add('hidden'); wire();
+  Promise.all([fetch('roadmap-data.json').then((r) => r.json()), fetch('guides.json').then((r) => r.json())]).then(([d, g]) => {
+    D = decodeRoadmap(d); GUIDES = g; $('loading').classList.add('hidden'); wire();
     const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster'].includes(h)) S.tab = h;
     init2();
   }).catch((e) => { $('loading').innerHTML = '<div class="panel-body mono" style="color:var(--sig-red)">COULD NOT LOAD DATA: ' + esc(e.message) + '</div>'; });
