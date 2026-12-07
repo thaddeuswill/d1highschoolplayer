@@ -230,8 +230,9 @@
     }
     return h+'</div>';
   }
-  document.addEventListener('change',e=>{const el=e.target;if(el&&el.dataset&&el.dataset.stat){const S=stLoad();if(el.value.trim()==='')delete S[el.dataset.stat];else S[el.dataset.stat]=el.value.trim();try{localStorage.setItem(ST_KEY,JSON.stringify(S));}catch(x){}
-    const blk=el.closest('.look.stat');if(blk&&blk.parentNode){const parts=el.dataset.stat.split('|');const tmp=document.createElement('div');tmp.innerHTML=stBlock(parts[0],+parts[1],+parts[2]);blk.replaceWith(tmp.firstChild);}}});
+  let stBusy=false;
+  document.addEventListener('change',e=>{const el=e.target;if(stBusy)return;if(el&&el.dataset&&el.dataset.stat){const S=stLoad();if(el.value.trim()==='')delete S[el.dataset.stat];else S[el.dataset.stat]=el.value.trim();try{localStorage.setItem(ST_KEY,JSON.stringify(S));}catch(x){}
+    const blk=el.closest('.look.stat');if(blk&&blk.parentNode){stBusy=true;try{const parts=el.dataset.stat.split('|');const tmp=document.createElement('div');tmp.innerHTML=stBlock(parts[0],+parts[1],+parts[2]);blk.replaceWith(tmp.firstChild);}catch(x){}stBusy=false;}}});
   function renderWeek(inp){
     const r=cur();const w=r[1];const ph=PHK(r[3]);
     let h=`<h2>3 · ${w===NOW?'This week':'Week '+w}: what to do and where you stand</h2><div class="big2">Grade ${state.grade} · Week ${w} · ${dl(r[2])}</div><div style="margin:6px 0">${tags(r)}<span class="chip" style="color:var(--mute)">${r[3]}</span></div>`;
