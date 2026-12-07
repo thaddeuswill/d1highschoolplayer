@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D1 Football Playbook Terminal</title>
+  <meta name="claude:search" content="A dense scouting-terminal dashboard for a high school football player's path to college. Tabs hold an odds estimator with position fit, a week-by-week ledger for four years with checklists and test scorecards, a 40-point manual for coaches, players and parents plus the full guides, and a roster board. Cream paper look with a dark night mode, monospace numbers, bullet gauges and a 208-week trajectory chart." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       ANTI-AI 3-ROLE TYPOGRAPHIC SYSTEM & SWISS GRID TOKENS (MAJOR THIRD 1.25)
+       ========================================================================= */
+    :root {
+      --bg-ground: #F3EFE6;
+      --bg-surface: #FAF8F3;
+      --bg-recessed: #ECE6D8;
+      --bg-hover: #E5DEC9;
+      --ink-primary: #111316;
+      --ink-secondary: #363B44;
+      --ink-muted: #525863;
+      --rule-strong: #111316;
+      --rule-subtle: #CFC8B8;
+      --sig-green: #146C38;
+      --sig-green-bg: rgba(20, 108, 56, 0.10);
+      --sig-amber: #B45309;
+      --sig-amber-bg: rgba(180, 83, 9, 0.11);
+      --sig-red: #B91C1C;
+      --sig-red-bg: rgba(185, 28, 28, 0.10);
+      --sig-blue: #1D4ED8;
+      --sig-blue-bg: rgba(29, 78, 216, 0.09);
+
+      /* Purposeful 3-Role Font Stacks */
+      --font-display: 'Barlow Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      /* Major Third (1.25) Modular Scale rooted at 15px */
+      --text-meta: 0.6875rem;   /* 11px minimum floor */
+      --text-sm: 0.8125rem;     /* 13px */
+      --text-base: 0.9375rem;   /* 15px */
+      --text-md: 1.1875rem;     /* 19px */
+      --text-lg: 1.5rem;        /* 24px */
+      --text-xl: 1.875rem;      /* 30px */
+      --text-kpi: clamp(2.1rem, 3.2vw, 2.85rem);
+    }
+
+    html.dark {
+      --bg-ground: #0D0F12;
+      --bg-surface: #14171B;
+      --bg-recessed: #1B1F25;
+      --bg-hover: #232830;
+      --ink-primary: #EDE9E0;
+      --ink-secondary: #B9B5AD;
+      --ink-muted: #949BA4;
+      --rule-strong: #EDE9E0;
+      --rule-subtle: #2B3039;
+      --sig-green: #22C55E;
+      --sig-green-bg: rgba(34, 197, 94, 0.13);
+      --sig-amber: #F59E0B;
+      --sig-amber-bg: rgba(245, 158, 11, 0.14);
+      --sig-red: #EF4444;
+      --sig-red-bg: rgba(239, 68, 68, 0.14);
+      --sig-blue: #60A5FA;
+      --sig-blue-bg: rgba(96, 165, 250, 0.13);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      font-synthesis: none;
+    }
+
+    body {
+      background-color: var(--bg-ground);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      font-size: var(--text-base);
+      font-weight: 400;
+      line-height: 1.48;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    .mono, .tabular {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .display-num {
+      font-family: var(--font-display);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 0.98;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .unit {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-left: 0.35em;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    /* Layout Shell */
+    .shell {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 16px 32px 16px;
+    }
+
+    /* Top Operational Command Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background-color: var(--bg-ground);
+      border-bottom: 2px solid var(--rule-strong);
+    }
+
+    .topbar-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 16px;
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-stamp {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 3px 7px;
+      border: 1px solid var(--rule-strong);
+      background: var(--bg-surface);
+    }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      align-items: stretch;
+      overflow-x: auto;
+      border-left: 1px solid var(--rule-subtle);
+    }
+
+    .nav-tab {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--rule-subtle);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 14px 14px;
+      min-height: 46px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      position: relative;
+      transition: background-color 90ms linear, color 90ms linear;
+    }
+
+    .nav-tab:hover {
+      background-color: var(--bg-recessed);
+      color: var(--ink-primary);
+    }
+
+    .nav-tab.active {
+      color: var(--ink-primary);
+      background-color: var(--bg-surface);
+    }
+
+    .nav-tab.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background-color: var(--ink-primary);
+    }
+
+    .keycap {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      line-height: 1;
+      padding: 2px 5px;
+      border: 1px solid var(--rule-subtle);
+      color: var(--ink-muted);
+      background: var(--bg-ground);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+
+    /* Buttons (Sharp 1px corners, 11px bold monospace, 34px+ min touch target) */
+    .btn {
+      appearance: none;
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.1;
+      padding: 8px 12px;
+      min-height: 34px;
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      border-radius: 1px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 80ms linear, background-color 80ms linear;
+    }
+
+    .btn:hover {
+      background-color: var(--bg-recessed);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+      background-color: var(--ink-primary);
+    }
+
+    .btn-green {
+      border-color: var(--sig-green);
+      background-color: var(--sig-green-bg);
+      color: var(--sig-green);
+    }
+
+    .btn-green:hover {
+      background-color: var(--sig-green);
+      color: #FFFFFF;
+    }
+
+    .btn-sm {
+      padding: 5px 9px;
+      min-height: 30px;
+      font-size: var(--text-meta);
+    }
+
+    /* Telemetry Strip below Topbar */
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      border-bottom: 1px solid var(--rule-subtle);
+      background-color: var(--bg-surface);
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 1120px) {
+      .telemetry-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .telemetry-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .telemetry-cell {
+      padding: 10px 14px;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      min-width: 0;
+    }
+
+    .telemetry-label {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .telemetry-val {
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    /* Structural Panels */
+    .panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--rule-subtle);
+      border-radius: 1px;
+    }
+
+    .panel-header {
+      padding: 10px 16px;
+      min-height: 44px;
+      border-bottom: 1px solid var(--rule-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background-color: var(--bg-recessed);
+    }
+
+    .panel-title {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-wrap: balance;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-code {
+      padding: 2px 6px;
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .panel-body {
+      padding: 16px;
+    }
+
+    /* Asymmetric 12-Col Swiss Grid */
+    .grid-12 {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .col-4 { grid-column: span 4; }
+    .col-5 { grid-column: span 5; }
+    .col-7 { grid-column: span 7; }
+    .col-8 { grid-column: span 8; }
+    .col-12 { grid-column: span 12; }
+
+    @media (max-width: 1080px) {
+      .col-4, .col-5, .col-7, .col-8 {
+        grid-column: span 12;
+      }
+    }
+
+    /* Position Segmented Strip */
+    .pos-strip {
+      display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr));
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+    }
+
+    @media (max-width: 640px) {
+      .pos-strip {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .pos-btn {
+      appearance: none;
+      border: none;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 10px 4px;
+      min-height: 38px;
+      cursor: pointer;
+      transition: background-color 80ms linear;
+    }
+
+    .pos-btn:hover {
+      background-color: var(--bg-recessed);
+    }
+
+    .pos-btn.active {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    /* Form Controls */
+    .field-group {
+      margin-bottom: 16px;
+    }
+
+    .field-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .field-label {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+    }
+
+    .field-readout {
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--ink-primary);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .text-input, .select-input {
+      width: 100%;
+      min-height: 36px;
+      padding: 6px 10px;
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule-subtle);
+      border-radius: 1px;
+      color: var(--ink-primary);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .text-input:focus, .select-input:focus {
+      outline: 2px solid var(--ink-primary);
+      outline-offset: 1px;
+    }
+
+    /* Segmented Toggle Row */
+    .seg-row {
+      display: flex;
+      flex-wrap: wrap;
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-recessed);
+    }
+
+    .seg-opt {
+      flex: 1 1 auto;
+      appearance: none;
+      border: none;
+      border-right: 1px solid var(--rule-subtle);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 8px 8px;
+      min-height: 34px;
+      cursor: pointer;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .seg-opt:last-child {
+      border-right: none;
+    }
+
+    .seg-opt.active {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    /* Mechanical Dieter Rams Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 22px;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 3px;
+      background: var(--rule-subtle);
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 18px;
+      margin-top: -7.5px;
+      background: var(--ink-primary);
+      border: 1px solid var(--bg-surface);
+      border-radius: 1px;
+    }
+
+    input[type="range"]::-moz-range-track {
+      height: 3px;
+      background: var(--rule-subtle);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 12px;
+      height: 18px;
+      background: var(--ink-primary);
+      border: 1px solid var(--bg-surface);
+      border-radius: 1px;
+    }
+
+    /* Probability Tier Matrix */
+    .prob-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+    }
+
+    @media (max-width: 768px) {
+      .prob-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .prob-cell {
+      padding: 14px 16px;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      min-width: 0;
+    }
+
+    .prob-cell:last-child {
+      border-right: none;
+    }
+
+    .prob-tier-tag {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      color: var(--ink-muted);
+    }
+
+    .prob-kpi {
+      font-family: var(--font-display);
+      font-size: var(--text-kpi);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 0.98;
+      margin: 8px 0 10px 0;
+      font-variant-numeric: tabular-nums lining-nums;
+      display: flex;
+      align-items: baseline;
+    }
+
+    .meter-track {
+      width: 100%;
+      height: 6px;
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule-subtle);
+    }
+
+    .meter-fill {
+      height: 100%;
+      transition: width 140ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .prob-sub {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-top: 7px;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    /* Baseline Diff Strip */
+    .diff-strip {
+      padding: 10px 16px;
+      border: 1px solid var(--rule-subtle);
+      background-color: var(--bg-recessed);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .diff-metrics {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    /* Bottleneck Diagnostic Strip */
+    .bottleneck-bar {
+      padding: 12px 16px;
+      border: 1px solid var(--sig-red);
+      background-color: var(--sig-red-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .bottleneck-bar.clear {
+      border-color: var(--sig-green);
+      background-color: var(--sig-green-bg);
+    }
+
+    /* Data Tables & Tufte Bullet Gauges (Strict Decimal Alignment) */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: var(--text-sm);
+    }
+
+    .data-table th {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background-color: var(--bg-recessed);
+      padding: 9px 12px;
+      border-bottom: 2px solid var(--rule-strong);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .data-table th.num, .data-table td.num {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .data-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--rule-subtle);
+      vertical-align: middle;
+    }
+
+    .data-table tbody tr:hover {
+      background-color: rgba(128, 128, 128, 0.06);
+    }
+
+    /* Tufte Bullet Gauge */
+    .bullet-wrap {
+      position: relative;
+      height: 18px;
+      min-width: 150px;
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule-subtle);
+    }
+
+    .bullet-band-g5 {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      background-color: rgba(128, 128, 128, 0.14);
+    }
+
+    .bullet-bar {
+      position: absolute;
+      top: 5px;
+      height: 6px;
+      background-color: var(--ink-primary);
+    }
+
+    .bullet-tick {
+      position: absolute;
+      top: 1px;
+      bottom: 1px;
+      width: 2px;
+    }
+
+    /* Status Stamps (11px minimum floor) */
+    .stamp {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      padding: 3px 6px;
+      border: 1px solid currentColor;
+      text-transform: uppercase;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .stamp-green { color: var(--sig-green); background-color: var(--sig-green-bg); }
+    .stamp-amber { color: var(--sig-amber); background-color: var(--sig-amber-bg); }
+    .stamp-red   { color: var(--sig-red);   background-color: var(--sig-red-bg); }
+    .stamp-blue  { color: var(--sig-blue);  background-color: var(--sig-blue-bg); }
+
+    /* 52-Week Heatmap Strip (11px legible tabular cells) */
+    .heatmap-strip {
+      display: grid;
+      grid-template-columns: repeat(26, minmax(0, 1fr));
+      gap: 3px;
+    }
+
+    @media (max-width: 780px) {
+      .heatmap-strip {
+        grid-template-columns: repeat(13, minmax(0, 1fr));
+      }
+    }
+
+    .heat-cell {
+      min-height: 26px;
+      border: 1px solid var(--rule-subtle);
+      background-color: var(--bg-recessed);
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .heat-cell.partial {
+      background-color: var(--sig-amber-bg);
+      border-color: var(--sig-amber);
+      color: var(--ink-primary);
+    }
+
+    .heat-cell.complete {
+      background-color: var(--sig-green);
+      border-color: var(--sig-green);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .heat-cell.current {
+      outline: 2px solid var(--ink-primary);
+      outline-offset: 1px;
+      z-index: 2;
+    }
+
+    /* Checklist Row */
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--rule-subtle);
+      cursor: pointer;
+      transition: background-color 80ms linear;
+    }
+
+    .check-row:last-child {
+      border-bottom: none;
+    }
+
+    .check-row:hover {
+      background-color: var(--bg-recessed);
+    }
+
+    .check-box {
+      width: 16px;
+      height: 16px;
+      margin-top: 3px;
+      border: 1.5px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .check-row.done .check-box {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    .check-row.done .check-text {
+      text-decoration: line-through;
+      opacity: 0.62;
+    }
+
+    /* Playbook 40-Point Grid (64ch Optimal Measure + Fixed-Width Index Stamp) */
+    .pb-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--rule-subtle);
+      border-left: 1px solid var(--rule-subtle);
+    }
+
+    @media (max-width: 820px) {
+      .pb-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pb-card {
+      padding: 16px 18px;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      background-color: var(--bg-surface);
+    }
+
+    .pb-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .pb-num {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      min-width: 2.3em;
+      text-align: center;
+      padding: 2px 6px;
+      border: 1px solid var(--rule-strong);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .pb-title {
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+      margin-bottom: 6px;
+    }
+
+    .pb-body {
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 400;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      max-width: 64ch;
+      text-wrap: pretty;
+    }
+
+    .pb-lead {
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    /* Modal Backdrop & Command Palette */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background-color: rgba(12, 14, 17, 0.76);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 680px;
+      background-color: var(--bg-surface);
+      border: 2px solid var(--rule-strong);
+    }
+
+    .cmd-list {
+      max-height: 340px;
+      overflow-y: auto;
+      border-top: 1px solid var(--rule-subtle);
+    }
+
+    .cmd-item {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--rule-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .cmd-item.selected, .cmd-item:hover {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    .cmd-item.selected .cmd-cat, .cmd-item:hover .cmd-cat {
+      color: var(--bg-ground);
+      opacity: 0.8;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    /* Print Stylesheet for Field Clipboard Use (10.5pt Ink-on-White) */
+    @media print {
+      .topbar, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.35 !important;
+      }
+      .panel {
+        border: 1px solid #000000 !important;
+        break-inside: avoid;
+      }
+      .data-table th, .data-table td {
+        padding: 6pt 8pt !important;
+        font-size: 9.5pt !important;
+      }
+    }
+
+    /* ---- additions for the playbook data blocks, guides and notes ---- */
+    .look { margin: 0; padding: 8px 12px; border-bottom: 1px solid var(--rule-subtle); font-size: var(--text-sm); }
+    .look b { font-family: var(--font-mono); font-size: var(--text-meta); letter-spacing: .06em; text-transform: uppercase; }
+    .look ul { margin: 4px 0 0 18px; padding: 0; } .look li { margin: 2px 0; }
+    .look.stat input { width: 80px; font-family: var(--font-mono); padding: 4px 6px; border: 1px solid var(--rule-subtle); background: var(--bg-surface); color: var(--ink-primary); }
+    .note { font-size: var(--text-sm); color: var(--ink-muted); line-height: 1.45; }
+    .prose { padding: 14px 16px; font-size: var(--text-base); line-height: 1.55; max-width: 100ch; }
+    .prose h1 { font-family: var(--font-display); font-size: var(--text-xl); margin: 0 0 8px; text-transform: uppercase; }
+    .prose h2 { font-family: var(--font-display); font-size: var(--text-lg); margin: 18px 0 6px; text-transform: uppercase; border-top: 1px solid var(--rule-subtle); padding-top: 10px; }
+    .prose h3 { font-size: var(--text-md); margin: 12px 0 4px; }
+    .prose p, .prose ul, .prose ol, .prose pre, .prose blockquote, .prose table { margin: 6px 0; }
+    .prose ul, .prose ol { padding-left: 22px; }
+    .prose code { font-family: var(--font-mono); font-size: .86em; background: var(--bg-recessed); padding: 1px 4px; }
+    .prose pre { background: var(--bg-recessed); border: 1px solid var(--rule-subtle); padding: 8px 10px; overflow-x: auto; }
+    .prose pre code { background: none; padding: 0; }
+    .prose blockquote { border-left: 3px solid var(--sig-amber); background: var(--sig-amber-bg); padding: 6px 12px; }
+    .prose table { border-collapse: collapse; font-size: var(--text-sm); display: block; overflow-x: auto; }
+    .prose th, .prose td { border: 1px solid var(--rule-subtle); padding: 4px 8px; text-align: left; vertical-align: top; }
+    .prose th { background: var(--bg-recessed); font-family: var(--font-mono); font-size: var(--text-meta); text-transform: uppercase; }
+    .fitrow td { padding: 6px 10px; } .gbar { background: var(--rule-subtle); height: 10px; } .gbar span { display: block; height: 10px; background: var(--sig-blue); }
+    .check-text { line-height: 1.4; } .chip { font-family: var(--font-mono); font-size: var(--text-meta); font-weight: 700; padding: 1px 6px; border: 1px solid currentColor; margin-right: 4px; }
+    .c-top { color: var(--sig-amber); } .c-good { color: var(--sig-green); } .c-warn { color: var(--sig-amber); } .c-bad { color: var(--sig-red); } .c-test { color: var(--sig-blue); }
+    details.pbd { margin-top: 8px; } details.pbd summary { cursor: pointer; font-family: var(--font-mono); font-size: var(--text-meta); font-weight: 700; color: var(--sig-blue); }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+    .tag-where { font-family: var(--font-mono); font-size: var(--text-meta); color: var(--ink-muted); margin-top: 6px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-block"><div class="brand-title"><span>D1 PLAYBOOK TERMINAL</span><span class="brand-stamp">V6 · 208 WK</span></div></div>
+      <nav class="nav-tabs" role="tablist">
+        <button id="tab-simulator" class="nav-tab active" role="tab" data-act="tab" data-tab="simulator"><span>01 ESTIMATOR</span><span class="keycap">1</span></button>
+        <button id="tab-ledger" class="nav-tab" role="tab" data-act="tab" data-tab="ledger"><span>02 WEEKLY LEDGER</span><span class="keycap">2</span></button>
+        <button id="tab-manual" class="nav-tab" role="tab" data-act="tab" data-tab="manual"><span>03 MANUAL + GUIDES</span><span class="keycap">3</span></button>
+        <button id="tab-roster" class="nav-tab" role="tab" data-act="tab" data-tab="roster"><span>04 ROSTER</span><span class="keycap">4</span></button>
+      </nav>
+      <div class="topbar-actions no-print">
+        <button class="btn btn-sm" data-act="cmd"><span>CMD</span><span class="keycap">⌘K</span></button>
+        <button class="btn btn-sm" data-act="theme"><span id="theme-label">NIGHT FILM</span><span class="keycap">T</span></button>
+        <button class="btn btn-sm" data-act="csv" data-mode="position">EXPORT PLAN CSV</button>
+        <button class="btn btn-sm" data-act="reset"><span>RESET</span><span class="keycap">R</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <div class="telemetry-strip">
+      <div class="telemetry-cell"><div class="telemetry-label">ACTIVE PROSPECT</div><div id="tel-name" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">FBS CONTACT WINDOW</div><div id="tel-window" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label" id="tel-m-label">VERIFIED 40-YD</div><div id="tel-forty" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">NCAA CORE GPA</div><div id="tel-gpa" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">PLAN ADHERENCE</div><div id="tel-adh" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">D1 ODDS (NOW)</div><div id="tel-d1" class="telemetry-val">–</div></div>
+    </div>
+    <div class="diff-strip" style="margin-bottom:16px"><div class="diff-metrics"><span>MODEL ESTIMATES CALIBRATED TO NCAA BASE RATES (D1 = 3.0% OF HIGH SCHOOL PLAYERS).</span><span>75–95% APPEARS ONLY WITH WRITTEN D1 OFFERS.</span><span>PLAN RULES ARE ASSUMPTIONS, NOT NCAA RULES.</span></div></div>
+
+    <div id="loading" class="panel"><div class="panel-body mono">LOADING ROADMAP DATA…</div></div>
+
+    <!-- 01 ESTIMATOR -->
+    <section id="view-simulator" role="tabpanel" class="hidden">
+      <div class="grid-12" style="margin-bottom:16px">
+        <div class="col-7"><div id="pos-strip" class="pos-strip"></div></div>
+        <div class="col-5" style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch">
+          <button class="btn" style="flex:1" data-act="arch" data-a="avg">PRESET: AVERAGE PLAYER</button>
+          <button class="btn" style="flex:1" data-act="arch" data-a="p25">PRESET: D1 25TH PCT</button>
+          <button class="btn" style="flex:1" data-act="arch" data-a="target">PRESET: D1 TARGET</button>
+        </div>
+      </div>
+      <div class="grid-12">
+        <div class="col-4">
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 01</span> PROSPECT PARAMETERS</div><span id="sim-tag" class="mono" style="font-size:var(--text-meta);font-weight:700;color:var(--ink-muted)"></span></div>
+            <div class="panel-body">
+              <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-bottom:14px">
+                <div><div class="field-header"><label class="field-label" for="in-name">NAME</label></div><input id="in-name" class="text-input" type="text" /></div>
+                <div><div class="field-header"><label class="field-label" for="in-grade">CLASS YR</label></div>
+                  <select id="in-grade" class="select-input"><option value="9">09 · FR</option><option value="10">10 · SO</option><option value="11">11 · JR</option><option value="12">12 · SR</option></select></div>
+                <div><div class="field-header"><label class="field-label" for="in-week">TEST WK</label></div>
+                  <select id="in-week" class="select-input"><option value="20">20 · DEC/JAN</option><option value="36">36 · APRIL</option><option value="47">47 · JUNE</option></select></div>
+              </div>
+              <div id="metric-sliders"></div>
+              <div class="field-group">
+                <div class="field-header"><label class="field-label" for="sl-wing">WINGSPAN</label><span id="out-wing" class="field-readout">–</span></div>
+                <input id="sl-wing" type="range" min="60" max="90" step="0.5" />
+              </div>
+              <div class="field-group">
+                <div class="field-header"><span class="field-label">40-YD TIMING</span></div>
+                <div class="seg-row"><button id="timing-laser" type="button" class="seg-opt" data-act="timing" data-t="laser">VERIFIED LASER</button><button id="timing-hand" type="button" class="seg-opt" data-act="timing" data-t="hand">HAND (+0.24S ADJ)</button></div>
+              </div>
+              <div class="field-group">
+                <div class="field-header"><label class="field-label" for="sl-gpa">NCAA CORE GPA</label><span id="out-gpa" class="field-readout">–</span></div>
+                <input id="sl-gpa" type="range" min="1.5" max="4" step="0.05" />
+              </div>
+              <div class="field-group">
+                <div class="field-header"><label class="field-label" for="sl-adh">WEEKLY PLAN ADHERENCE</label><span id="out-adh" class="field-readout">–</span></div>
+                <input id="sl-adh" type="range" min="20" max="100" step="1" />
+              </div>
+              <div id="factor-selects"></div>
+              <div class="field-group">
+                <div class="field-header"><span class="field-label">WRITTEN OFFERS</span></div>
+                <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
+                  <label class="note">P4<input id="o_p4" class="text-input" type="number" min="0" /></label><label class="note">G5<input id="o_g5" class="text-input" type="number" min="0" /></label>
+                  <label class="note">FCS<input id="o_fcs" class="text-input" type="number" min="0" /></label><label class="note">OTHER<input id="o_other" class="text-input" type="number" min="0" /></label>
+                </div>
+              </div>
+              <div class="field-group" style="margin-bottom:0">
+                <div class="field-header"><span class="field-label">VARSITY REEL + 2 FULL GAMES</span></div>
+                <div class="seg-row"><button id="film-yes" type="button" class="seg-opt" data-act="film" data-v="1">VERIFIED READY</button><button id="film-no" type="button" class="seg-opt" data-act="film" data-v="0">MISSING / 7V7 ONLY</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-8" style="display:flex;flex-direction:column;gap:16px">
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 02</span> TIER ODDS · PER 500 PLAYERS WITH THIS PROFILE</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-sm" data-act="snap">SAVE BASELINE</button><button class="btn btn-sm" data-act="addroster">+ ADD TO ROSTER</button></div></div>
+            <div class="prob-grid" id="prob-grid"></div>
+          </div>
+          <div id="baseline-diff-bar" class="diff-strip hidden"><div id="baseline-diff-metrics" class="diff-metrics"></div><button class="btn btn-sm" data-act="clearsnap">CLEAR BASELINE</button></div>
+          <div id="bottleneck-box" class="bottleneck-bar">
+            <div style="min-width:0"><div id="bottleneck-tag" class="mono" style="font-size:var(--text-meta);font-weight:700;letter-spacing:.08em"></div><div id="bottleneck-msg" style="font-size:var(--text-sm);font-weight:600;margin-top:3px;text-wrap:pretty"></div></div>
+            <button class="btn btn-sm" data-act="tab" data-tab="ledger">WEEKLY FIX →</button>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 03</span> 208-WEEK TRAJECTORY · D1 SIGNEE BAND</div><div id="metric-btns" class="seg-row" style="width:auto"></div></div>
+            <div class="panel-body" style="padding:12px 16px"><svg id="traj-svg" viewBox="0 0 780 250" style="width:100%;height:auto;display:block;cursor:crosshair;touch-action:none"></svg>
+              <div class="note" style="margin-top:6px">Band = P10–P90 of athletes who go on to sign D1; line = median; dashed = same-grade average. Marker = your number now; solid line = plan projection at your adherence (assumption: 0.25 sd of extra athletic gain over four years at 100%).</div></div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 04</span> THRESHOLD MATRIX — <span id="bench-pos">WR</span> · GR <span id="bench-gr"></span> WK <span id="bench-wk"></span></div>
+              <div class="mono" style="font-size:var(--text-meta);font-weight:600;color:var(--ink-muted)">TICKS: <span style="color:var(--sig-green)">■ D1 FLOOR</span> · <span style="color:var(--sig-blue)">■ D1 TARGET</span> · <span style="color:var(--sig-amber)">■ P4</span></div></div>
+            <div style="overflow-x:auto"><table class="data-table"><thead><tr><th>METRIC</th><th class="num">PROSPECT</th><th class="num">PEER AVG</th><th class="num">D1 25TH</th><th class="num">D1 TARGET</th><th class="num">P4 TARGET</th><th>GAUGE</th><th class="num">DELTA TO D1 25TH</th><th>TIER</th></tr></thead><tbody id="bench-tbody"></tbody></table></div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 05</span> POSITION FIT · WHERE DO I FIT, AND WHEN DO I MOVE?</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">SEE GUIDE 16</span></div>
+            <div style="overflow-x:auto"><table class="data-table"><thead><tr><th>POSITION</th><th>FIT (P(D1) FROM METRICS, WINGSPAN-ADJ.)</th><th class="num">P(D1)</th><th class="num">AT D1 25TH LINE</th></tr></thead><tbody id="fit-tbody"></tbody></table></div>
+            <div class="panel-body"><div id="fit-advice" style="padding:10px;border-left:3px solid var(--sig-blue);background:var(--sig-blue-bg);font-weight:600"></div>
+              <div class="note" style="margin-top:6px">Move rule (plan rule): another position must fit 1.5× better and 1+ point better at two test weeks in a row, with 2–3 clips or reps at the new spot and a coach who agrees. Metric-only fit ignores film.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 LEDGER -->
+    <section id="view-ledger" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">52-WK HEATMAP</span> EXECUTION CONSISTENCY · GRADE <span id="hm-gr"></span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-sm btn-green" data-act="complete">✓ MARK WEEK COMPLETE</button><button class="btn btn-sm" data-act="thisweek">JUMP TO THIS WEEK</button></div></div>
+        <div class="panel-body"><div id="heatmap-strip" class="heatmap-strip"></div></div>
+      </div>
+      <div class="panel"><div class="panel-body" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:end">
+        <div class="col-4"><div class="field-header"><label class="field-label" for="ledger-pos">POSITION</label></div><select id="ledger-pos" class="select-input"></select></div>
+        <div class="col-4"><div class="field-header"><span class="field-label">GRADE</span></div><div class="seg-row" id="ledger-grade"></div></div>
+        <div class="col-4"><div class="field-header"><span class="field-label">ACTIVE WEEK</span><span id="ledger-wk-tag" class="field-readout">–</span></div>
+          <div style="display:flex;gap:6px;align-items:center"><button class="btn btn-sm" data-act="step" data-d="-1" aria-label="Previous week">◀</button><input id="ledger-wk-slider" type="range" min="1" max="52" value="1" aria-label="Active week" /><button class="btn btn-sm" data-act="step" data-d="1" aria-label="Next week">▶</button></div></div>
+      </div></div>
+      <div id="week-banner" class="panel"></div>
+      <div id="ledger-checklist-grid" class="grid-12"></div>
+      <div id="ledger-extra"></div>
+      <div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">SCORECARD</span> THIS WEEK'S PACE · LOG RESULTS ON TEST WEEKS</div><button class="btn btn-sm" data-act="loadlogged">LOAD LOGGED RESULTS INTO ESTIMATOR</button></div>
+        <div style="overflow-x:auto"><table class="data-table"><thead><tr><th>METRIC</th><th class="num">YOUR RESULT</th><th class="num">PEER AVG</th><th class="num">D1 FLOOR</th><th class="num">D1 25TH</th><th class="num">D1 TARGET</th><th class="num">STRETCH</th><th class="num">P4</th><th>STATUS</th></tr></thead><tbody id="score-tbody"></tbody></table></div></div>
+    </section>
+
+    <!-- 03 MANUAL -->
+    <section id="view-manual" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="grid-12">
+        <div class="col-5"><div class="panel" style="height:100%">
+          <div class="panel-header"><div class="panel-title"><span class="sec-code">AUDIT</span> NCAA 16-CORE &amp; 10/7 TRACKER</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">SCORE CODE 9999</span></div>
+          <div class="panel-body">
+            <table class="data-table" style="margin-bottom:12px"><thead><tr><th>CORE SUBJECT</th><th class="num">REQ</th><th class="num">DONE</th><th class="num">STEP</th></tr></thead><tbody id="core-tbody"></tbody></table>
+            <div id="ncaa-audit-result" style="padding:12px;border:1px solid var(--sig-green);background:var(--sig-green-bg)"><div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:var(--text-meta);font-weight:700"><span id="ncaa-badge"></span><span id="ncaa-counts"></span></div><div id="ncaa-detail" class="mono" style="font-size:var(--text-meta);margin-top:4px;color:var(--ink-secondary)"></div></div>
+            <div class="note" style="margin-top:8px">Rule (NCAA 2026-27): 16 core courses; 10 finished, 7 of them English/math/science, before the 7th semester starts. Test scores are not required for eligibility; the code to report scores is 9999 (verify on the Eligibility Center site). The estimator reads core pace from this table.</div>
+          </div></div></div>
+        <div class="col-7"><div class="panel" style="height:100%">
+          <div class="panel-header"><div class="panel-title"><span class="sec-code">OUTREACH</span> COACH EMAIL &amp; X BIO GENERATOR</div><span id="x-len-tag" class="mono" style="font-size:var(--text-meta);font-weight:700"></span></div>
+          <div class="panel-body">
+            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px"><input id="out-school" class="text-input" type="text" placeholder="Target university" aria-label="Target university" /><input id="out-coach" class="text-input" type="text" placeholder="Coach last name" aria-label="Position coach" /><input id="out-hudl" class="text-input" type="text" placeholder="Hudl link" aria-label="Hudl link" /></div>
+            <div style="margin-bottom:12px"><div class="field-header"><span class="field-label">X (TWITTER) BIO</span><button class="btn btn-sm" data-act="copy" data-el="x-bio-box">COPY BIO</button></div><div id="x-bio-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.45"></div></div>
+            <div><div class="field-header"><span class="field-label">COACH OUTREACH EMAIL</span><button class="btn btn-sm" data-act="copy" data-el="email-box">COPY EMAIL</button></div><pre id="email-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.5;white-space:pre-wrap"></pre></div>
+          </div></div></div>
+      </div>
+      <div class="panel" id="campCard">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">CAMP</span> IS THIS CAMP WORTH THE MONEY?</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">PLAN-RULE SCORECARD</span></div>
+        <div class="panel-body"><div class="grid2">
+          <label class="note">Camp type<select id="cc_type" class="select-input"></select></label>
+          <label class="note">School tier<select id="cc_tier" class="select-input"><option value="target">Target</option><option value="foundation">Foundation</option><option value="reach">Reach</option><option value="none">Not on my list</option></select></label>
+          <label class="note">Invitation<select id="cc_invite" class="select-input"><option value="open">Open registration, no contact</option><option value="replied">Coach has replied to me</option><option value="invite">Personal invite from the position coach</option></select></label>
+          <label class="note">Staff on the field<select id="cc_staff" class="select-input"><option value="unknown">Unknown</option><option value="hosting">School hosting coaches my position</option><option value="attending">Named staffs for my position listed</option><option value="none">No college staff</option></select></label>
+          <label class="note">Total cost ($)<input id="cc_cost" class="text-input" type="number" min="0" value="300" /></label>
+          <label class="note"><input id="cc_ready" type="checkbox" checked /> Verified numbers and film are ready</label>
+        </div>
+        <div id="cc_skill" class="grid2" style="margin-top:8px;display:none"><label class="note"><input id="cs_coaches" type="checkbox" /> Coaches have a real track record</label><label class="note"><input id="cs_ratio" type="checkbox" /> Small groups, many reps each</label><label class="note"><input id="cs_feedback" type="checkbox" /> Video or written feedback to take home</label><label class="note"><input id="cs_fixes" type="checkbox" /> Fixes a weakness from film or testing</label><label class="note"><input id="cs_promises" type="checkbox" /> Promises offers or exposure (red flag)</label></div>
+        <button class="btn btn-primary" style="margin-top:10px" data-act="campgo">CHECK THIS CAMP</button><div id="cc_out" style="margin-top:10px"></div></div>
+      </div>
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">40-POINT MANUAL</span> <span id="pb-count-tag"></span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><div class="seg-row"><button id="pb-aud-all" class="seg-opt" data-act="aud" data-a="all">ALL (40)</button><button id="pb-aud-coach" class="seg-opt" data-act="aud" data-a="coach">COACHES (15)</button><button id="pb-aud-player" class="seg-opt" data-act="aud" data-a="player">PLAYERS (15)</button><button id="pb-aud-parent" class="seg-opt" data-act="aud" data-a="parent">PARENTS (10)</button></div>
+          <input id="pb-search" class="text-input" style="width:220px" type="text" placeholder="FILTER KEYWORD [/]…" aria-label="Filter manual" /></div></div>
+        <div id="pb-grid" class="pb-grid"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">GUIDES</span> THE FULL PLAYBOOK, FILE BY FILE</div><select id="guide-sel" class="select-input" style="width:auto;max-width:60%"></select></div>
+        <div id="guide-view" class="prose"></div>
+      </div>
+    </section>
+
+    <!-- 04 ROSTER -->
+    <section id="view-roster" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">ROSTER</span> TEAM D1 PROJECTION BOARD <span class="mono" style="color:var(--ink-muted)">· SAMPLE ROWS ARE EXAMPLES, REPLACE THEM</span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input id="roster-search" class="text-input" style="width:190px" type="text" placeholder="FILTER ROSTER [/]…" aria-label="Filter roster" /><button class="btn btn-sm btn-primary" data-act="addroster">+ ADD ACTIVE PROSPECT</button><button class="btn btn-sm" data-act="csv" data-mode="roster">IMPORT / EXPORT ROSTER CSV</button></div></div>
+        <div style="overflow-x:auto"><table class="data-table"><thead><tr>
+          <th data-act="sort" data-k="name" style="cursor:pointer">PROSPECT ▲▼</th><th data-act="sort" data-k="pos" style="cursor:pointer">POS ▲▼</th><th class="num" data-act="sort" data-k="grade" style="cursor:pointer">YR ▲▼</th><th class="num">HT / WT</th><th class="num">40-YD</th><th class="num" data-act="sort" data-k="gpa" style="cursor:pointer">GPA ▲▼</th><th class="num" data-act="sort" data-k="adh" style="cursor:pointer">ADH ▲▼</th>
+          <th class="num" data-act="sort" data-k="p4" style="cursor:pointer">P4 ▲▼</th><th class="num" data-act="sort" data-k="g5" style="cursor:pointer">G5 ▲▼</th><th class="num" data-act="sort" data-k="fcs" style="cursor:pointer">FCS ▲▼</th><th class="num" data-act="sort" data-k="d1" style="cursor:pointer">TOTAL D1 ▲▼</th><th>BOTTLENECK</th><th>ACTION</th></tr></thead><tbody id="roster-tbody"></tbody></table></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="cmd-modal" class="modal-backdrop hidden" data-act="backdrop"><div class="modal-box" style="max-width:560px">
+    <div class="panel-header"><div class="panel-title"><span class="sec-code">⌘K</span> COMMAND PALETTE</div><button class="btn btn-sm" data-act="closecmd">ESC</button></div>
+    <div style="padding:12px"><input id="cmd-input" class="text-input" type="text" placeholder="TYPE POSITION, TAB, GUIDE OR ACTION…" aria-label="Command search" /></div><div id="cmd-list" class="cmd-list"></div></div></div>
+  <div id="csv-modal" class="modal-backdrop hidden" data-act="backdrop"><div class="modal-box">
+    <div class="panel-header"><div class="panel-title"><span class="sec-code">CSV</span> <span id="csv-title"></span></div><button class="btn btn-sm" data-act="closecsv">ESC</button></div>
+    <div class="panel-body" style="display:flex;flex-direction:column;gap:12px"><div id="csv-hint" class="mono" style="font-size:var(--text-meta);padding:8px 10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle)"></div>
+      <div id="csv-status" class="mono hidden" style="font-size:var(--text-meta);font-weight:700;padding:6px 10px;border:1px solid var(--sig-red);background:var(--sig-red-bg);color:var(--sig-red)"></div>
+      <textarea id="csv-textarea" rows="10" class="mono" style="width:100%;padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);color:var(--ink-primary);font-size:var(--text-meta)"></textarea>
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><button class="btn" data-act="csvcopy">COPY TO CLIPBOARD</button><div style="display:flex;gap:8px"><button class="btn" data-act="closecsv">CLOSE</button><button id="csv-apply" class="btn btn-primary" data-act="csvapply">APPLY CSV</button></div></div></div></div></div>
+
+<script>
+/* D1 probability model + weekly development ranges.
+ * One source of truth for calculator/index.html and tools/gen_weekly.js.
+ *
+ * HONESTY NOTES (also in 10-calculator-and-honest-odds.md):
+ *  - PRIORS come from NCAA research (any NCAA 7.5%, D1 3.0%). FBS (1.6%) and P4 (0.8%) are DERIVED ESTIMATES.
+ *  - Per-position population means/SDs, selection weights, offer likelihood ratios and factor multipliers
+ *    are MODEL ASSUMPTIONS, not measured data. Output is a structured estimate, not a prediction.
+ *  - Metrics are combined with a correlation discount so they are not double-counted.
+ */
+(function (root) {
+  // ---- Base rates -------------------------------------------------------
+  const LEVELS = {
+    ncaa: { label: 'Any NCAA program (D1/D2/D3)', prior: 0.075, k: 1.89, src: 'NCAA research, 2022-23' },
+    d1:   { label: 'Division I (FBS or FCS)',       prior: 0.030, k: 2.27, src: 'NCAA research, 2022-23' },
+    fbs:  { label: 'FBS',                           prior: 0.016, k: 2.53, src: 'Derived estimate (D1 split by draft-eligible counts)' },
+    p4:   { label: 'Power-4 conference',            prior: 0.008, k: 2.74, src: 'Derived estimate' },
+  };
+  // k = mean z of the top-q slice of a normal population (q = prior): how far above average a typical signee sits.
+  const RELIABILITY = { 9: 0.45, 10: 0.6, 11: 0.85, 12: 1.0 }; // younger metrics predict less
+  const SPREAD_BY_GRADE = { 9: 1.35, 10: 1.25, 11: 1.12, 12: 1.0 }; // late bloomers widen early ranges
+  const Z = { p10: -1.2816, p25: -0.6745, p50: 0, p75: 0.6745, p90: 1.2816 };
+
+  // ---- Per-position metrics ---------------------------------------------
+  // mean/sd: HS varsity players at the position, at START of senior year (assumption).
+  // dir: +1 higher is better, -1 lower is better. w: how strongly the metric selects signees (0-1).
+  // gain: raw change from start of 9th grade to start of 12th grade (positive = bigger number).
+  const m = (id, label, unit, dir, mean, sd, w, gain, step) => ({ id, label, unit, dir, mean, sd, w, gain, step: step || 1 });
+  const POSITIONS = {
+    QB: { name: 'Quarterback', metrics: [
+      m('height', 'Height', 'ft-in', 1, 71.5, 2.4, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 180, 22, 0.30, 25, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 4.95, 0.25, 0.35, -0.25, 0.01), m('vertical', 'Vertical', 'in', 1, 28, 4, 0.30, 4, 0.5),
+      m('throwvel', 'Throw velocity (radar)', 'mph', 1, 50, 5, 0.55, 8, 1)] },
+    RB: { name: 'Running Back', metrics: [
+      m('height', 'Height', 'ft-in', 1, 69.5, 2.5, 0.20, 3, 0.5), m('weight', 'Weight', 'lb', 1, 185, 24, 0.30, 28, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 4.80, 0.22, 0.60, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.50, 4.5, 0.5),
+      m('agility', '5-10-5 shuttle', 's', -1, 4.50, 0.25, 0.40, -0.20, 0.01)] },
+    WR: { name: 'Wide Receiver', metrics: [
+      m('height', 'Height', 'ft-in', 1, 70.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 168, 20, 0.25, 25, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 4.80, 0.20, 0.65, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.50, 4.5, 0.5),
+      m('agility', '5-10-5 shuttle', 's', -1, 4.45, 0.22, 0.40, -0.20, 0.01)] },
+    TE: { name: 'Tight End', metrics: [
+      m('height', 'Height', 'ft-in', 1, 73.5, 2.3, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 210, 26, 0.40, 35, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 5.00, 0.25, 0.45, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 27, 4.5, 0.35, 4, 0.5),
+      m('agility', '5-10-5 shuttle', 's', -1, 4.70, 0.25, 0.25, -0.20, 0.01)] },
+    OL: { name: 'Offensive Line', metrics: [
+      m('height', 'Height', 'ft-in', 1, 73.5, 2.6, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 250, 38, 0.65, 45, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 5.35, 0.30, 0.30, -0.30, 0.01), m('vertical', 'Vertical', 'in', 1, 24, 4.5, 0.30, 4, 0.5),
+      m('bench', 'Bench press 225 lb', 'reps', 1, 9, 4, 0.35, 8, 1)] },
+    DL: { name: 'Defensive Line', metrics: [
+      m('height', 'Height', 'ft-in', 1, 72.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 220, 38, 0.50, 40, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 5.00, 0.30, 0.50, -0.30, 0.01), m('vertical', 'Vertical', 'in', 1, 27, 4.5, 0.40, 4, 0.5),
+      m('bench', 'Bench press 225 lb', 'reps', 1, 10, 4, 0.30, 8, 1)] },
+    LB: { name: 'Linebacker', metrics: [
+      m('height', 'Height', 'ft-in', 1, 71, 2.3, 0.30, 3, 0.5), m('weight', 'Weight', 'lb', 1, 198, 24, 0.40, 30, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 4.85, 0.22, 0.50, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 30, 4.5, 0.45, 4.5, 0.5),
+      m('agility', '5-10-5 shuttle', 's', -1, 4.55, 0.22, 0.35, -0.20, 0.01)] },
+    DB: { name: 'Defensive Back', metrics: [
+      m('height', 'Height', 'ft-in', 1, 70, 2.5, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 165, 20, 0.30, 25, 1),
+      m('forty', '40-yd dash (laser)', 's', -1, 4.75, 0.20, 0.65, -0.27, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.55, 4.5, 0.5),
+      m('agility', '5-10-5 shuttle', 's', -1, 4.45, 0.20, 0.45, -0.20, 0.01)] },
+    K: { name: 'Kicker', metrics: [
+      m('fgrange', 'Max FG range (practice)', 'yd', 1, 38, 8, 0.65, 12, 1), m('fgpct', 'FG % inside 40 yd', '%', 1, 62, 12, 0.50, 10, 1),
+      m('touchback', 'Kickoff touchback rate', '%', 1, 20, 15, 0.50, 20, 1)] },
+    P: { name: 'Punter', metrics: [
+      m('puntdist', 'Average punt distance', 'yd', 1, 35, 5, 0.60, 7, 0.5), m('hang', 'Hang time', 's', 1, 3.8, 0.35, 0.65, 0.45, 0.05),
+      m('optime', 'Operation time (snap to kick)', 's', -1, 2.4, 0.25, 0.40, -0.25, 0.01)] },
+    LS: { name: 'Long Snapper', metrics: [
+      m('snaptime', 'Punt snap time', 's', -1, 0.85, 0.08, 0.65, -0.08, 0.01), m('snapacc', 'Snap accuracy', '%', 1, 70, 12, 0.50, 12, 1),
+      m('weight', 'Weight', 'lb', 1, 215, 30, 0.30, 30, 1)] },
+  };
+
+  // ---- Season weights for weekly development ----------------------------
+  // Week 1 = first week of August (school-year start). 52 weeks per grade-year.
+  function phaseOf(week) {
+    if (week <= 16) return 'In-season (maintain, film, outreach)';
+    if (week <= 26) return 'Base block (mobility, tempo, technique)';
+    if (week <= 44) return 'Build block (strength + speed)';
+    return 'Peak block (camps, testing)';
+  }
+  function seasonWeight(week) { return week <= 16 ? 0.5 : week <= 26 ? 0.6 : week <= 44 ? 1.6 : 1.2; }
+  const WEIGHT_SUM = (function () { let s = 0; for (let w = 1; w <= 52; w++) s += seasonWeight(w); return s; })();
+  const YEAR_SHARE = { 9: 0.36, 10: 0.36, 11: 0.28, 12: 0.08 }; // share of 9->12 gain realised in each grade-year
+
+  // Age-adjusted population mean at the END of (grade, week).
+  function popMean(metric, grade, week) {
+    const start12 = metric.mean;
+    const base9 = start12 - metric.gain;
+    let v = base9;
+    for (let g = 9; g < grade; g++) v += metric.gain * YEAR_SHARE[g];
+    let cum = 0;
+    for (let w = 1; w <= week; w++) cum += seasonWeight(w);
+    v += metric.gain * YEAR_SHARE[grade] * (cum / WEIGHT_SUM);
+    return v;
+  }
+
+  // Distribution of athletes who ultimately reach `level`, at (grade, week).
+  function prospectRange(metric, grade, week, level) {
+    const mu = popMean(metric, grade, week);
+    const shift = metric.w * LEVELS[level].k * metric.sd;
+    const center = mu + metric.dir * shift;
+    const sd = 0.85 * metric.sd * SPREAD_BY_GRADE[grade];
+    const out = { pop: mu, center: center };
+    // 'floor' is the WORSE side regardless of direction.
+    out.floor = center + metric.dir * Z.p10 * sd;
+    out.p25 = center + metric.dir * Z.p25 * sd;
+    out.target = center;
+    out.p75 = center + metric.dir * Z.p75 * sd;
+    out.stretch = center + metric.dir * Z.p90 * sd;
+    return out;
+  }
+
+  // ---- Probability model -------------------------------------------------
+  const logit = (p) => Math.log(p / (1 - p));
+  const sigmoid = (x) => 1 / (1 + Math.exp(-x));
+  const OFFER_LR = {   // likelihood ratio by effective offer count: [0, 1, 2, 3+]
+    ncaa: [1, 12, 30, 80], d1: [1, 25, 60, 150], fbs: [1, 30, 80, 200], p4: [1, 40, 100, 250],
+  };
+  function interp(table, n) {
+    if (n <= 0) return table[0];
+    if (n >= 3) return table[3];
+    const lo = Math.floor(n), f = n - lo;
+    return table[lo] * Math.pow(table[lo + 1] / table[lo], f); // geometric interpolation
+  }
+  function effectiveOffers(level, o) {
+    const p4 = o.p4 || 0, g5 = o.g5 || 0, fcs = o.fcs || 0, other = o.other || 0;
+    if (level === 'ncaa') return p4 + g5 + fcs + other;
+    if (level === 'd1') return p4 + g5 + fcs;
+    if (level === 'fbs') return p4 + g5 + 0.3 * fcs;
+    return p4 + 0.3 * g5; // p4
+  }
+  // Factor likelihood ratios. Every one is an assumption; see doc.
+  const FACTORS = {
+    gpa: [['Below 2.3 core GPA (not on track to qualify)', 0.15], ['2.3 - 2.99', 1.0], ['3.0 - 3.49', 1.25], ['3.5 or higher', 1.5]],
+    cores: [['Behind on NCAA core courses / 10-7', 0.3], ['On pace', 1.0]],
+    honors: [['None', 1.0], ['All-conference / all-district', 1.6], ['All-state / top-ranked in state', 2.5]],
+    verified: [['Numbers are self-reported or hand-timed', 0.7], ['Laser/verified at a credible event', 1.3]],
+    camps: [['0 camps with D1 staff', 0.8], ['1-2 camps', 1.1], ['3+ camps', 1.4]],
+    outreach: [['Fewer than 10 schools contacted', 0.7], ['10 - 39 schools', 1.0], ['40+ personalized contacts', 1.3]],
+    injury: [['Healthy', 1.0], ['Injury limiting training / games', 0.6]],
+  };
+
+  // inputs: {position, grade, week, values:{metricId:number}, gpaIdx, coresIdx, honorsIdx, verifiedIdx, campsIdx,
+  //          outreachIdx, injuryIdx, offers:{p4,g5,fcs,other}}
+  function probabilities(inp) {
+    const pos = POSITIONS[inp.position];
+    const grade = inp.grade, rho = RELIABILITY[grade];
+    const hasOffers = ((inp.offers && (inp.offers.p4 + inp.offers.g5 + inp.offers.fcs + inp.offers.other)) || 0) > 0;
+    const c = hasOffers ? 0.3 : 0.5; // offers already encode the athletic evaluation, so metrics count less
+    let lnFactors = 0;
+    const factorParts = [];
+    const pick = (key, idx) => { const f = FACTORS[key][idx]; lnFactors += Math.log(f[1]); factorParts.push({ key, label: f[0], lr: f[1] }); };
+    pick('gpa', inp.gpaIdx); pick('cores', inp.coresIdx); pick('honors', inp.honorsIdx); pick('verified', inp.verifiedIdx);
+    pick('camps', inp.campsIdx); pick('outreach', inp.outreachIdx); pick('injury', inp.injuryIdx);
+
+    const res = {}, detail = {};
+    ['ncaa', 'd1', 'fbs', 'p4'].forEach((L) => {
+      let S = 0; const per = [];
+      pos.metrics.forEach((mt) => {
+        const x = inp.values[mt.id];
+        if (x === undefined || x === null || Number.isNaN(x)) return;
+        const mu = popMean(mt, grade, inp.week);
+        let z = mt.dir * (x - mu) / mt.sd;
+        z = Math.max(-3, Math.min(3.5, z));
+        const d = mt.w * LEVELS[L].k;
+        const llr = d * (z - d / 2);
+        S += llr; per.push({ id: mt.id, z, llr });
+      });
+      const nEff = effectiveOffers(L, inp.offers || {});
+      const lnOffer = Math.log(interp(OFFER_LR[L], nEff));
+      const lo = logit(LEVELS[L].prior) + c * rho * S + lnFactors + lnOffer;
+      res[L] = sigmoid(lo);
+      detail[L] = { metricLogLR: S, metricContribution: c * rho * S, lnFactors, lnOffer, per };
+    });
+    // enforce nesting: P4 <= FBS <= D1 <= NCAA
+    res.d1 = Math.min(res.d1, res.ncaa); res.fbs = Math.min(res.fbs, res.d1); res.p4 = Math.min(res.p4, res.fbs);
+    return { p: res, detail, factorParts, hasOffers };
+  }
+
+  // What-if levers: change in P(D1) for single improvements.
+  function levers(inp) {
+    const base = probabilities(inp).p.d1;
+    const out = [];
+    const clone = () => JSON.parse(JSON.stringify(inp));
+    const pos = POSITIONS[inp.position];
+    pos.metrics.forEach((mt) => {
+      if (inp.values[mt.id] === undefined || Number.isNaN(inp.values[mt.id])) return;
+      if (mt.id === 'height') return;
+      const t = clone(); const delta = mt.dir * mt.sd * 0.5;
+      t.values[mt.id] = inp.values[mt.id] + delta;
+      const unit = mt.unit === 's' ? mt.sd * 0.5 : mt.sd * 0.5;
+      out.push({ label: 'Improve ' + mt.label + ' by ' + (Math.abs(delta) < 1 ? Math.abs(delta).toFixed(2) : Math.abs(delta).toFixed(0)) + ' ' + mt.unit, gain: probabilities(t).p.d1 - base });
+    });
+    const tryIt = (label, mut) => { const t = clone(); mut(t); out.push({ label, gain: probabilities(t).p.d1 - base }); };
+    const o = inp.offers || { p4: 0, g5: 0, fcs: 0, other: 0 };
+    tryIt('Add one written D1 scholarship offer (FCS or FBS)', (t) => { t.offers = Object.assign({ p4: 0, g5: 0, fcs: 0, other: 0 }, o); t.offers.fcs += 1; });
+    if (inp.gpaIdx < 3) tryIt('Raise core GPA one band', (t) => { t.gpaIdx = inp.gpaIdx + 1; });
+    if (inp.coresIdx < 1) tryIt('Get back on pace for core courses', (t) => { t.coresIdx = 1; });
+    if (inp.verifiedIdx < 1) tryIt('Get laser/verified numbers at a credible event', (t) => { t.verifiedIdx = 1; });
+    if (inp.campsIdx < 2) tryIt('Attend 3+ camps with D1 staff', (t) => { t.campsIdx = 2; });
+    if (inp.outreachIdx < 2) tryIt('Send 40+ personalized contacts', (t) => { t.outreachIdx = 2; });
+    if (inp.honorsIdx < 2) tryIt('Earn all-state / top-in-state recognition', (t) => { t.honorsIdx = 2; });
+    out.sort((a, b) => b.gain - a.gain);
+    return out;
+  }
+
+  // A "typical D1 signee" profile for a position at senior year (for gate tables).
+  function typicalProfile(position, level, zExtra) {
+    const pos = POSITIONS[position]; const v = {};
+    pos.metrics.forEach((mt) => {
+      const shift = mt.w * LEVELS[level].k * mt.sd + (zExtra || 0) * mt.sd;
+      v[mt.id] = mt.mean + mt.dir * shift;
+    });
+    return v;
+  }
+
+  // Height helpers: heights are stored and modeled in inches; shown to people as feet and inches (6'1.5").
+  function fmtHt(v) {
+    v = Math.round(v * 2) / 2; let ft = Math.floor(v / 12), inch = v - ft * 12;
+    if (inch >= 12) { ft += 1; inch = 0; }
+    return ft + "'" + (inch % 1 === 0 ? String(inch) : inch.toFixed(1)) + '"';
+  }
+  function parseHt(raw) {
+    const t = String(raw == null ? '' : raw).trim().toLowerCase(); if (t === '') return NaN;
+    let m = t.match(/^(\d{1,2})\s*(?:'|ft|feet|foot|-|\s)\s*(\d{1,2}(?:\.\d+)?)?\s*(?:"|in|inches)?$/);
+    if (m) return +m[1] * 12 + (m[2] ? +m[2] : 0);
+    m = t.match(/^(\d+(?:\.\d+)?)$/); if (m) { const n = +m[1]; return n >= 36 ? n : NaN; }
+    return NaN;
+  }
+  const isHt = (mt) => mt && mt.id === 'height';
+  const parseMetric = (mt, raw) => (isHt(mt) ? parseHt(raw) : (raw === '' || raw == null ? NaN : parseFloat(raw)));
+  const api = { fmtHt, parseHt, parseMetric, isHt, LEVELS, POSITIONS, FACTORS, RELIABILITY, SPREAD_BY_GRADE, Z, phaseOf, seasonWeight, popMean, prospectRange, probabilities, levers, typicalProfile, effectiveOffers, OFFER_LR };
+  root.D1Model = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+// Position-fit finder (shared by tools/posfit.js and the roadmap pages). Uses calculator/model.js.
+// The wingspan modifier and the 1.5x move trigger are plan rules (assumption D); everything else is the calculator model.
+(function (root) {
+  'use strict';
+  const M = (typeof module !== 'undefined' && module.exports) ? require('./model.js') : root.D1Model;
+const SKIP = new Set(['K', 'P', 'LS']);               // specialists are chosen by skill, not by the common metrics
+// ape index = wingspan - height (inches). Log-odds bonus per 2 inches above +2 (plan rule): long frames help these positions.
+const APE_K = { OL: 0.25, DL: 0.25, TE: 0.2, DB: 0.15, WR: 0.1, LB: 0.1, QB: 0.05, RB: 0 };
+const NEUTRAL = { gpaIdx: 1, coresIdx: 1, honorsIdx: 0, verifiedIdx: 0, campsIdx: 1, outreachIdx: 1, injuryIdx: 0, offers: {} };
+
+function fit(p) {
+  const ape = p.wingspan && p.height ? p.wingspan - p.height : null;
+  const out = [];
+  for (const pos of Object.keys(M.POSITIONS)) {
+    if (SKIP.has(pos)) continue;
+    const mets = M.POSITIONS[pos].metrics;
+    const values = {}; let used = 0;
+    for (const m of mets) if (p.values[m.id] != null) { values[m.id] = p.values[m.id]; used++; }
+    if (pos === 'QB' && p.values.throwvel == null) { out.push({ pos, used, skipped: true, why: 'needs throw velocity' }); continue; }   // QB is not judged on athleticism alone
+    if (used < 3) { out.push({ pos, used, skipped: true }); continue; }
+    const r = M.probabilities({ position: pos, grade: p.grade, week: p.week, values, ...NEUTRAL });
+    let lo = Math.log(r.p.d1 / (1 - r.p.d1));
+    const bonus = ape == null ? 0 : (APE_K[pos] || 0) * Math.max(-2, Math.min(2, (ape - 2) / 2));
+    const adj = 1 / (1 + Math.exp(-(lo + bonus)));
+    const gaps = [];
+    for (const m of mets) {
+      if (m.id === 'height' || values[m.id] == null) continue;
+      const rg = M.prospectRange(m, p.grade, p.week, 'd1');
+      const miss = m.dir * (values[m.id] - rg.p25);        // >=0 means at or above the D1 25th-percentile line
+      gaps.push({ id: m.id, value: values[m.id], p25: rg.p25, target: rg.target, ok: miss >= 0 });
+    }
+    out.push({ pos, used, pD1: r.p.d1, adjusted: adj, ape, bonus, gaps });
+  }
+  const ranked = out.filter((x) => !x.skipped).sort((a, b) => b.adjusted - a.adjusted);
+  const cur = p.current ? ranked.find((x) => x.pos === p.current) : null;
+  const best = ranked[0];
+  let advice;
+  const rel = M.RELIABILITY[p.grade];
+  if (!cur) advice = `Start at ${ranked.slice(0, 2).map((x) => x.pos).join(' or ')} (best fit now). Grade ${p.grade} measurements are only ${Math.round(rel * 100)}% reliable, so keep a second position and re-run after each test week.`;
+  else if (best.pos === cur.pos) advice = `Stay at ${cur.pos}: it is your best fit. Keep ${ranked[1].pos} as the second position on film.`;
+  else if (best.adjusted >= 1.5 * cur.adjusted && best.adjusted - cur.adjusted >= 0.01) advice = `Move candidate: ${best.pos} fits ${(best.adjusted / cur.adjusted).toFixed(1)}x better than ${cur.pos} (${(100 * best.adjusted).toFixed(1)}% vs ${(100 * cur.adjusted).toFixed(1)}% P(D1) on metrics alone). Start the switch only after TWO consecutive test weeks agree, and after you have 2-3 clips or practice reps at ${best.pos}.`;
+  else advice = `Stay at ${cur.pos} for now: ${best.pos} is not clearly better (needs 1.5x and +1 point; here ${(best.adjusted / cur.adjusted).toFixed(2)}x). Re-check at the next test week.`;
+  return { ape, ranked, advice, skippedList: out.filter((x) => x.skipped) };
+}
+
+
+  const api = { fit, APE_K };
+  root.PosFit = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+// Camp worth-it check. UMD: window.CampCheck / module.exports.
+// ALL weights are PLAN RULES (assumption D). There is no measured data on how much a camp raises the chance of an offer.
+// Evidence used: single-program prospect days with that program's staff evaluating are the most direct route; showcases are
+// only worth it when a program you want is attending; coaches mostly look at rising seniors and invited players (see 11-camps).
+(function (root, factory) { if (typeof module === 'object' && module.exports) module.exports = factory(); else root.CampCheck = factory(); })(typeof self !== 'undefined' ? self : this, function () {
+  const TYPES = {
+    prospect: { label: 'Single-school prospect day / ID camp (that program\'s staff runs it)', pts: 3 },
+    position: { label: 'Position-specific camp with college coaches (QB, OL/DL, K/P/LS, skill)', pts: 3 },
+    multi: { label: 'Multi-school regional camp or combine with college staffs present', pts: 2 },
+    team: { label: 'High-school team camp at a college (your team attends)', pts: 1 },
+    showcase: { label: 'Third-party showcase or "elite" camp', pts: 0 },
+    skill: { label: 'Skill / mechanics camp or clinic (passing, WR, blocking footwork, tackling): for improving, not for exposure', pts: 0 },
+    seven: { label: '7-on-7 tournament', pts: -1 },
+  };
+  function evaluateSkill(i) {
+    const R = [], ask = [], inst = []; let s = 0;
+    const add = (pts, txt) => { s += pts; R.push(txt + ' (' + (pts >= 0 ? '+' : '') + pts + ')'); };
+    add(i.coaches ? 2 : -1, i.coaches ? 'Coaches have a real track record (college, pro or proven high-school/position coaches)' : 'Coach credentials are unclear');
+    add(i.ratio ? 2 : -1, i.ratio ? 'Small groups with many reps per athlete' : 'Large groups, few reps each');
+    add(i.feedback ? 1 : 0, i.feedback ? 'You get video or written feedback to take home' : 'No take-home feedback');
+    add(i.fixes ? 2 : -1, i.fixes ? 'It fixes a specific weakness you found in film or testing' : 'No named weakness: you would be paying for generic reps');
+    if (i.promises) add(-5, 'Promises offers or recruiting exposure: a red flag (115)');
+    const c = +i.cost || 0; add(c <= 200 ? 0 : c <= 400 ? -1 : c <= 800 ? -2 : -3, 'Total cost $' + c);
+    add(i.grade === 12 ? -1 : 0, 'Grade ' + i.grade + (i.grade === 12 ? ': little time left to use the changes' : ': time to turn the changes into habits'));
+    const verdict = s >= 5 ? 'GO' : s >= 2 ? 'MAYBE' : 'SKIP';
+    ask.push('Who coaches each group, what is their background, and what is the athlete-to-coach ratio?');
+    ask.push('Can I see sample video or written feedback from a past camper at my position?');
+    ask.push('For tackling or blocking: how much live contact, and what is the injury policy? Look for head-out-of-the-play tackling and limited full-speed contact (36, 56)');
+    ask.push('What is the refund policy, and does anything depend on a recruiting promise? (it should not)');
+    if (verdict !== 'GO') { inst.push('Ask your trainer or school position coach to run the same drills for free and film your reps before and after'); inst.push('Watch college and high-school film of the technique, then drill it 15 minutes three times a week'); inst.push('Book one session with a position coach instead of a full camp'); }
+    return { score: s, verdict, reasons: R, ask, instead: inst, thresholds: 'Skill camp: 5+ go, 2-4 maybe, under 2 skip' };
+  }
+  function evaluate(i) {
+    if (i.type === 'skill') return evaluateSkill(i);
+    const R = [], ask = [], inst = []; let s = 0;
+    const T = TYPES[i.type] || TYPES.showcase; s += T.pts; R.push(`Type: ${T.label} (${T.pts >= 0 ? '+' : ''}${T.pts})`);
+    const tier = { target: 2, foundation: 2, reach: 0, none: -2 }[i.tier]; s += tier;
+    R.push(`School tier: ${i.tier === 'none' ? 'not on your list (-2)' : i.tier + ' (' + (tier >= 0 ? '+' : '') + tier + ')'}`);
+    const inv = { invite: 3, replied: 2, open: 0 }[i.invite]; s += inv;
+    R.push(`Invitation: ${{ invite: 'personal invite from the position coach (+3)', replied: 'coach has replied to you but no invite (+2)', open: 'open registration, no contact (0)' }[i.invite]}`);
+    const st = { hosting: 2, attending: 2, unknown: 0, none: -3 }[i.staff]; s += st;
+    R.push(`Staff on the field: ${{ hosting: 'the school hosting it coaches your position (+2)', attending: 'named staffs for your position are listed (+2)', unknown: 'unknown (0)', none: 'no college coaches (-3)' }[i.staff]}`);
+    const rd = i.ready ? 1 : -2; s += rd; R.push(i.ready ? 'Verified numbers and film are ready (+1)' : 'Numbers or film not ready: improve those first (-2)');
+    const gr = { 9: -2, 10: 0, 11: 1, 12: -1 }[i.grade]; s += gr;
+    R.push(`Grade ${i.grade}: ${{ 9: 'coaches rarely evaluate freshmen at camps, go to learn only (-2)', 10: 'first camp summer (0)', 11: 'main evaluation year (+1)', 12: 'staffs mostly look at rising seniors, check the school\'s rule on senior prospects (-1)' }[i.grade]}`);
+    const c = +i.cost || 0; const cp = c <= 300 ? 0 : c <= 600 ? -1 : c <= 1000 ? -2 : -3; const cpa = i.invite === 'invite' ? Math.max(cp, -1) : cp; s += cpa;
+    R.push(`Total cost $${c} (camp, travel, lodging, time): ${cpa} ${cpa < 0 ? '(' + (i.invite === 'invite' ? 'softened by a personal invite' : 'expensive for the access') + ')' : ''}`);
+    const verdict = s >= 7 ? 'GO' : s >= 4 ? 'MAYBE' : 'SKIP';
+    ask.push('Which coaches from my position group will be on the field, and can I get the staff list in writing?');
+    ask.push('How many athletes attend, and how many reps per player at my position?');
+    ask.push('Is testing laser-timed and verified, and do I get the results in writing?');
+    ask.push('What is the refund or deposit policy, and does attending change anything for my evaluation?');
+    if (verdict !== 'GO') {
+      inst.push('Email the position coach first: send film, verified numbers and one specific question about being evaluated; wait 2 weeks before paying');
+      inst.push('Cheaper verified numbers: school laser timing, a state track meet or a college testing day (04)');
+      inst.push('Better film: a second camera angle, a cut-up and two full games (04); this is cheaper than a camp and every coach sees it');
+      inst.push('Unofficial visit or junior day at a school that has replied; it costs travel only and puts you in front of the staff (05)');
+    }
+    return { score: s, verdict, reasons: R, ask, instead: inst };
+  }
+  return { TYPES, evaluate };
+});
+
+</script>
+<script>
+(function () {
+  'use strict';
+  const M = window.D1Model, PF = window.PosFit, CC = window.CampCheck;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  const POS_LIST = ['QB', 'RB', 'WR', 'TE', 'OL', 'DL', 'LB', 'DB', 'K', 'P', 'LS'];
+  const KEY = 'tm_v1';
+  const mem = {}; const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return mem[k] || null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } } };
+  const FACT = [['gpa', 'CORE GPA BAND (auto from slider)'], ['honors', 'RECOGNITION / PRODUCTION'], ['verified', 'HOW NUMBERS WERE MEASURED'], ['camps', 'CAMPS WITH D1 STAFF'], ['outreach', 'PERSONALIZED OUTREACH'], ['injury', 'HEALTH']];
+  const HAND_ADJ = 0.24;
+  const SW = []; for (let w = 1; w <= 52; w++) SW.push(M.seasonWeight(w)); const SWS = SW.reduce((a, b) => a + b, 0);
+  const CUM = []; SW.reduce((a, v, i) => (CUM[i] = a + v, a + v), 0);
+  const SHARE = { 9: 0.36, 10: 0.36, 11: 0.28, 12: 0.08 };
+  const E_PHYS = 0.25;
+  const share = (g, w) => { let s = 0; for (let k = 9; k < g; k++) s += SHARE[k]; return s + SHARE[g] * (CUM[w - 1] / SWS); };
+  const CAL = [['2026-08-01', '2026-08-31', 'DEAD'], ['2026-09-01', '2026-11-29', 'EVALUATION'], ['2026-11-30', '2026-12-31', 'DEAD'], ['2027-01-01', '2027-01-13', 'QUIET'], ['2027-01-14', '2027-01-31', 'CONTACT'], ['2027-02-01', '2027-02-28', 'DEAD'], ['2027-03-01', '2027-03-28', 'QUIET'], ['2027-03-29', '2027-05-23', 'CONTACT'], ['2027-05-24', '2027-06-02', 'DEAD'], ['2027-06-03', '2027-06-27', 'QUIET'], ['2027-06-28', '2027-08-31', 'DEAD']];
+  const CALCOL = { DEAD: 'var(--sig-red)', EVALUATION: 'var(--sig-amber)', QUIET: 'var(--sig-amber)', CONTACT: 'var(--sig-green)' };
+  const calFor = (w) => { const d = new Date(Date.UTC(2026, 7, 3 + (w - 1) * 7)).toISOString().slice(0, 10); const c = CAL.find((x) => d >= x[0] && d <= x[1]); return c ? c[2] : 'DEAD'; };
+  const nowWeek = () => { const n = new Date(); const y = n.getMonth() >= 7 ? n.getFullYear() : n.getFullYear() - 1; return Math.max(1, Math.min(52, Math.floor((n - new Date(y, 7, 1)) / (7 * 864e5)) + 1)); };
+  const NOW = nowWeek();
+  const fmtV = (m, v) => { if (v == null || Number.isNaN(v)) return '–'; if (m.id === 'height') return M.fmtHt(v); const dp = m.step < 0.2 ? 2 : m.step < 0.9 ? 1 : 0; return (m.unit === '%' ? Math.min(100, v) : v).toFixed(dp); };
+  const pctS = (p) => (p < 0.001 ? '<0.1' : p < 0.1 ? (p * 100).toFixed(1) : (p * 100).toFixed(p < 0.995 ? 1 : 0));
+  const gpaIdx = (g) => (g < 2.3 ? 0 : g < 3.0 ? 1 : g < 3.5 ? 2 : 3);
+  const posM = (pos) => M.POSITIONS[pos].metrics;
+  const popAt = (m, g, w) => M.popMean(m, g, w);
+  const rangeAt = (m, g, w, lv) => M.prospectRange(m, g, w, lv || 'd1');
+  const clone = (o) => JSON.parse(JSON.stringify(o));
+
+  // ----- state
+  function newProspect() { return { name: 'PROSPECT 01', pos: 'WR', grade: 11, week: 36, vals: {}, wing: {}, gpa: 3.2, fac: { honors: 0, verified: 1, camps: 0, outreach: 1, injury: 0 }, offers: { p4: 0, g5: 0, fcs: 0, other: 0 }, adh: 70, timing: 'laser', film: true, school: '', coach: '', hudl: '' }; }
+  const DEFAULT = () => ({ tab: 'simulator', dark: false, p: newProspect(), baseline: null, chartMetric: null, aud: 'all', ncaa: { eng: 2.0, math: 2.0, sci: 1.0, other: 3.0 }, led: { week: NOW, grade: 11, pos: 'WR' }, checks: {}, results: {}, roster: null, rsort: { k: 'd1', d: -1 }, guide: 'RM' });
+  let S = DEFAULT();
+  try { const j = JSON.parse(ls.get(KEY)); if (j && j.p) { S = Object.assign(DEFAULT(), j); S.p = Object.assign(newProspect(), j.p); } } catch (e) { /* defaults */ }
+  const save = () => ls.set(KEY, JSON.stringify(S));
+  let D = null, MAN = null, GUIDES = null;
+
+  // ----- model glue
+  const mapIdx = () => ({ gpaIdx: gpaIdx(S.p.gpa), coresIdx: coresOnPace(S.p.grade) ? 1 : 0, honorsIdx: S.p.fac.honors, verifiedIdx: S.p.timing === 'hand' ? 0 : S.p.fac.verified, campsIdx: S.p.fac.camps, outreachIdx: S.p.fac.outreach, injuryIdx: S.p.fac.injury });
+  function valuesOf(p) {
+    const out = {}; const vs = p.vals[p.pos] || {};
+    posM(p.pos).forEach((m) => { let v = vs[m.id]; if (v == null || Number.isNaN(v)) v = popAt(m, p.grade, p.week); out[m.id] = v; });
+    return out;
+  }
+  function inputOf(p, over) {
+    const v = valuesOf(p); const raw = Object.assign({}, v);
+    if (p.timing === 'hand' && v.forty != null) v.forty += HAND_ADJ;
+    const idx = mapIdxFor(p);
+    return Object.assign({ position: p.pos, grade: p.grade, week: p.week, values: v, offers: Object.assign({}, p.offers), _raw: raw }, idx, over || {});
+  }
+  function mapIdxFor(p) { return { gpaIdx: gpaIdx(p.gpa), coresIdx: p.coresPace === false ? 0 : (p === S.p ? (coresOnPace(p.grade) ? 1 : 0) : 1), honorsIdx: p.fac.honors, verifiedIdx: p.timing === 'hand' ? 0 : p.fac.verified, campsIdx: p.fac.camps, outreachIdx: p.fac.outreach, injuryIdx: p.fac.injury }; }
+  const tiers = (r) => { const p = r.p; return { p4: p.p4, g5: Math.max(0, p.fbs - p.p4), fcs: Math.max(0, p.d1 - p.fbs), pwo: Math.max(0, p.ncaa - p.d1), none: Math.max(0, 1 - p.ncaa), d1: p.d1, ncaa: p.ncaa, fbs: p.fbs }; };
+  const evalP = (p, over) => { const inp = inputOf(p, over); const r = M.probabilities(inp); return { inp, r, t: tiers(r) }; };
+  function projected(p, adhOverride) {   // plan projection: remaining training share x adherence x 0.25 sd on every non-height metric, evaluated in the spring of grade 12
+    const e = evalP(p); const used = share(p.grade, p.week); const rem = Math.max(0, 1 - used);
+    const v = {}; posM(p.pos).forEach((m) => { const x = e.inp.values[m.id]; v[m.id] = m.id === 'height' ? x : x + m.dir * m.sd * E_PHYS * ((adhOverride == null ? p.adh : adhOverride) / 100) * rem; });
+    return M.probabilities(Object.assign({}, e.inp, { grade: 12, week: 47, values: v }));
+  }
+
+  // ----- NCAA core audit
+  const CORE = [['eng', 'ENGLISH', 4, 'E/M/S'], ['math', 'MATH (ALG 1+)', 3, 'E/M/S'], ['sci', 'SCIENCE', 2, 'E/M/S'], ['other', 'SOCIAL SCIENCE + OTHER CORE', 7, '']];
+  const REQ_AT_START = { 9: 0, 10: 3, 11: 6.5, 12: 10 };
+  function coreCounts() { const n = S.ncaa; const ems = Math.min(n.eng, 4) + Math.min(n.math, 3) + Math.min(n.sci, 2); const total = ems + Math.min(n.other, 7); return { ems, total }; }
+  function coresOnPace(g) { const c = coreCounts(); return c.total >= REQ_AT_START[g] - 0.01 && (g < 12 || c.ems >= 7 - 0.01); }
+
+  // ----- bottleneck
+  function bottleneck(p) {
+    const e = evalP(p), v = e.inp.values, raw = e.inp._raw, issues = [], g = p.grade, w = p.week;
+    if (gpaIdx(p.gpa) === 0) issues.push({ sev: 100, code: `CORE GPA ${p.gpa.toFixed(2)}`, msg: 'BELOW THE 2.3 D1 MINIMUM: NOT ON TRACK TO QUALIFY · TUTOR PLAN AND COUNSELOR THIS WEEK' });
+    if (p === S.p && !coresOnPace(g)) issues.push({ sev: 95, code: 'CORE COURSES BEHIND', msg: `NEED ${REQ_AT_START[g]} CORES BEFORE GRADE ${g} STARTS · AUDIT SHOWS ${coreCounts().total.toFixed(1)} · FIX ON THE MANUAL TAB` });
+    if (p.fac.injury) issues.push({ sev: 88, code: 'INJURY LIMITING TRAINING', msg: 'FOLLOW THE LOWER-WEEK VERSION UNTIL CLEARED · TRAINER FIRST, TESTING SECOND' });
+    if (g >= 10 && !p.film) issues.push({ sev: 90, code: 'MISSING VARSITY FILM', msg: 'BUILD THE 30-SECOND OPEN (BEST 5–8 PLAYS) AND TWO FULL-GAME CUTUPS' });
+    if (p.timing === 'hand') issues.push({ sev: 85, code: 'HAND-TIMED 40 (+0.24S ADJ.)', msg: `RAW ${fmtV({ id: 'forty', step: 0.01 }, raw.forty)}S TREATED AS ${fmtV({ id: 'forty', step: 0.01 }, v.forty)}S · GET A LASER TIME AT A TEST WEEK` });
+    posM(p.pos).forEach((m) => {
+      if (m.id === 'height') return;
+      const rg = rangeAt(m, g, w), miss = m.dir * (rg.p25 - v[m.id]) / m.sd;   // sd units below the D1 25th-percentile line
+      if (miss > 0.05) issues.push({ sev: Math.min(99, 50 + miss * 55), code: `${m.label.toUpperCase()} −${miss.toFixed(1)} SD`, msg: `${fmtV(m, v[m.id])} ${m.unit.toUpperCase()} TRAILS THE D1 25TH-PERCENTILE LINE ${fmtV(m, rg.p25)} FOR GRADE ${g} WK ${w} · SEE SKILL TRAINING AND LIFT BLOCKS` });
+    });
+    if (g >= 10 && p.fac.outreach === 0) issues.push({ sev: 66, code: 'LOW OUTREACH', msg: 'FEWER THAN 10 SCHOOLS CONTACTED · BUILD A 40-SCHOOL LIST AND SEND PERSONAL EMAILS' });
+    if (g >= 11 && p.fac.camps === 0) issues.push({ sev: 64, code: 'NO CAMPS WITH D1 STAFF', msg: 'PICK COLLEGE-HOSTED CAMPS AT TARGET SCHOOLS · USE THE CAMP CHECK ON THE MANUAL TAB' });
+    if (p.adh < 60) issues.push({ sev: 62, code: `ADHERENCE ${p.adh}%`, msg: 'THE PLAN ONLY WORKS IF THE WEEKLY LINE IS DONE · RAISE TO 80%+ BEFORE ADDING ANYTHING' });
+    if (!issues.length) return { clear: true, code: 'NO CRITICAL BOTTLENECK', msg: 'EVERY METRIC IS AT OR ABOVE THE D1 25TH-PERCENTILE LINE AND THE ACADEMIC AND EXPOSURE FACTORS ARE IN PLACE · KEEP THE WEEKLY LINE' };
+    issues.sort((a, b) => b.sev - a.sev); return { clear: false, code: issues[0].code, msg: issues[0].msg };
+  }
+
+  // ----- header telemetry
+  function renderTelemetry(e) {
+    const p = S.p, m0 = posM(p.pos).find((m) => m.id === 'forty') || posM(p.pos)[0];
+    $('tel-name').textContent = `${p.name.toUpperCase()} · ${p.pos}`;
+    const cwk = S.tab === 'ledger' ? S.led.week : p.week, cal = calFor(cwk); const wEl = $('tel-window'); wEl.textContent = `${cal} · WK ${cwk}`; wEl.style.color = CALCOL[cal];
+    $('tel-m-label').textContent = (m0.id === 'forty' ? (p.timing === 'hand' ? 'ADJUSTED 40-YD' : 'VERIFIED 40-YD') : m0.label.toUpperCase());
+    $('tel-forty').innerHTML = `${fmtV(m0, e.inp.values[m0.id])}<span class="unit">${m0.unit.toUpperCase()}${m0.id === 'forty' ? ' · ' + p.timing.toUpperCase() : ''}</span>`;
+    const g = $('tel-gpa'); g.innerHTML = `${p.gpa.toFixed(2)}<span class="unit">${p.gpa >= 2.3 ? 'QUALIFIER' : 'AT RISK'}</span>`; g.style.color = p.gpa >= 2.3 ? 'var(--ink-primary)' : 'var(--sig-red)';
+    $('tel-adh').innerHTML = `${p.adh}%<span class="unit">WK ${String(S.led.week).padStart(2, '0')}</span>`;
+    const d = $('tel-d1'); d.textContent = pctS(e.t.d1) + '%'; d.style.color = e.t.d1 >= 0.75 ? 'var(--sig-green)' : e.t.d1 >= 0.1 ? 'var(--sig-amber)' : 'var(--ink-primary)';
+  }
+
+  // ----- 01 estimator
+  function buildPosStrip() {
+    $('pos-strip').innerHTML = POS_LIST.map((k) => `<button class="pos-btn ${S.p.pos === k ? 'active' : ''}" data-act="pos" data-pos="${k}">${k}</button>`).join('');
+  }
+  function buildSliders() {
+    const p = S.p, vals = valuesOf(p); let h = '';
+    posM(p.pos).forEach((m) => {
+      const a = popAt(m, 9, 1), b = popAt(m, 12, 52), lo = Math.min(a, b) - 3.3 * m.sd, hi = Math.max(a, b) + 3.3 * m.sd;
+      const step = m.id === 'height' ? 0.5 : m.step; const lo2 = m.id === 'height' ? Math.floor(lo) : lo, v = vals[m.id];
+      h += `<div class="field-group"><div class="field-header"><label class="field-label" for="sl_${m.id}">${esc(m.label.toUpperCase())}${m.dir < 0 ? ' (LOWER IS BETTER)' : ''}</label><span id="out_${m.id}" class="field-readout">${fmtV(m, v)}<span class="unit">${m.id === 'height' ? 'FT-IN' : esc(m.unit.toUpperCase())}</span></span></div>
+        <input id="sl_${m.id}" data-m="${m.id}" type="range" min="${Math.max(0, lo2).toFixed(2)}" max="${hi.toFixed(2)}" step="${step}" value="${v}" /></div>`;
+    });
+    $('metric-sliders').innerHTML = h;
+    $('metric-sliders').querySelectorAll('input[type=range]').forEach((el) => el.addEventListener('input', () => { (S.p.vals[S.p.pos] = S.p.vals[S.p.pos] || {})[el.dataset.m] = parseFloat(el.value); const m = posM(S.p.pos).find((x) => x.id === el.dataset.m); $('out_' + m.id).firstChild.textContent = fmtV(m, parseFloat(el.value)); save(); renderEstimator(); }));
+    const fs = $('factor-selects'); fs.innerHTML = '';
+    FACT.forEach(([k, label]) => {
+      if (k === 'gpa') return;
+      fs.insertAdjacentHTML('beforeend', `<div class="field-group"><div class="field-header"><label class="field-label" for="f_${k}">${label}</label></div><select id="f_${k}" class="select-input" data-f="${k}">${M.FACTORS[k].map((f, i) => `<option value="${i}">${esc(f[0])}</option>`).join('')}</select></div>`);
+      $('f_' + k).value = S.p.fac[k];
+    });
+    fs.querySelectorAll('select').forEach((el) => el.addEventListener('change', () => { S.p.fac[el.dataset.f] = +el.value; save(); renderEstimator(); }));
+  }
+  function syncInputs() {
+    const p = S.p;
+    $('in-name').value = p.name; $('in-grade').value = p.grade; $('in-week').value = p.week;
+    const wing = p.wing[p.pos] != null ? p.wing[p.pos] : (valuesOf(p).height || 70) + 2; $('sl-wing').value = wing; $('out-wing').innerHTML = `${M.fmtHt(+wing)}<span class="unit">FT-IN</span>`;
+    $('sl-gpa').value = p.gpa; $('out-gpa').innerHTML = `${p.gpa.toFixed(2)}<span class="unit">GPA</span>`;
+    $('sl-adh').value = p.adh; $('out-adh').innerHTML = `${p.adh}<span class="unit">%</span>`;
+    ['p4', 'g5', 'fcs', 'other'].forEach((k) => { $('o_' + k).value = p.offers[k]; });
+    ['laser', 'hand'].forEach((t) => { $('timing-' + t).classList.toggle('active', p.timing === t); $('timing-' + t).setAttribute('aria-pressed', String(p.timing === t)); });
+    $('film-yes').classList.toggle('active', p.film); $('film-no').classList.toggle('active', !p.film);
+  }
+  function wingOf(p) { if (p.wing[p.pos] != null) return +p.wing[p.pos]; const h = valuesOf(p).height; return h != null ? h + 2 : null; }   // default = neutral (+2 in ape index)
+  function renderEstimator() {
+    const p = S.p, e = evalP(p), pr = projected(p), pt = tiers(pr), p0 = tiers(projected(p, 0));
+    $('sim-tag').textContent = `${p.pos} · GR ${p.grade} · WK ${p.week} · ${Math.round(M.RELIABILITY[p.grade] * 100)}% RELIABLE`;
+    const cells = [['POWER 4 FBS', 'FULL', 'p4', 'var(--sig-amber)'], ['GROUP OF 5', 'FULL', 'g5', 'var(--sig-blue)'], ['FCS', 'AID', 'fcs', 'var(--sig-green)'], ['D2 / D3 / PWO', 'ROSTER', 'pwo', 'var(--ink-muted)']];
+    $('prob-grid').innerHTML = cells.map(([t, tag, k, col]) => `<div class="prob-cell"><div class="prob-tier-tag"><span>${t}</span><span>${tag}</span></div><div class="prob-kpi">${pctS(e.t[k])}<span class="unit">%</span></div><div class="meter-track"><div class="meter-fill" style="width:${Math.max(0.6, e.t[k] * 100)}%;background-color:${col}"></div></div><div class="prob-sub">≈ ${(e.t[k] * 500).toFixed(e.t[k] * 500 < 10 ? 1 : 0)} / 500 · SR YR PLAN ${pctS(pt[k])}%</div></div>`).join('') +
+      `<div class="prob-cell" style="grid-column:1/-1"><div class="prob-sub">NO COLLEGE FOOTBALL: ${pctS(e.t.none)}% · ANY NCAA: ${pctS(e.t.ncaa)}% · D1 TOTAL: <b>${pctS(e.t.d1)}%</b> NOW, <b>${pctS(pt.d1)}%</b> AT SENIOR YEAR WITH ${p.adh}% ADHERENCE (PLAN PROJECTION) VS <b>${pctS(p0.d1)}%</b> WITH NO TRAINING GAINS · GRADE ${p.grade} NUMBERS COUNT AT ${Math.round(M.RELIABILITY[p.grade] * 100)}% WEIGHT</div></div>`;
+    renderTelemetry(e);
+    const b = bottleneck(p), bx = $('bottleneck-box'); bx.classList.toggle('clear', b.clear);
+    $('bottleneck-tag').style.color = b.clear ? 'var(--sig-green)' : 'var(--sig-red)'; $('bottleneck-tag').textContent = `BOTTLENECK 01 // ${b.code}`; $('bottleneck-msg').textContent = b.msg;
+    // baseline diff
+    const bar = $('baseline-diff-bar');
+    if (S.baseline) { bar.classList.remove('hidden'); const bs = S.baseline, d = (a, c, dp, u, inv) => { const x = a - c; if (Math.abs(x) < 0.005) return '0'; const good = inv ? x < 0 : x > 0; return `<span style="color:${good ? 'var(--sig-green)' : 'var(--sig-red)'}">${x > 0 ? '+' : '−'}${Math.abs(x).toFixed(dp)}${u}</span>`; };
+      $('baseline-diff-metrics').innerHTML = `<span>DIFF VS BASELINE (${esc(bs.name.toUpperCase())}):</span><span>D1 ${d(e.t.d1 * 100, bs.d1 * 100, 1, ' PTS')}</span><span>P4 ${d(e.t.p4 * 100, bs.p4 * 100, 2, ' PTS')}</span><span>GPA ${d(p.gpa, bs.gpa, 2, '')}</span>`; } else bar.classList.add('hidden');
+    renderBullets(e); renderTraj(e); renderFit(e); renderTop();
+  }
+  function renderTop() { $('metric-btns').innerHTML = posM(S.p.pos).filter((m) => m.id !== 'height').map((m) => `<button class="seg-opt ${chartMetric() === m.id ? 'active' : ''}" data-act="cm" data-m="${m.id}">${esc((m.id === 'forty' ? '40-YD' : m.label).toUpperCase())}</button>`).join(''); }
+  const chartMetric = () => { const ms = posM(S.p.pos).filter((m) => m.id !== 'height'); return ms.some((m) => m.id === S.chartMetric) ? S.chartMetric : (ms.find((m) => m.id === 'forty') || ms[0]).id; };
+  function renderBullets(e) {
+    const p = S.p, g = p.grade, w = p.week; $('bench-pos').textContent = p.pos; $('bench-gr').textContent = g; $('bench-wk').textContent = w;
+    $('bench-tbody').innerHTML = posM(p.pos).map((m) => {
+      const v = e.inp.values[m.id], pop = popAt(m, g, w), fl = rangeAt(m, g, w).floor, q = rangeAt(m, g, w).p25, tg = rangeAt(m, g, w).target, p4 = rangeAt(m, g, w, 'p4').target;
+      const span = (p4 - pop) || 1, pos = (x) => Math.max(0, Math.min(100, 8 + ((x - pop) / span) * 84)); const better = (a, b2) => (m.dir > 0 ? a >= b2 : a <= b2);
+      const stamp = better(v, p4) ? '<span class="stamp stamp-amber">P4</span>' : better(v, tg) ? '<span class="stamp stamp-blue">D1 TARGET</span>' : better(v, q) ? '<span class="stamp stamp-green">D1 RANGE</span>' : better(v, fl) ? '<span class="stamp stamp-red">NEAR FLOOR</span>' : '<span class="stamp stamp-red">BELOW</span>';
+      const delta = m.dir * (v - q);
+      return `<tr><td><strong>${esc(m.label.toUpperCase())}</strong></td><td class="num" style="font-weight:700">${fmtV(m, v)}</td><td class="num" style="color:var(--ink-muted)">${fmtV(m, pop)}</td><td class="num" style="color:var(--ink-muted)">${fmtV(m, q)}</td><td class="num" style="color:var(--ink-muted)">${fmtV(m, tg)}</td><td class="num" style="color:var(--ink-muted)">${fmtV(m, p4)}</td>
+        <td><div class="bullet-wrap"><div class="bullet-band-g5" style="left:${pos(q)}%;width:${Math.max(2, pos(tg) - pos(q))}%"></div><div class="bullet-bar" style="width:${pos(v)}%"></div><div class="bullet-tick" style="left:${pos(fl)}%;background:var(--sig-green)"></div><div class="bullet-tick" style="left:${pos(tg)}%;background:var(--sig-blue)"></div><div class="bullet-tick" style="left:${pos(p4)}%;background:var(--sig-amber)"></div></div></td>
+        <td class="num" style="font-weight:700;color:${delta >= 0 ? 'var(--sig-green)' : 'var(--sig-red)'}">${delta >= 0 ? '+' : '−'}${m.id === 'height' ? Math.abs(delta).toFixed(1) + ' IN' : Math.abs(delta).toFixed(m.step < 0.2 ? 2 : 1) + ' ' + esc(m.unit.toUpperCase())}</td><td>${stamp}</td></tr>`;
+    }).join('');
+  }
+  function renderFit(e) {
+    const p = S.p, vals = Object.assign({}, e.inp.values); const wing = wingOf(p);
+    const r = PF.fit({ grade: p.grade, week: p.week, values: vals, height: vals.height, wingspan: wing, current: POS_LIST.slice(0, 8).includes(p.pos) ? p.pos : null });
+    const top = r.ranked.length ? r.ranked[0].adjusted : 1;
+    $('fit-tbody').innerHTML = r.ranked.map((x) => `<tr class="fitrow" ${x.pos === p.pos ? 'style="font-weight:700"' : ''}><td>${x.pos}${x.pos === p.pos ? ' (NOW)' : ''}</td><td style="width:42%"><div class="gbar"><span style="width:${Math.max(2, Math.round(100 * x.adjusted / top))}%"></span></div></td><td class="num">${(100 * x.adjusted).toFixed(1)}%</td><td class="num">${x.gaps.filter((q) => q.ok).length}/${x.gaps.length}</td></tr>`).join('') +
+      (r.skippedList.length ? `<tr><td colspan="4" class="note">NOT SCORED: ${r.skippedList.map((x) => esc(x.pos + (x.why ? ' (' + x.why + ')' : ''))).join(', ')}. K, P, LS ARE CHOSEN BY SKILL.</td></tr>` : '') +
+      `<tr><td colspan="4" class="note">APE INDEX (WINGSPAN − HEIGHT): ${r.ape == null ? 'ADD WINGSPAN' : (r.ape >= 0 ? '+' : '') + r.ape.toFixed(1) + ' IN' + (p.wing[p.pos] == null ? ' (DEFAULT: SET YOUR REAL WINGSPAN)' : '')}. THROW VELOCITY IS NEEDED TO SCORE QB.</td></tr>`;
+    $('fit-advice').textContent = ['K', 'P', 'LS'].includes(p.pos) ? 'Specialists are placed by kicking, punting and snapping skill; keep a field position as a backup (tip 48).' : r.advice;
+  }
+  // trajectory
+  function renderTraj(e) {
+    const p = S.p, mid = chartMetric(), m = posM(p.pos).find((x) => x.id === mid), svg = $('traj-svg');
+    const W = 780, H = 250, padL = 62, padR = 96, padT = 24, padB = 32, pw = W - padL - padR, ph = H - padT - padB;
+    const gws = []; for (let gw = 1; gw <= 208; gw += 4) gws.push(gw); gws.push(208);
+    const at = (gw) => ({ g: 9 + Math.floor((gw - 1) / 52), w: ((gw - 1) % 52) + 1 });
+    const pts = gws.map((gw) => { const { g, w } = at(gw); const r = rangeAt(m, g, w); return { gw, floor: r.floor, p25: r.p25, t: r.target, p75: r.p75, st: r.stretch, pop: popAt(m, g, w) }; });
+    const nowGw = (p.grade - 9) * 52 + p.week, cur = e.inp.values[m.id], used = share(p.grade, p.week);
+    const proj = (gw) => { const { g, w } = at(gw); const rem = Math.max(0, share(g, w) - used); return cur + (m.id === 'height' ? 0 : m.dir * m.sd * E_PHYS * (p.adh / 100) * rem); };
+    const logged = Object.keys(S.results).map((k) => k.split('|')).filter((a) => a[0] === p.pos && a[3] === mid).map((a) => ({ gw: (+a[1] - 9) * 52 + +a[2], v: parseFloat(S.results[a.join('|')]) })).filter((x) => !Number.isNaN(x.v));
+    const all = [...pts.flatMap((q) => [q.floor, q.st, q.pop]), cur, proj(208), ...logged.map((x) => x.v)]; let lo = Math.min(...all), hi = Math.max(...all); const pad = (hi - lo) * 0.1 || 1; lo -= pad; hi += pad;
+    const x = (gw) => padL + ((gw - 1) / 207) * pw, inv = m.dir < 0, y = (v) => { const n = (v - lo) / (hi - lo); return inv ? padT + n * ph : padT + (1 - n) * ph; };
+    const dk = S.dark, ink = dk ? '#EDE9E0' : '#111316', mute = dk ? '#949BA4' : '#525863', rule = dk ? '#2B3039' : '#CFC8B8', surf = dk ? '#14171B' : '#FAF8F3', grn = dk ? '#22C55E' : '#146C38', amb = dk ? '#F59E0B' : '#B45309', blu = dk ? '#60A5FA' : '#1D4ED8';
+    const path = (arr, f) => arr.map((q, i) => `${i ? 'L' : 'M'} ${x(q.gw).toFixed(1)} ${y(f(q)).toFixed(1)}`).join(' ');
+    const band = (a, b) => [...pts.map((q) => `${x(q.gw).toFixed(1)},${y(q[a]).toFixed(1)}`), ...pts.slice().reverse().map((q) => `${x(q.gw).toFixed(1)},${y(q[b]).toFixed(1)}`)].join(' ');
+    let grid = ''; for (let i = 0; i <= 4; i++) { const f = i / 4, v = inv ? lo + f * (hi - lo) : hi - f * (hi - lo), yy = padT + f * ph; grid += `<line x1="${padL}" y1="${yy}" x2="${padL + pw}" y2="${yy}" stroke="${rule}"/><text x="${padL - 8}" y="${yy + 4}" text-anchor="end" fill="${mute}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="600">${fmtV(m, v)}</text>`; }
+    [[1, 'YR 09'], [53, 'YR 10'], [105, 'YR 11'], [157, 'YR 12'], [208, 'SIGN']].forEach(([gw, l]) => { grid += `<line x1="${x(gw)}" y1="${padT}" x2="${x(gw)}" y2="${padT + ph}" stroke="${rule}" stroke-dasharray="3 3"/><text x="${x(gw)}" y="${H - 8}" text-anchor="middle" fill="${mute}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="600">${l}</text>`; });
+    const projPts = gws.filter((gw) => gw >= nowGw).map((gw) => ({ gw, v: proj(gw) })); const endP = projPts[projPts.length - 1] || { gw: 208, v: cur };
+    svg.innerHTML = grid + `<polygon points="${band('floor', 'st')}" fill="${ink}" fill-opacity="0.07"/><polygon points="${band('p25', 'p75')}" fill="${ink}" fill-opacity="0.10"/>` +
+      `<path d="${path(pts, (q) => q.pop)}" fill="none" stroke="${mute}" stroke-width="1.2" stroke-dasharray="3 3"/><path d="${path(pts, (q) => q.t)}" fill="none" stroke="${grn}" stroke-width="1.6" stroke-dasharray="5 4"/>` +
+      `<path d="${projPts.map((q, i) => `${i ? 'L' : 'M'} ${x(q.gw).toFixed(1)} ${y(q.v).toFixed(1)}`).join(' ')}" fill="none" stroke="${ink}" stroke-width="2.2"/>` +
+      logged.map((q) => `<circle cx="${x(q.gw)}" cy="${y(q.v)}" r="4" fill="${blu}" stroke="${ink}"/>`).join('') +
+      `<rect x="${x(nowGw) - 4}" y="${y(cur) - 4}" width="8" height="8" fill="${amb}" stroke="${ink}" stroke-width="1.5"/>` +
+      `<rect x="${padL + pw + 5}" y="${y(pts[pts.length - 1].t) - 9}" width="88" height="16" fill="${surf}"/><text x="${padL + pw + 7}" y="${y(pts[pts.length - 1].t) + 3}" fill="${grn}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">D1 MED ${fmtV(m, pts[pts.length - 1].t)}</text>` +
+      `<rect x="${padL + pw + 5}" y="${y(endP.v) - 9 + (Math.abs(y(endP.v) - y(pts[pts.length - 1].t)) < 16 ? 16 : 0)}" width="88" height="16" fill="${surf}"/><text x="${padL + pw + 7}" y="${y(endP.v) + 3 + (Math.abs(y(endP.v) - y(pts[pts.length - 1].t)) < 16 ? 16 : 0)}" fill="${ink}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700">PRJ ${fmtV(m, endP.v)}</text>` +
+      `<g id="ch" class="hidden"><line id="ch-l" x1="0" y1="${padT}" x2="0" y2="${padT + ph}" stroke="${amb}" stroke-width="1.5" stroke-dasharray="2 2"/><rect id="ch-b" x="0" y="${padT + 4}" width="170" height="38" fill="${ink}"/><text id="ch-1" x="0" y="${padT + 19}" fill="${surf}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="700"></text><text id="ch-2" x="0" y="${padT + 34}" fill="${surf}" font-family="JetBrains Mono,monospace" font-size="11" font-weight="600"></text></g>`;
+    const scrub = (cx) => { const r = svg.getBoundingClientRect(), rx = ((cx - r.left) / r.width) * W, cl = Math.max(padL, Math.min(padL + pw, rx)), gw = Math.max(1, Math.min(208, Math.round(((cl - padL) / pw) * 207) + 1)), a = at(gw), rg = rangeAt(m, a.g, a.w);
+      $('ch').classList.remove('hidden'); const bx = Math.max(padL + 2, Math.min(padL + pw - 172, cl > padL + pw - 190 ? cl - 176 : cl + 6)); $('ch-l').setAttribute('x1', cl); $('ch-l').setAttribute('x2', cl); $('ch-b').setAttribute('x', bx); $('ch-1').setAttribute('x', bx + 8); $('ch-2').setAttribute('x', bx + 8);
+      $('ch-1').textContent = `YR ${a.g} · WK ${a.w} · D1 25TH ${fmtV(m, rg.p25)}`; $('ch-2').textContent = `TARGET ${fmtV(m, rg.target)} · PRJ ${fmtV(m, proj(gw))}`; };
+    svg.onpointermove = (ev) => scrub(ev.clientX); svg.onpointerdown = (ev) => scrub(ev.clientX); svg.onpointerleave = () => { const c = $('ch'); if (c) c.classList.add('hidden'); };
+  }
+
+  // ----- 02 ledger
+  const Pd = () => D.pos[S.led.pos]; const rowsFor = () => Pd().rows.filter((r) => r[0] === S.led.grade);
+  const rowAt = (pos, g, w) => D.pos[pos].rows.find((r) => r[0] === g && r[1] === w);
+  const mv = (r, i, col) => r[7 + i * 7 + D.cols.indexOf(col)];
+  const dv = (r, i, col) => { const x = mv(r, i, col); return D.pos[S.led.pos].metrics[i].id === 'height' ? M.fmtHt(+x) : x; };
+  const PHK = (n) => (n.startsWith('In-season') ? 'In-season' : n.startsWith('Base') ? 'Base block' : n.startsWith('Build') ? 'Build block' : 'Peak block');
+  function weekItems(pos, g, w) {
+    const P = D.pos[pos], r = rowAt(pos, g, w), key = `${g}|${w}`, L = (k) => (P[k] || {})[key] || [], ph = PHK(r[3]);
+    const focus = (P.phaseGuide || D.phaseGuide)[ph];
+    return [
+      { code: '01', title: 'LIFT, FUEL & RECOVERY', items: [`LIFT FOCUS: ${focus}`].concat(r[r.length - 3], r[r.length - 2]) },
+      { code: '02', title: 'TECHNIQUE, FIT & FILM', items: [].concat(L('train'), L('fit'), r[r.length - 1]) },
+      { code: '03', title: 'RECRUITING & ACADEMICS', items: (r[6] ? r[6].split(' | ').map((a) => 'MILESTONE: ' + a) : []).concat(L('recruit'), r[r.length - 4]) },
+    ];
+  }
+  const ck = (pos, g, w, c, i) => `${pos}|${g}|${w}|${c}|${i}`;
+  const weekDone = (pos, g, w) => { const cols = weekItems(pos, g, w); let n = 0, d = 0; cols.forEach((c, ci) => c.items.forEach((_, i) => { n++; if (S.checks[ck(pos, g, w, ci, i)]) d++; })); return [d, n]; };
+  function renderLedger() {
+    if (!D) return;
+    const pos = S.led.pos, g = S.led.grade, w = S.led.week, r = rowAt(pos, g, w);
+    $('hm-gr').textContent = g; $('ledger-pos').value = pos;
+    $('ledger-grade').innerHTML = [9, 10, 11, 12].map((x) => `<button class="seg-opt ${x === g ? 'active' : ''}" data-act="lgrade" data-g="${x}">GR ${x}</button>`).join('');
+    const [d0, n0] = weekDone(pos, g, w); $('ledger-wk-tag').textContent = `WK ${String(w).padStart(2, '0')} · ${d0}/${n0} DONE`; $('ledger-wk-slider').value = w;
+    let hm = ''; for (let k = 1; k <= 52; k++) { const [d, n] = weekDone(pos, g, k); hm += `<div class="heat-cell ${d === n && n ? 'complete' : d ? 'partial' : ''} ${k === w ? 'current' : ''}" data-act="jump" data-w="${k}" title="WK ${k}: ${d}/${n}">${String(k).padStart(2, '0')}</div>`; }
+    $('heatmap-strip').innerHTML = hm;
+    const dl = (s) => { const [mm, dd] = s.split('-'); return ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'][+mm - 1] + ' ' + +dd; };
+    $('week-banner').innerHTML = `<div class="panel-header"><div class="panel-title"><span class="sec-code">WK ${String(w).padStart(2, '0')}</span> ${esc(r[3].toUpperCase())} · MON ${dl(r[2])} · ${calFor(w)} PERIOD${r[4] ? ' · <span class="chip c-test">TEST WEEK</span>' : ''}${r[5] ? ' · <span class="chip c-warn">DELOAD</span>' : ''}</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">${pos} · GRADE ${g}${w === NOW ? ' · THIS WEEK' : ''}</span></div>` +
+      (r[6] ? `<div class="panel-body"><b>${esc(r[6].split(' | ').join(' · '))}</b></div>` : '');
+    $('ledger-checklist-grid').innerHTML = weekItems(pos, g, w).map((c, ci) => `<div class="col-4"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">${c.code}</span> ${c.title}</div></div><div>${c.items.map((t, i) => { const dn = S.checks[ck(pos, g, w, ci, i)]; return `<div class="check-row ${dn ? 'done' : ''}" data-act="chk" data-c="${ci}" data-i="${i}"><div class="check-box">${dn ? '✓' : ''}</div><div class="check-text" style="font-size:13px;font-weight:500">${esc(t)}</div></div>`; }).join('')}</div></div></div>`).join('');
+    const days = (D.days || {})[`${g}|${w}`] || [];
+    const xl = (k) => ((Pd()[k] || {})[`${g}|${w}`] || []);
+    $('ledger-extra').innerHTML = `<div class="grid-12"><div class="col-6" style="grid-column:span 6"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">EXTRA</span> OPTIONAL EXTRA WORK (ONLY IF RECOVERED)</div></div><div class="look"><ul>${xl('extra').map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div></div></div><div class="col-6" style="grid-column:span 6"><div class="panel" style="height:100%"><div class="panel-header"><div class="panel-title"><span class="sec-code">LOWER</span> LOWER-WEEK VERSION (USE INSTEAD IF SICK, SORE OR TIRED)</div></div><div class="look"><ul>${xl('lower').map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div></div></div></div><div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">DAYS</span> DAY BY DAY THIS WEEK (EXACT DATES)</div></div><div class="look"><ul>${days.map((x) => `<li${String(x).startsWith('DATED:') ? ' style="font-weight:700"' : ''}>${esc(x)}</li>`).join('')}</ul></div></div>` + statsBlock(pos, g, w);
+    // scorecard
+    const mt = Pd().metrics, tst = !!r[4];
+    $('score-tbody').innerHTML = mt.map((m, i) => { const have = S.results[`${pos}|${g}|${w}|${m.id}`]; const x = have != null ? M.parseMetric(posM(pos)[i], have) : NaN; let st = '';
+      if (!Number.isNaN(x)) { const f = +mv(r, i, 'floor'), q = +mv(r, i, 'p25'), t = +mv(r, i, 'target'), s = +mv(r, i, 'stretch'), b = (a, c) => (posM(pos)[i].dir > 0 ? a >= c : a <= c); st = b(x, s) ? '<span class="chip c-top">AHEAD</span>' : b(x, t) ? '<span class="chip c-good">AT TARGET</span>' : b(x, q) ? '<span class="chip c-good">ON TRACK</span>' : b(x, f) ? '<span class="chip c-warn">BELOW 25TH</span>' : '<span class="chip c-bad">BELOW FLOOR</span>'; }
+      return `<tr><td><strong>${esc(m.label.toUpperCase())}</strong> <span class="mono" style="color:var(--ink-muted)">${esc(m.unit)}</span></td><td class="num">${tst ? `<input class="text-input" style="width:90px;text-align:right" data-res="${pos}|${g}|${w}|${m.id}" value="${esc(have == null ? '' : have)}" inputmode="decimal" aria-label="${esc(m.label)} result" />` : (have != null ? esc(have) : '–')}</td><td class="num">${dv(r, i, 'peer')}</td><td class="num">${dv(r, i, 'floor')}</td><td class="num">${dv(r, i, 'p25')}</td><td class="num"><b>${dv(r, i, 'target')}</b></td><td class="num">${dv(r, i, 'stretch')}</td><td class="num">${dv(r, i, 'p4')}</td><td>${st}</td></tr>`; }).join('');
+    renderTop2();
+  }
+  const renderTop2 = () => {};
+  // stats (game weeks)
+  function stLoad() { try { return JSON.parse(ls.get('rm_stats') || '{}'); } catch (e) { return {}; } }
+  function statsBlock(pos, g, w) {
+    const PD = D.pos[pos], lines = (PD.stat || {})[`${g}|${w}`] || [], SD = PD.statDefs, gi = SD.games.indexOf(w);
+    let h = `<div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">STATS</span> GAME STATS &amp; SEASON PACE THIS WEEK</div></div><div class="look"><ul>${lines.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div>`;
+    if (gi >= 0) { const St = stLoad(), key = (ww, id) => `${pos}|${g}|${ww}|${id}`;
+      h += '<div style="overflow-x:auto"><table class="data-table"><thead><tr><th>STAT</th><th class="num">THIS GAME</th><th class="num">SEASON</th><th class="num">PACE</th><th>STATUS</th></tr></thead><tbody>';
+      SD.defs.forEach((d) => { const lv = d.lv[g]; let n = 0, sum = 0; for (let k = 0; k <= gi; k++) { const v = parseFloat(St[key(SD.games[k], d.id)]); if (!Number.isNaN(v)) { n++; sum += v; } }
+        const cur = St[key(w, d.id)] || '', val = d.kind === 'sum' ? sum : (n ? sum / n : 0), mult = d.kind === 'sum' ? n : 1; let st = '';
+        if (n) { const [fl, t, s] = [lv[0] * mult, lv[1] * mult, lv[2] * mult], ok = (a, b) => (d.dir > 0 ? a >= b : a <= b); st = ok(val, s) ? '<span class="chip c-top">AHEAD</span>' : ok(val, t) ? '<span class="chip c-good">ON PACE</span>' : ok(val, fl) ? '<span class="chip c-warn">BEHIND</span>' : '<span class="chip c-bad">BELOW FLOOR</span>'; }
+        const f = (v) => (+v.toFixed(d.dec === 0 ? 0 : d.dec)).toString();
+        h += `<tr><td>${esc(d.label)} <span class="mono" style="color:var(--ink-muted)">${esc(d.unit)}</span></td><td class="num"><input class="text-input" style="width:80px;text-align:right" data-stat="${key(w, d.id)}" value="${esc(cur)}" inputmode="decimal" aria-label="${esc(d.label)} this game" /></td><td class="num">${n ? f(val) : '–'}</td><td class="num">${n ? f(lv[1] * mult) : '–'}</td><td>${st}</td></tr>`; });
+      h += '</tbody></table></div><div class="look"><span class="note">Targets are planning assumptions, not recruiting rules.</span></div>'; }
+    return h + '</div>';
+  }
+
+  // ----- 03 manual
+  function renderManual() {
+    renderCore(); renderOutreach(); renderPlaybook(); renderGuide();
+  }
+  function renderCore() {
+    $('core-tbody').innerHTML = CORE.map(([k, label, req, ems]) => `<tr><td><strong>${label}</strong> ${ems ? `<span class="mono" style="font-size:var(--text-meta);color:var(--ink-muted)">[${ems}]</span>` : ''}</td><td class="num">${req.toFixed(1)}</td><td class="num" style="font-weight:700">${S.ncaa[k].toFixed(1)}</td><td class="num"><button class="btn btn-sm" data-act="core" data-k="${k}" data-d="-0.5" aria-label="Decrease ${label}">−</button> <button class="btn btn-sm" data-act="core" data-k="${k}" data-d="0.5" aria-label="Increase ${label}">+</button></td></tr>`).join('');
+    const c = coreCounts(), g = S.p.grade, need = REQ_AT_START[g], ok = coresOnPace(g), box = $('ncaa-audit-result');
+    const col = ok ? 'var(--sig-green)' : 'var(--sig-red)'; box.style.borderColor = col; box.style.background = ok ? 'var(--sig-green-bg)' : 'var(--sig-red-bg)';
+    $('ncaa-badge').style.color = col; $('ncaa-badge').textContent = ok ? `✓ ON PACE FOR GRADE ${g}` : `✗ BEHIND FOR GRADE ${g}`;
+    $('ncaa-counts').textContent = `${c.total.toFixed(1)} / 16 CORE · ${c.ems.toFixed(1)} E/M/S (NEED 7 OF THE FIRST 10)`;
+    $('ncaa-detail').textContent = ok ? `${Math.max(0, 16 - c.total).toFixed(1)} CORE CREDITS REMAINING · 10/7 DEADLINE: BEFORE THE 7TH SEMESTER STARTS` : `PLAN RULE: ${need} CORES BEFORE GRADE ${g} STARTS (${c.total.toFixed(1)} DONE) · TALK TO THE COUNSELOR ABOUT CREDIT RECOVERY NOW`;
+  }
+  function renderOutreach() {
+    const p = S.p, v = valuesOf(p), cls = 2026 + (13 - p.grade), ht = v.height != null ? M.fmtHt(v.height).replace('"', '') + '"' : '', wt = v.weight != null ? Math.round(v.weight) + ' lb' : '', f = v.forty != null ? v.forty.toFixed(2) + ' laser' : '';
+    const school = $('out-school').value || '[School]', coach = $('out-coach').value || '[Last name]', hudl = $('out-hudl').value || '[Hudl link]';
+    let bio = `${p.pos} | Class of ${cls} | ${ht} ${wt}${f ? ' | ' + f : ''} | ${p.gpa.toFixed(2)} GPA | ${hudl}`.replace(/\s+/g, ' ').trim();
+    if (bio.length > 160) bio = bio.slice(0, 157) + '…'; $('x-bio-box').textContent = bio; $('x-len-tag').textContent = `${bio.length} / 160 CHARS`; $('x-len-tag').style.color = bio.length > 160 ? 'var(--sig-red)' : 'var(--ink-primary)';
+    $('email-box').textContent = `Subject: ${p.name}, ${p.pos}, Class of ${cls}\n\nCoach ${coach},\n\nMy name is ${p.name}, a ${p.pos} in the class of ${cls}. I am ${ht}, ${wt}${f ? ', ' + f : ''}, with a ${p.gpa.toFixed(2)} core GPA. I am interested in ${school} because [one specific reason]. My film is here: ${hudl}.\n\nI will be at [camp or game date]. Could you tell me what you need to see from me to be evaluated?\n\nThank you for your time.\n${p.name}\n[Phone] · [Coach name and phone]`;
+  }
+  function renderPlaybook() {
+    const q = ($('pb-search').value || '').toLowerCase(), a = S.aud;
+    ['all', 'coach', 'player', 'parent'].forEach((k) => $('pb-aud-' + k).classList.toggle('active', a === k));
+    const list = MAN.filter((x) => (a === 'all' || x.aud === a) && (!q || (x.title + x.lead + x.body + x.tag).toLowerCase().includes(q)));
+    $('pb-count-tag').textContent = `SHOWING ${list.length} / 40`;
+    $('pb-grid').innerHTML = list.map((x) => `<div class="pb-card"><div class="pb-card-head"><span class="pb-num">${String(x.id).padStart(2, '0')}</span><span class="mono" style="font-size:var(--text-meta);font-weight:700;color:var(--ink-muted)">${esc(x.aud.toUpperCase())} · ${esc(x.tag)}</span></div><div class="pb-title">${esc(x.title)}</div><div class="pb-body"><span class="pb-lead">${esc(x.lead)}</span> ${esc(x.body)}</div>${x.where ? `<div class="tag-where">WHERE IN THE PLAYBOOK: ${esc(x.where.replace(/`/g, ''))}</div>` : ''}${x.detail ? `<details class="pbd"><summary>PLAYBOOK DETAIL</summary><div class="prose" style="padding:6px 0">${md(x.detail)}</div></details>` : ''}</div>`).join('') || '<div class="panel-body mono">NO MATCHES</div>';
+  }
+  function renderGuide() { const g = GUIDES.find((x) => x.id === S.guide) || GUIDES[0]; $('guide-sel').value = g.id; $('guide-view').innerHTML = md(g.md); }
+  // markdown renderer (headings, lists, tables, code, quotes, bold, italics, inline code)
+  function md(src) {
+    const inl = (t) => esc(t).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<i>$2</i>').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+    const L = src.split('\n'); let h = '', i = 0;
+    while (i < L.length) {
+      const l = L[i];
+      if (/^```/.test(l)) { let b = ''; i++; while (i < L.length && !/^```/.test(L[i])) b += esc(L[i++]) + '\n'; i++; h += `<pre><code>${b}</code></pre>`; continue; }
+      let m = l.match(/^(#{1,4}) (.*)$/); if (m) { h += `<h${Math.min(3, m[1].length)}>${inl(m[2])}</h${Math.min(3, m[1].length)}>`; i++; continue; }
+      if (/^---+\s*$/.test(l)) { h += '<hr>'; i++; continue; }
+      if (/^\|/.test(l) && /^\|[\s:|-]+\|?\s*$/.test(L[i + 1] || '')) { const cells = (s) => s.replace(/^\||\|\s*$/g, '').split('|').map((c) => c.trim()); const hd = cells(l); i += 2; let rows = ''; while (i < L.length && /^\|/.test(L[i])) { rows += '<tr>' + cells(L[i]).map((c) => `<td>${inl(c)}</td>`).join('') + '</tr>'; i++; } h += `<table><thead><tr>${hd.map((c) => `<th>${inl(c)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>`; continue; }
+      if (/^>/.test(l)) { let b = ''; while (i < L.length && /^>/.test(L[i])) b += L[i++].replace(/^>\s?/, '') + ' '; h += `<blockquote>${inl(b)}</blockquote>`; continue; }
+      if (/^\s*([-*]|\d+\.) /.test(l)) { const ord = /^\s*\d+\./.test(l); let b = ''; while (i < L.length && /^\s*([-*]|\d+\.) /.test(L[i])) { b += `<li>${inl(L[i].replace(/^\s*([-*]|\d+\.) /, ''))}</li>`; i++; } h += ord ? `<ol>${b}</ol>` : `<ul>${b}</ul>`; continue; }
+      if (!l.trim()) { i++; continue; }
+      let b = l; i++; while (i < L.length && L[i].trim() && !/^(#|```|\||>|\s*([-*]|\d+\.) |---)/.test(L[i])) b += ' ' + L[i++]; h += `<p>${inl(b)}</p>`;
+    }
+    return h;
+  }
+
+  // ----- 04 roster
+  function seedRoster() {
+    const mk = (name, pos, grade, week, how, gpa, adh, fac) => { const p = Object.assign(newProspect(), { name, pos, grade, week, gpa, adh, vals: {}, fac: Object.assign({ honors: 0, verified: 1, camps: 1, outreach: 1, injury: 0 }, fac || {}), school: '', coach: '', hudl: '' });
+      p.vals[pos] = {}; posM(pos).forEach((m) => { const r = rangeAt(m, grade, week); p.vals[pos][m.id] = how === 'avg' ? popAt(m, grade, week) : how === 'p25' ? r.p25 : r.target; }); return p; };
+    return [mk('SAMPLE 01', 'WR', 11, 36, 'p25', 3.3, 85), mk('SAMPLE 02', 'DL', 12, 36, 'target', 2.9, 90), mk('SAMPLE 03', 'OL', 11, 36, 'avg', 3.7, 92), mk('SAMPLE 04', 'DB', 10, 36, 'p25', 3.1, 80), mk('SAMPLE 05', 'LB', 12, 36, 'avg', 2.2, 70), mk('SAMPLE 06', 'QB', 9, 36, 'avg', 3.6, 75)];
+  }
+  function rosterRow(p) { const e = evalP(Object.assign({}, p, { coresPace: true })), b = bottleneck(Object.assign({}, p)); const v = e.inp.values, ht = v.height != null ? M.fmtHt(v.height) : '–', wt = v.weight != null ? Math.round(v.weight) : '–'; return { p, e, b, ht, wt, f40: v.forty != null ? v.forty.toFixed(2) : '–' }; }
+  function renderRoster() {
+    if (!S.roster) { S.roster = seedRoster(); save(); }
+    const q = ($('roster-search').value || '').toLowerCase(), k = S.rsort.k, d = S.rsort.d;
+    const rows = S.roster.map((p, i) => Object.assign(rosterRow(p), { i })).filter((r) => !q || (r.p.name + r.p.pos).toLowerCase().includes(q));
+    const val = (r) => ({ name: r.p.name, pos: r.p.pos, grade: r.p.grade, gpa: r.p.gpa, adh: r.p.adh, p4: r.e.t.p4, g5: r.e.t.g5, fcs: r.e.t.fcs, d1: r.e.t.d1 }[k]);
+    rows.sort((a, b) => { const x = val(a), y = val(b); return (typeof x === 'string' ? x.localeCompare(y) : x - y) * d; });
+    $('roster-tbody').innerHTML = rows.map((r) => `<tr><td><strong>${esc(r.p.name.toUpperCase())}</strong></td><td>${r.p.pos}</td><td class="num">${r.p.grade}</td><td class="num">${r.ht} / ${r.wt}</td><td class="num">${r.f40}</td><td class="num" style="color:${r.p.gpa < 2.3 ? 'var(--sig-red)' : 'inherit'}">${r.p.gpa.toFixed(2)}</td><td class="num">${r.p.adh}%</td><td class="num">${pctS(r.e.t.p4)}%</td><td class="num">${pctS(r.e.t.g5)}%</td><td class="num">${pctS(r.e.t.fcs)}%</td><td class="num" style="font-weight:700">${pctS(r.e.t.d1)}%</td><td class="mono" style="font-size:var(--text-meta);color:${r.b.clear ? 'var(--sig-green)' : 'var(--sig-red)'}">${esc(r.b.code)}</td><td><button class="btn btn-sm" data-act="loadr" data-i="${r.i}">LOAD</button> <button class="btn btn-sm" data-act="delr" data-i="${r.i}" aria-label="Remove">×</button></td></tr>`).join('') || '<tr><td colspan="13" class="mono">NO ROWS</td></tr>';
+  }
+
+  // ----- csv modal
+  let csvMode = 'position';
+  const ROSTER_COLS = ['name', 'pos', 'grade', 'week', 'gpa', 'adh', 'timing', 'film', 'honors', 'verified', 'camps', 'outreach', 'injury'];
+  function openCsv(mode) {
+    csvMode = mode; $('csv-modal').classList.remove('hidden'); $('csv-status').classList.add('hidden'); const ta = $('csv-textarea');
+    if (mode === 'roster') {
+      const mids = ['height', 'weight', 'forty', 'vertical', 'agility', 'bench', 'throwvel']; $('csv-title').textContent = 'ROSTER CSV'; $('csv-hint').textContent = 'COLUMNS: ' + ROSTER_COLS.concat(mids).join(',') + ' · HEIGHT IN INCHES · PASTE ROWS AND APPLY (REPLACES THE ROSTER)'; $('csv-apply').classList.remove('hidden');
+      ta.value = [ROSTER_COLS.concat(mids).join(',')].concat(S.roster.map((p) => ROSTER_COLS.map((c) => ({ honors: p.fac.honors, verified: p.fac.verified, camps: p.fac.camps, outreach: p.fac.outreach, injury: p.fac.injury, film: p.film ? 1 : 0 }[c] ?? p[c])).concat(mids.map((id) => (p.vals[p.pos] && p.vals[p.pos][id] != null ? p.vals[p.pos][id] : ''))).map((x) => `"${String(x).replace(/"/g, '""')}"`).join(','))).join('\n');
+    } else {
+      const pos = S.led.pos, g = S.led.grade; $('csv-title').textContent = `${pos} PLAN · GRADE ${g}`; $('csv-hint').textContent = 'WEEKLY PLAN EXPORT (READ-ONLY): COPY INTO A SPREADSHEET'; $('csv-apply').classList.add('hidden');
+      const q = (x) => `"${String(x).replace(/"/g, '""')}"`; ta.value = ['week,week_of,phase,test,deload,action,done_items,total_items'].concat(rowsForPos(pos, g).map((r) => { const [d, n] = weekDone(pos, g, r[1]); return [r[1], r[2], r[3], r[4] ? 'TEST' : '', r[5] ? 'deload' : '', r[6], d, n].map(q).join(','); })).join('\n');
+    }
+  }
+  const rowsForPos = (pos, g) => D.pos[pos].rows.filter((r) => r[0] === g);
+  function parseCsv(t) { const rows = []; let cur = [], f = '', q = false; for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { cur.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; cur.push(f); rows.push(cur); cur = []; f = ''; } else f += c; } if (f !== '' || cur.length) { cur.push(f); rows.push(cur); } return rows.filter((r) => r.some((x) => x !== '')); }
+  function applyCsv() {
+    const rows = parseCsv($('csv-textarea').value), hd = rows.shift() || [], ix = (c) => hd.indexOf(c), out = [];
+    const bad = (m) => { $('csv-status').textContent = m; $('csv-status').classList.remove('hidden'); };
+    if (ix('name') < 0 || ix('pos') < 0) return bad('HEADER MUST INCLUDE name AND pos');
+    for (const r of rows) { const pos = (r[ix('pos')] || '').toUpperCase(); if (!POS_LIST.includes(pos)) return bad('UNKNOWN POSITION: ' + pos); const g = (c, d) => (ix(c) >= 0 && r[ix(c)] !== '' ? r[ix(c)] : d);
+      const p = Object.assign(newProspect(), { name: String(g('name', 'PLAYER')), pos, grade: Math.max(9, Math.min(12, +g('grade', 11))), week: [20, 36, 47].includes(+g('week', 36)) ? +g('week', 36) : 36, gpa: +g('gpa', 3), adh: +g('adh', 70), timing: g('timing', 'laser') === 'hand' ? 'hand' : 'laser', film: String(g('film', '1')) !== '0', vals: {}, fac: { honors: +g('honors', 0), verified: +g('verified', 1), camps: +g('camps', 0), outreach: +g('outreach', 1), injury: +g('injury', 0) } });
+      p.vals[pos] = {}; posM(pos).forEach((m) => { const v = parseFloat(g(m.id, '')); if (!Number.isNaN(v)) p.vals[pos][m.id] = v; }); out.push(p); }
+    S.roster = out; save(); renderRoster(); $('csv-modal').classList.add('hidden');
+  }
+
+  // ----- command palette
+  let cmdItems = [], cmdSel = 0;
+  function buildCmds() {
+    const c = [['TAB', '01 ESTIMATOR', () => tab('simulator')], ['TAB', '02 WEEKLY LEDGER', () => tab('ledger')], ['TAB', '03 MANUAL + GUIDES', () => tab('manual')], ['TAB', '04 ROSTER', () => tab('roster')], ['ACTION', 'TOGGLE NIGHT FILM', theme], ['ACTION', 'EXPORT PLAN CSV', () => openCsv('position')], ['ACTION', 'ROSTER CSV', () => openCsv('roster')], ['ACTION', 'JUMP TO THIS WEEK', () => { S.led.week = NOW; tab('ledger'); }], ['ACTION', 'RESET ALL', reset]];
+    POS_LIST.forEach((k) => c.push(['POSITION', k + ' · ' + M.POSITIONS[k].name.toUpperCase(), () => setPos(k)]));
+    if (GUIDES) GUIDES.forEach((g) => c.push(['GUIDE', g.title.toUpperCase().slice(0, 70), () => { S.guide = g.id; tab('manual'); renderGuide(); $('guide-view').scrollIntoView(); }]));
+    return c;
+  }
+  function renderCmd() { const q = $('cmd-input').value.toLowerCase(); cmdItems = buildCmds().filter((x) => !q || (x[0] + ' ' + x[1]).toLowerCase().includes(q)).slice(0, 14); cmdSel = Math.min(cmdSel, Math.max(0, cmdItems.length - 1)); $('cmd-list').innerHTML = cmdItems.map((x, i) => `<div class="cmd-item ${i === cmdSel ? 'selected' : ''}" data-act="cmdrun" data-i="${i}"><span>${esc(x[1])}</span><span class="cmd-cat mono">${x[0]}</span></div>`).join(''); }
+  function openCmd() { $('cmd-modal').classList.remove('hidden'); $('cmd-input').value = ''; cmdSel = 0; renderCmd(); $('cmd-input').focus(); }
+  const closeCmd = () => $('cmd-modal').classList.add('hidden');
+
+  // ----- actions
+  function tab(t) {
+    S.tab = t; ['simulator', 'ledger', 'manual', 'roster'].forEach((k) => { $('view-' + k).classList.toggle('hidden', k !== t); $('tab-' + k).classList.toggle('active', k === t); $('tab-' + k).setAttribute('aria-selected', String(k === t)); });
+    save(); try { if (location.hash !== '#' + t) history.replaceState(null, '', '#' + t); } catch (e) { /* sandbox */ }
+    renderAll(); window.scrollTo(0, 0);
+  }
+  function theme() { S.dark = !S.dark; document.documentElement.classList.toggle('dark', S.dark); $('theme-label').textContent = S.dark ? 'DAY FILM' : 'NIGHT FILM'; save(); renderAll(); }
+  function reset() { S = DEFAULT(); save(); document.documentElement.classList.remove('dark'); init2(); }
+  function setPos(k) { S.p.pos = k; S.led.pos = k; if (D) $('ledger-pos').value = k; save(); buildPosStrip(); buildSliders(); syncInputs(); renderAll(); }
+  function renderAll() { if (!D) return; renderEstimator(); renderLedger(); if (S.tab === 'manual') { renderManual(); } if (S.tab === 'roster') renderRoster(); }
+  function archetype(a) { const p = S.p; p.vals[p.pos] = {}; posM(p.pos).forEach((m) => { const r = rangeAt(m, p.grade, p.week); p.vals[p.pos][m.id] = a === 'avg' ? popAt(m, p.grade, p.week) : a === 'p25' ? r.p25 : r.target; }); delete p.wing[p.pos]; save(); buildSliders(); syncInputs(); renderAll(); }
+  function copyEl(id) { const t = $(id).textContent; try { navigator.clipboard.writeText(t); } catch (e) { /* refused */ } const b = document.querySelector(`[data-el="${id}"]`); if (b) { const o = b.textContent; b.textContent = 'COPIED'; setTimeout(() => { b.textContent = o; }, 1200); } }
+  function loadLogged() {
+    const p = S.p, here = (p.grade - 9) * 52 + p.week, best = {};
+    Object.keys(S.results).forEach((k) => { const [pos, g, w, id] = k.split('|'); if (pos !== p.pos) return; const gw = (+g - 9) * 52 + +w; if (gw <= here && (!best[id] || gw > best[id].gw)) best[id] = { gw, v: parseFloat(S.results[k]) }; });
+    p.vals[p.pos] = p.vals[p.pos] || {}; Object.keys(best).forEach((id) => { if (!Number.isNaN(best[id].v)) p.vals[p.pos][id] = best[id].v; }); save(); buildSliders(); renderAll(); tab('simulator');
+  }
+
+  document.addEventListener('click', (ev) => {
+    const t = ev.target.closest('[data-act]'); if (!t) return; const a = t.dataset.act;
+    if (a === 'backdrop') { if (ev.target === t) { closeCmd(); $('csv-modal').classList.add('hidden'); } return; }
+    if (a === 'tab') tab(t.dataset.tab); else if (a === 'cmd') openCmd(); else if (a === 'theme') theme(); else if (a === 'reset') reset(); else if (a === 'csv') openCsv(t.dataset.mode);
+    else if (a === 'closecmd') closeCmd(); else if (a === 'closecsv') $('csv-modal').classList.add('hidden'); else if (a === 'csvcopy') { try { navigator.clipboard.writeText($('csv-textarea').value); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY TO CLIPBOARD'; }, 1200); } catch (e) { /* refused */ } } else if (a === 'csvapply') applyCsv();
+    else if (a === 'pos') setPos(t.dataset.pos); else if (a === 'arch') archetype(t.dataset.a);
+    else if (a === 'timing') { S.p.timing = t.dataset.t; save(); syncInputs(); renderEstimator(); } else if (a === 'film') { S.p.film = t.dataset.v === '1'; save(); syncInputs(); renderEstimator(); }
+    else if (a === 'snap') { const e = evalP(S.p); S.baseline = { name: S.p.name, d1: e.t.d1, p4: e.t.p4, gpa: S.p.gpa }; save(); renderEstimator(); } else if (a === 'clearsnap') { S.baseline = null; save(); renderEstimator(); }
+    else if (a === 'addroster') { if (!S.roster) S.roster = seedRoster(); S.roster.push(clone(S.p)); save(); tab('roster'); } else if (a === 'cm') { S.chartMetric = t.dataset.m; save(); renderEstimator(); }
+    else if (a === 'lgrade') { S.led.grade = +t.dataset.g; save(); renderLedger(); } else if (a === 'jump') { S.led.week = +t.dataset.w; save(); renderLedger(); renderTelemetry(evalP(S.p)); }
+    else if (a === 'step') { S.led.week = Math.max(1, Math.min(52, S.led.week + +t.dataset.d)); save(); renderLedger(); } else if (a === 'thisweek') { S.led.week = NOW; save(); renderLedger(); }
+    else if (a === 'chk') { const k = ck(S.led.pos, S.led.grade, S.led.week, t.dataset.c, t.dataset.i); if (S.checks[k]) delete S.checks[k]; else S.checks[k] = 1; save(); renderLedger(); }
+    else if (a === 'complete') { weekItems(S.led.pos, S.led.grade, S.led.week).forEach((c, ci) => c.items.forEach((_, i) => { S.checks[ck(S.led.pos, S.led.grade, S.led.week, ci, i)] = 1; })); save(); renderLedger(); }
+    else if (a === 'loadlogged') loadLogged(); else if (a === 'core') { S.ncaa[t.dataset.k] = Math.max(0, S.ncaa[t.dataset.k] + +t.dataset.d); save(); renderAll(); }
+    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'aud') { S.aud = t.dataset.a; save(); renderPlaybook(); }
+    else if (a === 'campgo') campGo(); else if (a === 'sort') { S.rsort = { k: t.dataset.k, d: S.rsort.k === t.dataset.k ? -S.rsort.d : -1 }; save(); renderRoster(); }
+    else if (a === 'loadr') { S.p = Object.assign(newProspect(), clone(S.roster[+t.dataset.i])); save(); init2(); tab('simulator'); } else if (a === 'delr') { S.roster.splice(+t.dataset.i, 1); save(); renderRoster(); }
+    else if (a === 'cmdrun') { const it = cmdItems[+t.dataset.i]; closeCmd(); if (it) it[2](); }
+  });
+  document.addEventListener('change', (ev) => {
+    const el = ev.target;
+    if (el.dataset && el.dataset.stat) { const St = stLoad(); if (el.value.trim() === '') delete St[el.dataset.stat]; else St[el.dataset.stat] = el.value.trim(); ls.set('rm_stats', JSON.stringify(St)); renderLedger(); }
+    else if (el.dataset && el.dataset.res) { if (el.value.trim() === '') delete S.results[el.dataset.res]; else S.results[el.dataset.res] = el.value.trim(); save(); renderLedger(); renderEstimator(); }
+  });
+  function campGo() {
+    const g = S.p.grade, r = CC.evaluate({ type: $('cc_type').value, tier: $('cc_tier').value, invite: $('cc_invite').value, staff: $('cc_staff').value, cost: $('cc_cost').value, ready: $('cc_ready').checked, grade: g, coaches: $('cs_coaches').checked, ratio: $('cs_ratio').checked, feedback: $('cs_feedback').checked, fixes: $('cs_fixes').checked, promises: $('cs_promises').checked });
+    const cls = r.verdict === 'GO' ? 'c-good' : r.verdict === 'MAYBE' ? 'c-warn' : 'c-bad';
+    $('cc_out').innerHTML = `<div><span class="chip ${cls}">${r.verdict}</span> <b class="mono">SCORE ${r.score}</b> <span class="note">(${esc(r.thresholds || '7+ go, 4-6 maybe, under 4 skip')}; grade ${g})</span></div><div class="look"><b>Why</b><ul>${r.reasons.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div><div class="look"><b>Ask before paying</b><ul>${r.ask.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div>` + (r.instead.length ? `<div class="look"><b>Spend on this instead</b><ul>${r.instead.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div>` : '');
+  }
+
+  // ----- input wiring
+  function wire() {
+    $('in-name').addEventListener('input', () => { S.p.name = $('in-name').value; save(); renderEstimator(); if (S.tab === 'manual') renderOutreach(); });
+    $('in-grade').addEventListener('change', () => { S.p.grade = +$('in-grade').value; S.led.grade = S.p.grade; save(); buildSliders(); renderAll(); });
+    $('in-week').addEventListener('change', () => { S.p.week = +$('in-week').value; save(); buildSliders(); renderAll(); });
+    $('sl-wing').addEventListener('input', () => { S.p.wing[S.p.pos] = +$('sl-wing').value; $('out-wing').innerHTML = `${M.fmtHt(+$('sl-wing').value)}<span class="unit">FT-IN</span>`; save(); renderEstimator(); });
+    $('sl-gpa').addEventListener('input', () => { S.p.gpa = +$('sl-gpa').value; $('out-gpa').innerHTML = `${S.p.gpa.toFixed(2)}<span class="unit">GPA</span>`; save(); renderEstimator(); if (S.tab === 'manual') renderOutreach(); });
+    $('sl-adh').addEventListener('input', () => { S.p.adh = +$('sl-adh').value; $('out-adh').innerHTML = `${S.p.adh}<span class="unit">%</span>`; save(); renderEstimator(); });
+    ['p4', 'g5', 'fcs', 'other'].forEach((k) => $('o_' + k).addEventListener('input', () => { S.p.offers[k] = Math.max(0, parseInt($('o_' + k).value || '0', 10) || 0); save(); renderEstimator(); }));
+    $('ledger-pos').addEventListener('change', () => { S.led.pos = $('ledger-pos').value; save(); renderLedger(); });
+    $('ledger-wk-slider').addEventListener('input', () => { S.led.week = +$('ledger-wk-slider').value; save(); renderLedger(); });
+    ['out-school', 'out-coach', 'out-hudl'].forEach((id) => $(id).addEventListener('input', () => renderOutreach()));
+    $('pb-search').addEventListener('input', renderPlaybook);
+    $('roster-search').addEventListener('input', renderRoster);
+    $('guide-sel').addEventListener('change', () => { S.guide = $('guide-sel').value; save(); renderGuide(); });
+    $('cmd-input').addEventListener('input', () => { cmdSel = 0; renderCmd(); });
+    $('cmd-input').addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { cmdSel = Math.min(cmdItems.length - 1, cmdSel + 1); renderCmd(); e.preventDefault(); } else if (e.key === 'ArrowUp') { cmdSel = Math.max(0, cmdSel - 1); renderCmd(); e.preventDefault(); } else if (e.key === 'Enter') { const it = cmdItems[cmdSel]; closeCmd(); if (it) it[2](); } });
+    $('cc_type').innerHTML = Object.keys(CC.TYPES).map((k) => `<option value="${k}">${esc(CC.TYPES[k].label)}</option>`).join(''); $('cc_type').addEventListener('change', () => { $('cc_skill').style.display = $('cc_type').value === 'skill' ? 'grid' : 'none'; });
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if ($('cmd-modal').classList.contains('hidden')) openCmd(); else closeCmd(); return; }
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) { if (e.key === 'Escape') { closeCmd(); $('csv-modal').classList.add('hidden'); } return; }
+      if (e.key === '/') { e.preventDefault(); if (S.tab === 'manual') $('pb-search').focus(); else if (S.tab === 'roster') $('roster-search').focus(); else openCmd(); }
+      else if (e.key === '1') tab('simulator'); else if (e.key === '2') tab('ledger'); else if (e.key === '3') tab('manual'); else if (e.key === '4') tab('roster');
+      else if (e.key.toLowerCase() === 't') theme(); else if (e.key.toLowerCase() === 'r') reset(); else if (e.key === 'Escape') { closeCmd(); $('csv-modal').classList.add('hidden'); }
+    });
+    window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster'].includes(h) && h !== S.tab) tab(h); });
+  }
+  function init2() {
+    document.documentElement.classList.toggle('dark', S.dark); $('theme-label').textContent = S.dark ? 'DAY FILM' : 'NIGHT FILM';
+    $('ledger-pos').innerHTML = POS_LIST.map((k) => `<option value="${k}">${k} · ${esc(M.POSITIONS[k].name.toUpperCase())}</option>`).join(''); $('ledger-pos').value = S.led.pos;
+    $('guide-sel').innerHTML = GUIDES.map((g) => `<option value="${g.id}">${esc(g.id + ' · ' + g.title.replace(/^#\s*/, '').slice(0, 80))}</option>`).join('');
+    buildPosStrip(); buildSliders(); syncInputs(); tab(S.tab);
+  }
+  function decodeRoadmap(d) { if (!d.enc) return d; const Sx = d.S, f = (a) => a.map((i) => Sx[i]); Object.keys(d.pos).forEach((k) => { const P = d.pos[k]; P.rows.forEach((r) => { for (let n = 1; n <= 4; n++) r[r.length - n] = f(r[r.length - n]); }); ['stat', 'recruit', 'train', 'fit', 'extra', 'lower'].forEach((m) => Object.keys(P[m]).forEach((x) => { P[m][x] = f(P[m][x]); })); }); Object.keys(d.days).forEach((x) => { d.days[x] = f(d.days[x]); }); d.enc = 0; d.S = null; return d; }
+  Promise.all([fetch('roadmap-data.json').then((r) => r.json()), fetch('manual.json').then((r) => r.json()), fetch('guides.json').then((r) => r.json())]).then(([d, m, g]) => {
+    D = decodeRoadmap(d); MAN = m; GUIDES = g; $('loading').classList.add('hidden'); wire();
+    const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster'].includes(h)) S.tab = h;
+    init2();
+  }).catch((e) => { $('loading').innerHTML = '<div class="panel-body mono" style="color:var(--sig-red)">COULD NOT LOAD DATA: ' + esc(e.message) + '</div>'; });
+})();
+
+</script>
+</body>
+</html>

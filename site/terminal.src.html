@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D1 Football Playbook Terminal</title>
+  <meta name="claude:search" content="A dense scouting-terminal dashboard for a high school football player's path to college. Tabs hold an odds estimator with position fit, a week-by-week ledger for four years with checklists and test scorecards, a 40-point manual for coaches, players and parents plus the full guides, and a roster board. Cream paper look with a dark night mode, monospace numbers, bullet gauges and a 208-week trajectory chart." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+/*CSS*/
+    /* ---- additions for the playbook data blocks, guides and notes ---- */
+    .look { margin: 0; padding: 8px 12px; border-bottom: 1px solid var(--rule-subtle); font-size: var(--text-sm); }
+    .look b { font-family: var(--font-mono); font-size: var(--text-meta); letter-spacing: .06em; text-transform: uppercase; }
+    .look ul { margin: 4px 0 0 18px; padding: 0; } .look li { margin: 2px 0; }
+    .look.stat input { width: 80px; font-family: var(--font-mono); padding: 4px 6px; border: 1px solid var(--rule-subtle); background: var(--bg-surface); color: var(--ink-primary); }
+    .note { font-size: var(--text-sm); color: var(--ink-muted); line-height: 1.45; }
+    .prose { padding: 14px 16px; font-size: var(--text-base); line-height: 1.55; max-width: 100ch; }
+    .prose h1 { font-family: var(--font-display); font-size: var(--text-xl); margin: 0 0 8px; text-transform: uppercase; }
+    .prose h2 { font-family: var(--font-display); font-size: var(--text-lg); margin: 18px 0 6px; text-transform: uppercase; border-top: 1px solid var(--rule-subtle); padding-top: 10px; }
+    .prose h3 { font-size: var(--text-md); margin: 12px 0 4px; }
+    .prose p, .prose ul, .prose ol, .prose pre, .prose blockquote, .prose table { margin: 6px 0; }
+    .prose ul, .prose ol { padding-left: 22px; }
+    .prose code { font-family: var(--font-mono); font-size: .86em; background: var(--bg-recessed); padding: 1px 4px; }
+    .prose pre { background: var(--bg-recessed); border: 1px solid var(--rule-subtle); padding: 8px 10px; overflow-x: auto; }
+    .prose pre code { background: none; padding: 0; }
+    .prose blockquote { border-left: 3px solid var(--sig-amber); background: var(--sig-amber-bg); padding: 6px 12px; }
+    .prose table { border-collapse: collapse; font-size: var(--text-sm); display: block; overflow-x: auto; }
+    .prose th, .prose td { border: 1px solid var(--rule-subtle); padding: 4px 8px; text-align: left; vertical-align: top; }
+    .prose th { background: var(--bg-recessed); font-family: var(--font-mono); font-size: var(--text-meta); text-transform: uppercase; }
+    .fitrow td { padding: 6px 10px; } .gbar { background: var(--rule-subtle); height: 10px; } .gbar span { display: block; height: 10px; background: var(--sig-blue); }
+    .check-text { line-height: 1.4; } .chip { font-family: var(--font-mono); font-size: var(--text-meta); font-weight: 700; padding: 1px 6px; border: 1px solid currentColor; margin-right: 4px; }
+    .c-top { color: var(--sig-amber); } .c-good { color: var(--sig-green); } .c-warn { color: var(--sig-amber); } .c-bad { color: var(--sig-red); } .c-test { color: var(--sig-blue); }
+    details.pbd { margin-top: 8px; } details.pbd summary { cursor: pointer; font-family: var(--font-mono); font-size: var(--text-meta); font-weight: 700; color: var(--sig-blue); }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+    .tag-where { font-family: var(--font-mono); font-size: var(--text-meta); color: var(--ink-muted); margin-top: 6px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-block"><div class="brand-title"><span>D1 PLAYBOOK TERMINAL</span><span class="brand-stamp">V6 · 208 WK</span></div></div>
+      <nav class="nav-tabs" role="tablist">
+        <button id="tab-simulator" class="nav-tab active" role="tab" data-act="tab" data-tab="simulator"><span>01 ESTIMATOR</span><span class="keycap">1</span></button>
+        <button id="tab-ledger" class="nav-tab" role="tab" data-act="tab" data-tab="ledger"><span>02 WEEKLY LEDGER</span><span class="keycap">2</span></button>
+        <button id="tab-manual" class="nav-tab" role="tab" data-act="tab" data-tab="manual"><span>03 MANUAL + GUIDES</span><span class="keycap">3</span></button>
+        <button id="tab-roster" class="nav-tab" role="tab" data-act="tab" data-tab="roster"><span>04 ROSTER</span><span class="keycap">4</span></button>
+      </nav>
+      <div class="topbar-actions no-print">
+        <button class="btn btn-sm" data-act="cmd"><span>CMD</span><span class="keycap">⌘K</span></button>
+        <button class="btn btn-sm" data-act="theme"><span id="theme-label">NIGHT FILM</span><span class="keycap">T</span></button>
+        <button class="btn btn-sm" data-act="csv" data-mode="position">EXPORT PLAN CSV</button>
+        <button class="btn btn-sm" data-act="reset"><span>RESET</span><span class="keycap">R</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <div class="telemetry-strip">
+      <div class="telemetry-cell"><div class="telemetry-label">ACTIVE PROSPECT</div><div id="tel-name" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">FBS CONTACT WINDOW</div><div id="tel-window" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label" id="tel-m-label">VERIFIED 40-YD</div><div id="tel-forty" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">NCAA CORE GPA</div><div id="tel-gpa" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">PLAN ADHERENCE</div><div id="tel-adh" class="telemetry-val">–</div></div>
+      <div class="telemetry-cell"><div class="telemetry-label">D1 ODDS (NOW)</div><div id="tel-d1" class="telemetry-val">–</div></div>
+    </div>
+    <div class="diff-strip" style="margin-bottom:16px"><div class="diff-metrics"><span>MODEL ESTIMATES CALIBRATED TO NCAA BASE RATES (D1 = 3.0% OF HIGH SCHOOL PLAYERS).</span><span>75–95% APPEARS ONLY WITH WRITTEN D1 OFFERS.</span><span>PLAN RULES ARE ASSUMPTIONS, NOT NCAA RULES.</span></div></div>
+
+    <div id="loading" class="panel"><div class="panel-body mono">LOADING ROADMAP DATA…</div></div>
+
+    <!-- 01 ESTIMATOR -->
+    <section id="view-simulator" role="tabpanel" class="hidden">
+      <div class="grid-12" style="margin-bottom:16px">
+        <div class="col-7"><div id="pos-strip" class="pos-strip"></div></div>
+        <div class="col-5" style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch">
+          <button class="btn" style="flex:1" data-act="arch" data-a="avg">PRESET: AVERAGE PLAYER</button>
+          <button class="btn" style="flex:1" data-act="arch" data-a="p25">PRESET: D1 25TH PCT</button>
+          <button class="btn" style="flex:1" data-act="arch" data-a="target">PRESET: D1 TARGET</button>
+        </div>
+      </div>
+      <div class="grid-12">
+        <div class="col-4">
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 01</span> PROSPECT PARAMETERS</div><span id="sim-tag" class="mono" style="font-size:var(--text-meta);font-weight:700;color:var(--ink-muted)"></span></div>
+            <div class="panel-body">
+              <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-bottom:14px">
+                <div><div class="field-header"><label class="field-label" for="in-name">NAME</label></div><input id="in-name" class="text-input" type="text" /></div>
+                <div><div class="field-header"><label class="field-label" for="in-grade">CLASS YR</label></div>
+                  <select id="in-grade" class="select-input"><option value="9">09 · FR</option><option value="10">10 · SO</option><option value="11">11 · JR</option><option value="12">12 · SR</option></select></div>
+                <div><div class="field-header"><label class="field-label" for="in-week">TEST WK</label></div>
+                  <select id="in-week" class="select-input"><option value="20">20 · DEC/JAN</option><option value="36">36 · APRIL</option><option value="47">47 · JUNE</option></select></div>
+              </div>
+              <div id="metric-sliders"></div>
+              <div class="field-group">
+                <div class="field-header"><label class="field-label" for="sl-wing">WINGSPAN</label><span id="out-wing" class="field-readout">–</span></div>
+                <input id="sl-wing" type="range" min="60" max="90" step="0.5" />
+              </div>
+              <div class="field-group">
+                <div class="field-header"><span class="field-label">40-YD TIMING</span></div>
+                <div class="seg-row"><button id="timing-laser" type="button" class="seg-opt" data-act="timing" data-t="laser">VERIFIED LASER</button><button id="timing-hand" type="button" class="seg-opt" data-act="timing" data-t="hand">HAND (+0.24S ADJ)</button></div>
+              </div>
+              <div class="field-group">
+                <div class="field-header"><label class="field-label" for="sl-gpa">NCAA CORE GPA</label><span id="out-gpa" class="field-readout">–</span></div>
+                <input id="sl-gpa" type="range" min="1.5" max="4" step="0.05" />
+              </div>
+              <div class="field-group">
+                <div class="field-header"><label class="field-label" for="sl-adh">WEEKLY PLAN ADHERENCE</label><span id="out-adh" class="field-readout">–</span></div>
+                <input id="sl-adh" type="range" min="20" max="100" step="1" />
+              </div>
+              <div id="factor-selects"></div>
+              <div class="field-group">
+                <div class="field-header"><span class="field-label">WRITTEN OFFERS</span></div>
+                <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
+                  <label class="note">P4<input id="o_p4" class="text-input" type="number" min="0" /></label><label class="note">G5<input id="o_g5" class="text-input" type="number" min="0" /></label>
+                  <label class="note">FCS<input id="o_fcs" class="text-input" type="number" min="0" /></label><label class="note">OTHER<input id="o_other" class="text-input" type="number" min="0" /></label>
+                </div>
+              </div>
+              <div class="field-group" style="margin-bottom:0">
+                <div class="field-header"><span class="field-label">VARSITY REEL + 2 FULL GAMES</span></div>
+                <div class="seg-row"><button id="film-yes" type="button" class="seg-opt" data-act="film" data-v="1">VERIFIED READY</button><button id="film-no" type="button" class="seg-opt" data-act="film" data-v="0">MISSING / 7V7 ONLY</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-8" style="display:flex;flex-direction:column;gap:16px">
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 02</span> TIER ODDS · PER 500 PLAYERS WITH THIS PROFILE</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-sm" data-act="snap">SAVE BASELINE</button><button class="btn btn-sm" data-act="addroster">+ ADD TO ROSTER</button></div></div>
+            <div class="prob-grid" id="prob-grid"></div>
+          </div>
+          <div id="baseline-diff-bar" class="diff-strip hidden"><div id="baseline-diff-metrics" class="diff-metrics"></div><button class="btn btn-sm" data-act="clearsnap">CLEAR BASELINE</button></div>
+          <div id="bottleneck-box" class="bottleneck-bar">
+            <div style="min-width:0"><div id="bottleneck-tag" class="mono" style="font-size:var(--text-meta);font-weight:700;letter-spacing:.08em"></div><div id="bottleneck-msg" style="font-size:var(--text-sm);font-weight:600;margin-top:3px;text-wrap:pretty"></div></div>
+            <button class="btn btn-sm" data-act="tab" data-tab="ledger">WEEKLY FIX →</button>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 03</span> 208-WEEK TRAJECTORY · D1 SIGNEE BAND</div><div id="metric-btns" class="seg-row" style="width:auto"></div></div>
+            <div class="panel-body" style="padding:12px 16px"><svg id="traj-svg" viewBox="0 0 780 250" style="width:100%;height:auto;display:block;cursor:crosshair;touch-action:none"></svg>
+              <div class="note" style="margin-top:6px">Band = P10–P90 of athletes who go on to sign D1; line = median; dashed = same-grade average. Marker = your number now; solid line = plan projection at your adherence (assumption: 0.25 sd of extra athletic gain over four years at 100%).</div></div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 04</span> THRESHOLD MATRIX — <span id="bench-pos">WR</span> · GR <span id="bench-gr"></span> WK <span id="bench-wk"></span></div>
+              <div class="mono" style="font-size:var(--text-meta);font-weight:600;color:var(--ink-muted)">TICKS: <span style="color:var(--sig-green)">■ D1 FLOOR</span> · <span style="color:var(--sig-blue)">■ D1 TARGET</span> · <span style="color:var(--sig-amber)">■ P4</span></div></div>
+            <div style="overflow-x:auto"><table class="data-table"><thead><tr><th>METRIC</th><th class="num">PROSPECT</th><th class="num">PEER AVG</th><th class="num">D1 25TH</th><th class="num">D1 TARGET</th><th class="num">P4 TARGET</th><th>GAUGE</th><th class="num">DELTA TO D1 25TH</th><th>TIER</th></tr></thead><tbody id="bench-tbody"></tbody></table></div>
+          </div>
+          <div class="panel">
+            <div class="panel-header"><div class="panel-title"><span class="sec-code">SEC 05</span> POSITION FIT · WHERE DO I FIT, AND WHEN DO I MOVE?</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">SEE GUIDE 16</span></div>
+            <div style="overflow-x:auto"><table class="data-table"><thead><tr><th>POSITION</th><th>FIT (P(D1) FROM METRICS, WINGSPAN-ADJ.)</th><th class="num">P(D1)</th><th class="num">AT D1 25TH LINE</th></tr></thead><tbody id="fit-tbody"></tbody></table></div>
+            <div class="panel-body"><div id="fit-advice" style="padding:10px;border-left:3px solid var(--sig-blue);background:var(--sig-blue-bg);font-weight:600"></div>
+              <div class="note" style="margin-top:6px">Move rule (plan rule): another position must fit 1.5× better and 1+ point better at two test weeks in a row, with 2–3 clips or reps at the new spot and a coach who agrees. Metric-only fit ignores film.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 LEDGER -->
+    <section id="view-ledger" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">52-WK HEATMAP</span> EXECUTION CONSISTENCY · GRADE <span id="hm-gr"></span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-sm btn-green" data-act="complete">✓ MARK WEEK COMPLETE</button><button class="btn btn-sm" data-act="thisweek">JUMP TO THIS WEEK</button></div></div>
+        <div class="panel-body"><div id="heatmap-strip" class="heatmap-strip"></div></div>
+      </div>
+      <div class="panel"><div class="panel-body" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:end">
+        <div class="col-4"><div class="field-header"><label class="field-label" for="ledger-pos">POSITION</label></div><select id="ledger-pos" class="select-input"></select></div>
+        <div class="col-4"><div class="field-header"><span class="field-label">GRADE</span></div><div class="seg-row" id="ledger-grade"></div></div>
+        <div class="col-4"><div class="field-header"><span class="field-label">ACTIVE WEEK</span><span id="ledger-wk-tag" class="field-readout">–</span></div>
+          <div style="display:flex;gap:6px;align-items:center"><button class="btn btn-sm" data-act="step" data-d="-1" aria-label="Previous week">◀</button><input id="ledger-wk-slider" type="range" min="1" max="52" value="1" aria-label="Active week" /><button class="btn btn-sm" data-act="step" data-d="1" aria-label="Next week">▶</button></div></div>
+      </div></div>
+      <div id="week-banner" class="panel"></div>
+      <div id="ledger-checklist-grid" class="grid-12"></div>
+      <div id="ledger-extra"></div>
+      <div class="panel"><div class="panel-header"><div class="panel-title"><span class="sec-code">SCORECARD</span> THIS WEEK'S PACE · LOG RESULTS ON TEST WEEKS</div><button class="btn btn-sm" data-act="loadlogged">LOAD LOGGED RESULTS INTO ESTIMATOR</button></div>
+        <div style="overflow-x:auto"><table class="data-table"><thead><tr><th>METRIC</th><th class="num">YOUR RESULT</th><th class="num">PEER AVG</th><th class="num">D1 FLOOR</th><th class="num">D1 25TH</th><th class="num">D1 TARGET</th><th class="num">STRETCH</th><th class="num">P4</th><th>STATUS</th></tr></thead><tbody id="score-tbody"></tbody></table></div></div>
+    </section>
+
+    <!-- 03 MANUAL -->
+    <section id="view-manual" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="grid-12">
+        <div class="col-5"><div class="panel" style="height:100%">
+          <div class="panel-header"><div class="panel-title"><span class="sec-code">AUDIT</span> NCAA 16-CORE &amp; 10/7 TRACKER</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">SCORE CODE 9999</span></div>
+          <div class="panel-body">
+            <table class="data-table" style="margin-bottom:12px"><thead><tr><th>CORE SUBJECT</th><th class="num">REQ</th><th class="num">DONE</th><th class="num">STEP</th></tr></thead><tbody id="core-tbody"></tbody></table>
+            <div id="ncaa-audit-result" style="padding:12px;border:1px solid var(--sig-green);background:var(--sig-green-bg)"><div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:var(--text-meta);font-weight:700"><span id="ncaa-badge"></span><span id="ncaa-counts"></span></div><div id="ncaa-detail" class="mono" style="font-size:var(--text-meta);margin-top:4px;color:var(--ink-secondary)"></div></div>
+            <div class="note" style="margin-top:8px">Rule (NCAA 2026-27): 16 core courses; 10 finished, 7 of them English/math/science, before the 7th semester starts. Test scores are not required for eligibility; the code to report scores is 9999 (verify on the Eligibility Center site). The estimator reads core pace from this table.</div>
+          </div></div></div>
+        <div class="col-7"><div class="panel" style="height:100%">
+          <div class="panel-header"><div class="panel-title"><span class="sec-code">OUTREACH</span> COACH EMAIL &amp; X BIO GENERATOR</div><span id="x-len-tag" class="mono" style="font-size:var(--text-meta);font-weight:700"></span></div>
+          <div class="panel-body">
+            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px"><input id="out-school" class="text-input" type="text" placeholder="Target university" aria-label="Target university" /><input id="out-coach" class="text-input" type="text" placeholder="Coach last name" aria-label="Position coach" /><input id="out-hudl" class="text-input" type="text" placeholder="Hudl link" aria-label="Hudl link" /></div>
+            <div style="margin-bottom:12px"><div class="field-header"><span class="field-label">X (TWITTER) BIO</span><button class="btn btn-sm" data-act="copy" data-el="x-bio-box">COPY BIO</button></div><div id="x-bio-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.45"></div></div>
+            <div><div class="field-header"><span class="field-label">COACH OUTREACH EMAIL</span><button class="btn btn-sm" data-act="copy" data-el="email-box">COPY EMAIL</button></div><pre id="email-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.5;white-space:pre-wrap"></pre></div>
+          </div></div></div>
+      </div>
+      <div class="panel" id="campCard">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">CAMP</span> IS THIS CAMP WORTH THE MONEY?</div><span class="mono" style="font-size:var(--text-meta);font-weight:700">PLAN-RULE SCORECARD</span></div>
+        <div class="panel-body"><div class="grid2">
+          <label class="note">Camp type<select id="cc_type" class="select-input"></select></label>
+          <label class="note">School tier<select id="cc_tier" class="select-input"><option value="target">Target</option><option value="foundation">Foundation</option><option value="reach">Reach</option><option value="none">Not on my list</option></select></label>
+          <label class="note">Invitation<select id="cc_invite" class="select-input"><option value="open">Open registration, no contact</option><option value="replied">Coach has replied to me</option><option value="invite">Personal invite from the position coach</option></select></label>
+          <label class="note">Staff on the field<select id="cc_staff" class="select-input"><option value="unknown">Unknown</option><option value="hosting">School hosting coaches my position</option><option value="attending">Named staffs for my position listed</option><option value="none">No college staff</option></select></label>
+          <label class="note">Total cost ($)<input id="cc_cost" class="text-input" type="number" min="0" value="300" /></label>
+          <label class="note"><input id="cc_ready" type="checkbox" checked /> Verified numbers and film are ready</label>
+        </div>
+        <div id="cc_skill" class="grid2" style="margin-top:8px;display:none"><label class="note"><input id="cs_coaches" type="checkbox" /> Coaches have a real track record</label><label class="note"><input id="cs_ratio" type="checkbox" /> Small groups, many reps each</label><label class="note"><input id="cs_feedback" type="checkbox" /> Video or written feedback to take home</label><label class="note"><input id="cs_fixes" type="checkbox" /> Fixes a weakness from film or testing</label><label class="note"><input id="cs_promises" type="checkbox" /> Promises offers or exposure (red flag)</label></div>
+        <button class="btn btn-primary" style="margin-top:10px" data-act="campgo">CHECK THIS CAMP</button><div id="cc_out" style="margin-top:10px"></div></div>
+      </div>
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">40-POINT MANUAL</span> <span id="pb-count-tag"></span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><div class="seg-row"><button id="pb-aud-all" class="seg-opt" data-act="aud" data-a="all">ALL (40)</button><button id="pb-aud-coach" class="seg-opt" data-act="aud" data-a="coach">COACHES (15)</button><button id="pb-aud-player" class="seg-opt" data-act="aud" data-a="player">PLAYERS (15)</button><button id="pb-aud-parent" class="seg-opt" data-act="aud" data-a="parent">PARENTS (10)</button></div>
+          <input id="pb-search" class="text-input" style="width:220px" type="text" placeholder="FILTER KEYWORD [/]…" aria-label="Filter manual" /></div></div>
+        <div id="pb-grid" class="pb-grid"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">GUIDES</span> THE FULL PLAYBOOK, FILE BY FILE</div><select id="guide-sel" class="select-input" style="width:auto;max-width:60%"></select></div>
+        <div id="guide-view" class="prose"></div>
+      </div>
+    </section>
+
+    <!-- 04 ROSTER -->
+    <section id="view-roster" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">ROSTER</span> TEAM D1 PROJECTION BOARD <span class="mono" style="color:var(--ink-muted)">· SAMPLE ROWS ARE EXAMPLES, REPLACE THEM</span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input id="roster-search" class="text-input" style="width:190px" type="text" placeholder="FILTER ROSTER [/]…" aria-label="Filter roster" /><button class="btn btn-sm btn-primary" data-act="addroster">+ ADD ACTIVE PROSPECT</button><button class="btn btn-sm" data-act="csv" data-mode="roster">IMPORT / EXPORT ROSTER CSV</button></div></div>
+        <div style="overflow-x:auto"><table class="data-table"><thead><tr>
+          <th data-act="sort" data-k="name" style="cursor:pointer">PROSPECT ▲▼</th><th data-act="sort" data-k="pos" style="cursor:pointer">POS ▲▼</th><th class="num" data-act="sort" data-k="grade" style="cursor:pointer">YR ▲▼</th><th class="num">HT / WT</th><th class="num">40-YD</th><th class="num" data-act="sort" data-k="gpa" style="cursor:pointer">GPA ▲▼</th><th class="num" data-act="sort" data-k="adh" style="cursor:pointer">ADH ▲▼</th>
+          <th class="num" data-act="sort" data-k="p4" style="cursor:pointer">P4 ▲▼</th><th class="num" data-act="sort" data-k="g5" style="cursor:pointer">G5 ▲▼</th><th class="num" data-act="sort" data-k="fcs" style="cursor:pointer">FCS ▲▼</th><th class="num" data-act="sort" data-k="d1" style="cursor:pointer">TOTAL D1 ▲▼</th><th>BOTTLENECK</th><th>ACTION</th></tr></thead><tbody id="roster-tbody"></tbody></table></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="cmd-modal" class="modal-backdrop hidden" data-act="backdrop"><div class="modal-box" style="max-width:560px">
+    <div class="panel-header"><div class="panel-title"><span class="sec-code">⌘K</span> COMMAND PALETTE</div><button class="btn btn-sm" data-act="closecmd">ESC</button></div>
+    <div style="padding:12px"><input id="cmd-input" class="text-input" type="text" placeholder="TYPE POSITION, TAB, GUIDE OR ACTION…" aria-label="Command search" /></div><div id="cmd-list" class="cmd-list"></div></div></div>
+  <div id="csv-modal" class="modal-backdrop hidden" data-act="backdrop"><div class="modal-box">
+    <div class="panel-header"><div class="panel-title"><span class="sec-code">CSV</span> <span id="csv-title"></span></div><button class="btn btn-sm" data-act="closecsv">ESC</button></div>
+    <div class="panel-body" style="display:flex;flex-direction:column;gap:12px"><div id="csv-hint" class="mono" style="font-size:var(--text-meta);padding:8px 10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle)"></div>
+      <div id="csv-status" class="mono hidden" style="font-size:var(--text-meta);font-weight:700;padding:6px 10px;border:1px solid var(--sig-red);background:var(--sig-red-bg);color:var(--sig-red)"></div>
+      <textarea id="csv-textarea" rows="10" class="mono" style="width:100%;padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);color:var(--ink-primary);font-size:var(--text-meta)"></textarea>
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><button class="btn" data-act="csvcopy">COPY TO CLIPBOARD</button><div style="display:flex;gap:8px"><button class="btn" data-act="closecsv">CLOSE</button><button id="csv-apply" class="btn btn-primary" data-act="csvapply">APPLY CSV</button></div></div></div></div></div>
+
+<script>
+/*MODEL*/
+</script>
+<script>
+/*POSFIT*/
+</script>
+<script>
+/*CAMPS*/
+</script>
+<script>
+/*APP*/
+</script>
+</body>
+</html>

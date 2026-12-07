@@ -1,0 +1,3383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRIDIRON D1 // SCOUTING &amp; RECRUITING LEDGER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       ANTI-AI 3-ROLE TYPOGRAPHIC SYSTEM & SWISS GRID TOKENS (MAJOR THIRD 1.25)
+       ========================================================================= */
+    :root {
+      --bg-ground: #F3EFE6;
+      --bg-surface: #FAF8F3;
+      --bg-recessed: #ECE6D8;
+      --bg-hover: #E5DEC9;
+      --ink-primary: #111316;
+      --ink-secondary: #363B44;
+      --ink-muted: #525863;
+      --rule-strong: #111316;
+      --rule-subtle: #CFC8B8;
+      --sig-green: #146C38;
+      --sig-green-bg: rgba(20, 108, 56, 0.10);
+      --sig-amber: #B45309;
+      --sig-amber-bg: rgba(180, 83, 9, 0.11);
+      --sig-red: #B91C1C;
+      --sig-red-bg: rgba(185, 28, 28, 0.10);
+      --sig-blue: #1D4ED8;
+      --sig-blue-bg: rgba(29, 78, 216, 0.09);
+
+      /* Purposeful 3-Role Font Stacks */
+      --font-display: 'Barlow Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      /* Major Third (1.25) Modular Scale rooted at 15px */
+      --text-meta: 0.6875rem;   /* 11px minimum floor */
+      --text-sm: 0.8125rem;     /* 13px */
+      --text-base: 0.9375rem;   /* 15px */
+      --text-md: 1.1875rem;     /* 19px */
+      --text-lg: 1.5rem;        /* 24px */
+      --text-xl: 1.875rem;      /* 30px */
+      --text-kpi: clamp(2.1rem, 3.2vw, 2.85rem);
+    }
+
+    html.dark {
+      --bg-ground: #0D0F12;
+      --bg-surface: #14171B;
+      --bg-recessed: #1B1F25;
+      --bg-hover: #232830;
+      --ink-primary: #EDE9E0;
+      --ink-secondary: #B9B5AD;
+      --ink-muted: #949BA4;
+      --rule-strong: #EDE9E0;
+      --rule-subtle: #2B3039;
+      --sig-green: #22C55E;
+      --sig-green-bg: rgba(34, 197, 94, 0.13);
+      --sig-amber: #F59E0B;
+      --sig-amber-bg: rgba(245, 158, 11, 0.14);
+      --sig-red: #EF4444;
+      --sig-red-bg: rgba(239, 68, 68, 0.14);
+      --sig-blue: #60A5FA;
+      --sig-blue-bg: rgba(96, 165, 250, 0.13);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      font-synthesis: none;
+    }
+
+    body {
+      background-color: var(--bg-ground);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      font-size: var(--text-base);
+      font-weight: 400;
+      line-height: 1.48;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    .mono, .tabular {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .display-num {
+      font-family: var(--font-display);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 0.98;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+
+    .unit {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-left: 0.35em;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    /* Layout Shell */
+    .shell {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 16px 32px 16px;
+    }
+
+    /* Top Operational Command Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background-color: var(--bg-ground);
+      border-bottom: 2px solid var(--rule-strong);
+    }
+
+    .topbar-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 16px;
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-stamp {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 3px 7px;
+      border: 1px solid var(--rule-strong);
+      background: var(--bg-surface);
+    }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      align-items: stretch;
+      overflow-x: auto;
+      border-left: 1px solid var(--rule-subtle);
+    }
+
+    .nav-tab {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--rule-subtle);
+      color: var(--ink-muted);
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 14px 14px;
+      min-height: 46px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      position: relative;
+      transition: background-color 90ms linear, color 90ms linear;
+    }
+
+    .nav-tab:hover {
+      background-color: var(--bg-recessed);
+      color: var(--ink-primary);
+    }
+
+    .nav-tab.active {
+      color: var(--ink-primary);
+      background-color: var(--bg-surface);
+    }
+
+    .nav-tab.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background-color: var(--ink-primary);
+    }
+
+    .keycap {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      line-height: 1;
+      padding: 2px 5px;
+      border: 1px solid var(--rule-subtle);
+      color: var(--ink-muted);
+      background: var(--bg-ground);
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+
+    /* Buttons (Sharp 1px corners, 11px bold monospace, 34px+ min touch target) */
+    .btn {
+      appearance: none;
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.1;
+      padding: 8px 12px;
+      min-height: 34px;
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      border-radius: 1px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 80ms linear, background-color 80ms linear;
+    }
+
+    .btn:hover {
+      background-color: var(--bg-recessed);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+      background-color: var(--ink-primary);
+    }
+
+    .btn-green {
+      border-color: var(--sig-green);
+      background-color: var(--sig-green-bg);
+      color: var(--sig-green);
+    }
+
+    .btn-green:hover {
+      background-color: var(--sig-green);
+      color: #FFFFFF;
+    }
+
+    .btn-sm {
+      padding: 5px 9px;
+      min-height: 30px;
+      font-size: var(--text-meta);
+    }
+
+    /* Telemetry Strip below Topbar */
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      border-bottom: 1px solid var(--rule-subtle);
+      background-color: var(--bg-surface);
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 1120px) {
+      .telemetry-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .telemetry-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .telemetry-cell {
+      padding: 10px 14px;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      min-width: 0;
+    }
+
+    .telemetry-label {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .telemetry-val {
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    /* Structural Panels */
+    .panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--rule-subtle);
+      border-radius: 1px;
+    }
+
+    .panel-header {
+      padding: 10px 16px;
+      min-height: 44px;
+      border-bottom: 1px solid var(--rule-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background-color: var(--bg-recessed);
+    }
+
+    .panel-title {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-wrap: balance;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-code {
+      padding: 2px 6px;
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .panel-body {
+      padding: 16px;
+    }
+
+    /* Asymmetric 12-Col Swiss Grid */
+    .grid-12 {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .col-4 { grid-column: span 4; }
+    .col-5 { grid-column: span 5; }
+    .col-7 { grid-column: span 7; }
+    .col-8 { grid-column: span 8; }
+    .col-12 { grid-column: span 12; }
+
+    @media (max-width: 1080px) {
+      .col-4, .col-5, .col-7, .col-8 {
+        grid-column: span 12;
+      }
+    }
+
+    /* Position Segmented Strip */
+    .pos-strip {
+      display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr));
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+    }
+
+    @media (max-width: 640px) {
+      .pos-strip {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .pos-btn {
+      appearance: none;
+      border: none;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 10px 4px;
+      min-height: 38px;
+      cursor: pointer;
+      transition: background-color 80ms linear;
+    }
+
+    .pos-btn:hover {
+      background-color: var(--bg-recessed);
+    }
+
+    .pos-btn.active {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    /* Form Controls */
+    .field-group {
+      margin-bottom: 16px;
+    }
+
+    .field-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 5px;
+    }
+
+    .field-label {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+    }
+
+    .field-readout {
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--ink-primary);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .text-input, .select-input {
+      width: 100%;
+      min-height: 36px;
+      padding: 6px 10px;
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule-subtle);
+      border-radius: 1px;
+      color: var(--ink-primary);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .text-input:focus, .select-input:focus {
+      outline: 2px solid var(--ink-primary);
+      outline-offset: 1px;
+    }
+
+    /* Segmented Toggle Row */
+    .seg-row {
+      display: flex;
+      flex-wrap: wrap;
+      border: 1px solid var(--rule-strong);
+      background-color: var(--bg-recessed);
+    }
+
+    .seg-opt {
+      flex: 1 1 auto;
+      appearance: none;
+      border: none;
+      border-right: 1px solid var(--rule-subtle);
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 8px 8px;
+      min-height: 34px;
+      cursor: pointer;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .seg-opt:last-child {
+      border-right: none;
+    }
+
+    .seg-opt.active {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    /* Mechanical Dieter Rams Range Slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 22px;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 3px;
+      background: var(--rule-subtle);
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 12px;
+      height: 18px;
+      margin-top: -7.5px;
+      background: var(--ink-primary);
+      border: 1px solid var(--bg-surface);
+      border-radius: 1px;
+    }
+
+    input[type="range"]::-moz-range-track {
+      height: 3px;
+      background: var(--rule-subtle);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 12px;
+      height: 18px;
+      background: var(--ink-primary);
+      border: 1px solid var(--bg-surface);
+      border-radius: 1px;
+    }
+
+    /* Probability Tier Matrix */
+    .prob-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+    }
+
+    @media (max-width: 768px) {
+      .prob-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .prob-cell {
+      padding: 14px 16px;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      min-width: 0;
+    }
+
+    .prob-cell:last-child {
+      border-right: none;
+    }
+
+    .prob-tier-tag {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+      color: var(--ink-muted);
+    }
+
+    .prob-kpi {
+      font-family: var(--font-display);
+      font-size: var(--text-kpi);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 0.98;
+      margin: 8px 0 10px 0;
+      font-variant-numeric: tabular-nums lining-nums;
+      display: flex;
+      align-items: baseline;
+    }
+
+    .meter-track {
+      width: 100%;
+      height: 6px;
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule-subtle);
+    }
+
+    .meter-fill {
+      height: 100%;
+      transition: width 140ms cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .prob-sub {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-top: 7px;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    /* Baseline Diff Strip */
+    .diff-strip {
+      padding: 10px 16px;
+      border: 1px solid var(--rule-subtle);
+      background-color: var(--bg-recessed);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .diff-metrics {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    /* Bottleneck Diagnostic Strip */
+    .bottleneck-bar {
+      padding: 12px 16px;
+      border: 1px solid var(--sig-red);
+      background-color: var(--sig-red-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .bottleneck-bar.clear {
+      border-color: var(--sig-green);
+      background-color: var(--sig-green-bg);
+    }
+
+    /* Data Tables & Tufte Bullet Gauges (Strict Decimal Alignment) */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: var(--text-sm);
+    }
+
+    .data-table th {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      background-color: var(--bg-recessed);
+      padding: 9px 12px;
+      border-bottom: 2px solid var(--rule-strong);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .data-table th.num, .data-table td.num {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .data-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--rule-subtle);
+      vertical-align: middle;
+    }
+
+    .data-table tbody tr:hover {
+      background-color: rgba(128, 128, 128, 0.06);
+    }
+
+    /* Tufte Bullet Gauge */
+    .bullet-wrap {
+      position: relative;
+      height: 18px;
+      min-width: 150px;
+      background-color: var(--bg-recessed);
+      border: 1px solid var(--rule-subtle);
+    }
+
+    .bullet-band-g5 {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      background-color: rgba(128, 128, 128, 0.14);
+    }
+
+    .bullet-bar {
+      position: absolute;
+      top: 5px;
+      height: 6px;
+      background-color: var(--ink-primary);
+    }
+
+    .bullet-tick {
+      position: absolute;
+      top: 1px;
+      bottom: 1px;
+      width: 2px;
+    }
+
+    /* Status Stamps (11px minimum floor) */
+    .stamp {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+      padding: 3px 6px;
+      border: 1px solid currentColor;
+      text-transform: uppercase;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    .stamp-green { color: var(--sig-green); background-color: var(--sig-green-bg); }
+    .stamp-amber { color: var(--sig-amber); background-color: var(--sig-amber-bg); }
+    .stamp-red   { color: var(--sig-red);   background-color: var(--sig-red-bg); }
+    .stamp-blue  { color: var(--sig-blue);  background-color: var(--sig-blue-bg); }
+
+    /* 52-Week Heatmap Strip (11px legible tabular cells) */
+    .heatmap-strip {
+      display: grid;
+      grid-template-columns: repeat(26, minmax(0, 1fr));
+      gap: 3px;
+    }
+
+    @media (max-width: 780px) {
+      .heatmap-strip {
+        grid-template-columns: repeat(13, minmax(0, 1fr));
+      }
+    }
+
+    .heat-cell {
+      min-height: 26px;
+      border: 1px solid var(--rule-subtle);
+      background-color: var(--bg-recessed);
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    .heat-cell.partial {
+      background-color: var(--sig-amber-bg);
+      border-color: var(--sig-amber);
+      color: var(--ink-primary);
+    }
+
+    .heat-cell.complete {
+      background-color: var(--sig-green);
+      border-color: var(--sig-green);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .heat-cell.current {
+      outline: 2px solid var(--ink-primary);
+      outline-offset: 1px;
+      z-index: 2;
+    }
+
+    /* Checklist Row */
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--rule-subtle);
+      cursor: pointer;
+      transition: background-color 80ms linear;
+    }
+
+    .check-row:last-child {
+      border-bottom: none;
+    }
+
+    .check-row:hover {
+      background-color: var(--bg-recessed);
+    }
+
+    .check-box {
+      width: 16px;
+      height: 16px;
+      margin-top: 3px;
+      border: 1.5px solid var(--rule-strong);
+      background-color: var(--bg-surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .check-row.done .check-box {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    .check-row.done .check-text {
+      text-decoration: line-through;
+      opacity: 0.62;
+    }
+
+    /* Playbook 40-Point Grid (64ch Optimal Measure + Fixed-Width Index Stamp) */
+    .pb-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--rule-subtle);
+      border-left: 1px solid var(--rule-subtle);
+    }
+
+    @media (max-width: 820px) {
+      .pb-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pb-card {
+      padding: 16px 18px;
+      border-right: 1px solid var(--rule-subtle);
+      border-bottom: 1px solid var(--rule-subtle);
+      background-color: var(--bg-surface);
+    }
+
+    .pb-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .pb-num {
+      font-family: var(--font-mono);
+      font-size: var(--text-meta);
+      font-weight: 700;
+      min-width: 2.3em;
+      text-align: center;
+      padding: 2px 6px;
+      border: 1px solid var(--rule-strong);
+      font-variant-numeric: tabular-nums lining-nums slashed-zero;
+    }
+
+    .pb-title {
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+      margin-bottom: 6px;
+    }
+
+    .pb-body {
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 400;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      max-width: 64ch;
+      text-wrap: pretty;
+    }
+
+    .pb-lead {
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    /* Modal Backdrop & Command Palette */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background-color: rgba(12, 14, 17, 0.76);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 680px;
+      background-color: var(--bg-surface);
+      border: 2px solid var(--rule-strong);
+    }
+
+    .cmd-list {
+      max-height: 340px;
+      overflow-y: auto;
+      border-top: 1px solid var(--rule-subtle);
+    }
+
+    .cmd-item {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--rule-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .cmd-item.selected, .cmd-item:hover {
+      background-color: var(--ink-primary);
+      color: var(--bg-ground);
+    }
+
+    .cmd-item.selected .cmd-cat, .cmd-item:hover .cmd-cat {
+      color: var(--bg-ground);
+      opacity: 0.8;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    /* Print Stylesheet for Field Clipboard Use (10.5pt Ink-on-White) */
+    @media print {
+      .topbar, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.35 !important;
+      }
+      .panel {
+        border: 1px solid #000000 !important;
+        break-inside: avoid;
+      }
+      .data-table th, .data-table td {
+        padding: 6pt 8pt !important;
+        font-size: 9.5pt !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================================================================== -->
+  <!-- TOP OPERATIONAL COMMAND BAR (48PX TARGET / KEYBOARD ACCESSIBLE)       -->
+  <!-- ===================================================================== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-block">
+        <div class="brand-title">
+          <span>GRIDIRON D1 LEDGER</span>
+          <span class="brand-stamp">V5.0 · N=500</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button id="tab-simulator" class="nav-tab active" role="tab" aria-selected="true" onclick="switchTab('simulator')">
+          <span>01 SIMULATOR</span>
+          <span class="keycap">1</span>
+        </button>
+        <button id="tab-ledger" class="nav-tab" role="tab" aria-selected="false" onclick="switchTab('ledger')">
+          <span>02 WEEKLY LEDGER</span>
+          <span class="keycap">2</span>
+        </button>
+        <button id="tab-manual" class="nav-tab" role="tab" aria-selected="false" onclick="switchTab('manual')">
+          <span>03 40-POINT MANUAL</span>
+          <span class="keycap">3</span>
+        </button>
+        <button id="tab-roster" class="nav-tab" role="tab" aria-selected="false" onclick="switchTab('roster')">
+          <span>04 ROSTER MATRIX</span>
+          <span class="keycap">4</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions no-print">
+        <button class="btn btn-sm" onclick="openCmdPalette()" title="Shortcut: Cmd/Ctrl + K">
+          <span>CMD</span>
+          <span class="keycap">⌘K</span>
+        </button>
+        <button class="btn btn-sm" onclick="toggleTheme()" title="Shortcut: T">
+          <span id="theme-label">NIGHT FILM</span>
+          <span class="keycap">T</span>
+        </button>
+        <button class="btn btn-sm" onclick="openCsvModal('position')">IMPORT / EXPORT CSV</button>
+        <button class="btn btn-sm" onclick="resetAllDefaults()" title="Shortcut: R">
+          <span>RESET</span>
+          <span class="keycap">R</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- LIVE TELEMETRY STRIP                                                  -->
+  <!-- ===================================================================== -->
+  <div class="shell">
+    <div class="telemetry-strip">
+      <div class="telemetry-cell">
+        <div class="telemetry-label">ACTIVE PROSPECT</div>
+        <div id="tel-name" class="telemetry-val">MARCUS VANCE · WR</div>
+      </div>
+      <div class="telemetry-cell">
+        <div class="telemetry-label">NCAA CONTACT WINDOW</div>
+        <div id="tel-window" class="telemetry-val" style="color: var(--sig-green);">OPEN · POST-JUN 15</div>
+      </div>
+      <div class="telemetry-cell">
+        <div class="telemetry-label">VERIFIED 40-YD</div>
+        <div id="tel-forty" class="telemetry-val">4.56<span class="unit">SEC · LASER</span></div>
+      </div>
+      <div class="telemetry-cell">
+        <div class="telemetry-label">NCAA CORE GPA</div>
+        <div id="tel-gpa" class="telemetry-val">3.45<span class="unit">QUALIFIER</span></div>
+      </div>
+      <div class="telemetry-cell">
+        <div class="telemetry-label">CSV ADHERENCE</div>
+        <div id="tel-adh" class="telemetry-val">83%<span class="unit">WK 06</span></div>
+      </div>
+      <div class="telemetry-cell">
+        <div class="telemetry-label">D1 SCHOLARSHIP ODDS</div>
+        <div id="tel-d1" class="telemetry-val" style="color: var(--sig-green);">87.6%</div>
+      </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 01: MONTE CARLO SIMULATOR & TUFTE BENCHMARKS              -->
+    <!-- =================================================================== -->
+    <section id="view-simulator" role="tabpanel">
+      <div class="grid-12" style="margin-bottom: 16px;">
+        <div class="col-7">
+          <div id="pos-strip" class="pos-strip"></div>
+        </div>
+        <div class="col-5" style="display: flex; gap: 8px; flex-wrap: wrap; align-items: stretch;">
+          <button class="btn" style="flex:1;" onclick="loadArchetype('jr_tech')">ARCHETYPE 01: JR UNDERSIZED TECH</button>
+          <button class="btn" style="flex:1;" onclick="loadArchetype('sr_p4')">ARCHETYPE 02: SR POWER 4 FRAME</button>
+          <button class="btn" style="flex:1;" onclick="loadArchetype('ivy_fcs')">ARCHETYPE 03: IVY / FCS SCHOLAR</button>
+        </div>
+      </div>
+
+      <div class="grid-12">
+        <!-- LEFT 4 COLS: TELEMETRY CONTROLS -->
+        <div class="col-4">
+          <div class="panel">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">SEC 01</span> PROSPECT PARAMETERS</div>
+              <span id="sim-bmi-tag" class="mono" style="font-size: var(--text-meta); font-weight: 700; color: var(--ink-muted);">BMI 24.8</span>
+            </div>
+            <div class="panel-body">
+
+              <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 8px; margin-bottom: 14px;">
+                <div>
+                  <div class="field-header"><label class="field-label" for="in-name">NAME</label></div>
+                  <input id="in-name" class="text-input" type="text" value="Marcus Vance" oninput="syncFromInputs()" />
+                </div>
+                <div>
+                  <div class="field-header"><label class="field-label" for="in-grade">CLASS YR</label></div>
+                  <select id="in-grade" class="select-input" onchange="syncFromInputs()">
+                    <option value="9">09 · FR</option>
+                    <option value="10">10 · SO</option>
+                    <option value="11" selected>11 · JR</option>
+                    <option value="12">12 · SR</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Height -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-height">HEIGHT</label>
+                  <span id="out-height" class="field-readout">6'1" · 73<span class="unit">IN</span></span>
+                </div>
+                <input id="sl-height" type="range" min="62" max="82" step="1" value="73" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- Weight -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-weight">WEIGHT</label>
+                  <span id="out-weight" class="field-readout">188<span class="unit">LBS</span></span>
+                </div>
+                <input id="sl-weight" type="range" min="145" max="365" step="1" value="188" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- 40-Yard Dash + Laser/Hand Toggle -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-forty">40-YARD DASH</label>
+                  <span id="out-forty" class="field-readout">4.56<span class="unit">SEC</span></span>
+                </div>
+                <input id="sl-forty" type="range" min="4.25" max="5.80" step="0.01" value="4.56" oninput="syncFromInputs()" />
+                <div class="seg-row" style="margin-top: 6px;">
+                  <button id="timing-laser" type="button" class="seg-opt active" aria-pressed="true" onclick="setTimingType('laser')">VERIFIED LASER</button>
+                  <button id="timing-hand" type="button" class="seg-opt" aria-pressed="false" onclick="setTimingType('hand')">HAND (+0.24S ADJ)</button>
+                </div>
+              </div>
+
+              <!-- 5-10-5 Pro Agility -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-shuttle">5-10-5 SHUTTLE</label>
+                  <span id="out-shuttle" class="field-readout">4.22<span class="unit">SEC</span></span>
+                </div>
+                <input id="sl-shuttle" type="range" min="3.90" max="5.20" step="0.01" value="4.22" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- Vertical Jump -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-vert">VERTICAL JUMP</label>
+                  <span id="out-vert" class="field-readout">33.5<span class="unit">IN</span></span>
+                </div>
+                <input id="sl-vert" type="range" min="18.0" max="44.0" step="0.5" value="33.5" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- NCAA Core GPA -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-gpa">NCAA CORE GPA</label>
+                  <span id="out-gpa" class="field-readout">3.45<span class="unit">GPA</span></span>
+                </div>
+                <input id="sl-gpa" type="range" min="1.50" max="4.00" step="0.05" value="3.45" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- Weekly Adherence -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-adh">WEEKLY CSV ADHERENCE</label>
+                  <span id="out-adh" class="field-readout">83<span class="unit">%</span></span>
+                </div>
+                <input id="sl-adh" type="range" min="20" max="100" step="1" value="83" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- Camp Exposure -->
+              <div class="field-group">
+                <div class="field-header">
+                  <label class="field-label" for="sl-camp">CAMP &amp; OUTREACH INDEX</label>
+                  <span id="out-camp" class="field-readout">65<span class="unit">/ 100</span></span>
+                </div>
+                <input id="sl-camp" type="range" min="0" max="100" step="5" value="65" oninput="syncFromInputs()" />
+              </div>
+
+              <!-- Special Teams / Versatility -->
+              <div class="field-group">
+                <div class="field-header">
+                  <span class="field-label">VERSATILITY / SPECIAL TEAMS</span>
+                </div>
+                <div class="seg-row">
+                  <button id="vers-none" type="button" class="seg-opt active" aria-pressed="true" onclick="setVersatility('none')">SINGLE POS</button>
+                  <button id="vers-flex" type="button" class="seg-opt" aria-pressed="false" onclick="setVersatility('flex')">2-WAY / FLEX</button>
+                  <button id="vers-st" type="button" class="seg-opt" aria-pressed="false" onclick="setVersatility('st')">LS / KR CORE</button>
+                </div>
+              </div>
+
+              <!-- Varsity Tape Toggle -->
+              <div class="field-group" style="margin-bottom: 0;">
+                <div class="field-header">
+                  <span class="field-label">VARSITY REEL + 2 FULL GAMES</span>
+                </div>
+                <div class="seg-row">
+                  <button id="film-yes" type="button" class="seg-opt active" aria-pressed="true" onclick="setFilmReady(true)">VERIFIED READY</button>
+                  <button id="film-no" type="button" class="seg-opt" aria-pressed="false" onclick="setFilmReady(false)">MISSING / 7V7 ONLY</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT 8 COLS: PROBABILITY MATRIX, BASELINE DIFF, BOTTLENECK, 208-WK SVG & BULLET TABLE -->
+        <div class="col-8" style="display: flex; flex-direction: column; gap: 16px;">
+
+          <!-- Monte Carlo Tier Matrix -->
+          <div class="panel">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">SEC 02</span> MONTE CARLO OFFER DISTRIBUTION · N = 500</div>
+              <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                <span id="seed-readout" class="mono" style="font-size: var(--text-meta); font-weight: 600; color: var(--ink-muted);">SEED 2026</span>
+                <button class="btn btn-sm" onclick="saveBaselineSnapshot()">SAVE BASELINE</button>
+                <button class="btn btn-sm" onclick="reseedAndRun()">RESEED</button>
+              </div>
+            </div>
+            <div class="prob-grid">
+              <div class="prob-cell">
+                <div class="prob-tier-tag"><span>POWER 4 FBS</span><span>FULL</span></div>
+                <div id="kpi-p4" class="prob-kpi">14.2<span class="unit">%</span></div>
+                <div class="meter-track"><div id="bar-p4" class="meter-fill" style="width: 14.2%; background-color: var(--sig-amber);"></div></div>
+                <div id="cnt-p4" class="prob-sub">71 / 500 RUNS</div>
+              </div>
+              <div class="prob-cell">
+                <div class="prob-tier-tag"><span>GROUP OF 5</span><span>FULL</span></div>
+                <div id="kpi-g5" class="prob-kpi">34.8<span class="unit">%</span></div>
+                <div class="meter-track"><div id="bar-g5" class="meter-fill" style="width: 34.8%; background-color: var(--sig-blue);"></div></div>
+                <div id="cnt-g5" class="prob-sub">174 / 500 RUNS</div>
+              </div>
+              <div class="prob-cell">
+                <div class="prob-tier-tag"><span>FCS / IVY</span><span>AID</span></div>
+                <div id="kpi-fcs" class="prob-kpi">38.6<span class="unit">%</span></div>
+                <div class="meter-track"><div id="bar-fcs" class="meter-fill" style="width: 38.6%; background-color: var(--sig-green);"></div></div>
+                <div id="cnt-fcs" class="prob-sub">193 / 500 RUNS</div>
+              </div>
+              <div class="prob-cell">
+                <div class="prob-tier-tag"><span>PWO / D2 / D3</span><span>ROSTER</span></div>
+                <div id="kpi-pwo" class="prob-kpi">12.4<span class="unit">%</span></div>
+                <div class="meter-track"><div id="bar-pwo" class="meter-fill" style="width: 12.4%; background-color: var(--ink-muted);"></div></div>
+                <div id="cnt-pwo" class="prob-sub">62 / 500 RUNS</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Baseline Snapshot Diff Bar -->
+          <div id="baseline-diff-bar" class="diff-strip hidden">
+            <div id="baseline-diff-metrics" class="diff-metrics"></div>
+            <button class="btn btn-sm" onclick="clearBaselineSnapshot()">CLEAR BASELINE</button>
+          </div>
+
+          <!-- #1 Limiting Bottleneck Diagnostic -->
+          <div id="bottleneck-box" class="bottleneck-bar">
+            <div style="min-width: 0;">
+              <div id="bottleneck-tag" class="mono" style="font-size: var(--text-meta); font-weight: 700; letter-spacing: 0.08em; color: var(--sig-red);">
+                BOTTLENECK 01 // MASS DEFICIT (−7 LBS OFF G5)
+              </div>
+              <div id="bottleneck-msg" style="font-size: var(--text-sm); font-weight: 600; margin-top: 3px; text-wrap: pretty;">
+                188 LBS TRAILS 195 LBS G5 WR MINIMUM · TARGET +1.5 LBS/MO LEAN MASS AT 0.9G/LB PROTEIN
+              </div>
+            </div>
+            <button class="btn btn-sm" onclick="switchTab('ledger')">WEEKLY FIX →</button>
+          </div>
+
+          <!-- 208-Week Tufte Progression Trajectory with P10-P90 Confidence Band & Crosshair -->
+          <div class="panel">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">SEC 03</span> 208-WEEK TRAJECTORY &amp; P10–P90 CONFIDENCE BAND</div>
+              <div class="seg-row" style="width: auto;">
+                <button id="m-btn-rating" class="seg-opt active" aria-pressed="true" onclick="setChartMetric('rating')">D1 RATING</button>
+                <button id="m-btn-forty" class="seg-opt" aria-pressed="false" onclick="setChartMetric('forty')">40-YD LASER</button>
+                <button id="m-btn-weight" class="seg-opt" aria-pressed="false" onclick="setChartMetric('weight')">WEIGHT</button>
+              </div>
+            </div>
+            <div class="panel-body" style="padding: 12px 16px;">
+              <svg id="traj-svg" viewBox="0 0 780 250" style="width: 100%; height: auto; display: block; cursor: crosshair; touch-action: none;"></svg>
+            </div>
+          </div>
+
+          <!-- Positional D1 Thresholds Table with Tufte Bullet Gauges -->
+          <div class="panel">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">SEC 04</span> POSITIONAL THRESHOLD MATRIX — <span id="bench-pos-header">WR</span></div>
+              <div class="mono" style="font-size: var(--text-meta); font-weight: 600; color: var(--ink-muted);">
+                TICKS: <span style="color: var(--sig-green);">■ FCS</span> · <span style="color: var(--sig-blue);">■ G5</span> · <span style="color: var(--sig-amber);">■ P4</span>
+              </div>
+            </div>
+            <div style="overflow-x: auto;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>METRIC</th>
+                    <th class="num">PROSPECT</th>
+                    <th class="num">FCS</th>
+                    <th class="num">G5</th>
+                    <th class="num">P4</th>
+                    <th>TUFTE BULLET GAUGE</th>
+                    <th class="num">DELTA TO G5</th>
+                    <th>TIER</th>
+                  </tr>
+                </thead>
+                <tbody id="bench-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 02: 52-WEEK POSITION CSV LEDGER & HEATMAP                 -->
+    <!-- =================================================================== -->
+    <section id="view-ledger" role="tabpanel" class="hidden" style="display: flex; flex-direction: column; gap: 16px;">
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title"><span class="sec-code">52-WK HEATMAP</span> ANNUAL CSV EXECUTION CONSISTENCY</div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <button class="btn btn-sm btn-green" onclick="completeActiveWeek()">✓ MARK WEEK COMPLETE</button>
+            <button class="btn btn-sm" onclick="openCsvModal('position')">IMPORT / EXPORT CSV</button>
+            <button class="btn btn-sm no-print" onclick="window.print()">PRINT SHEET</button>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div id="heatmap-strip" class="heatmap-strip"></div>
+        </div>
+      </div>
+
+      <!-- Phase & Week Filter Strip -->
+      <div class="panel">
+        <div class="panel-body" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; align-items: end;">
+          <div class="col-4">
+            <div class="field-header"><label class="field-label" for="ledger-pos">POSITION CSV</label></div>
+            <select id="ledger-pos" class="select-input" onchange="selectPosition(this.value)"></select>
+          </div>
+          <div class="col-4">
+            <div class="field-header"><label class="field-label" for="ledger-phase">SEASON PHASE</label></div>
+            <select id="ledger-phase" class="select-input" onchange="onLedgerPhaseChange()">
+              <option value="winter">01 · WINTER OFFSEASON (WK 01–14)</option>
+              <option value="spring">02 · SPRING BALL &amp; TRACK (WK 15–22)</option>
+              <option value="summer">03 · SUMMER CAMP CIRCUIT (WK 23–31)</option>
+              <option value="inseason">04 · IN-SEASON FALL VARSITY (WK 32–44)</option>
+              <option value="postseason">05 · POSTSEASON &amp; PORTAL (WK 45–52)</option>
+            </select>
+          </div>
+          <div class="col-4">
+            <div class="field-header">
+              <span class="field-label">ACTIVE WEEK</span>
+              <span id="ledger-wk-tag" class="field-readout">WK 06 · 5/6 DONE</span>
+            </div>
+            <div style="display: flex; gap: 6px; align-items: center;">
+              <button class="btn btn-sm" aria-label="Previous Week" onclick="stepLedgerWeek(-1)">◀</button>
+              <input id="ledger-wk-slider" aria-label="Active Week" type="range" min="1" max="52" value="6" oninput="onLedgerSlider(this.value)" />
+              <button class="btn btn-sm" aria-label="Next Week" onclick="stepLedgerWeek(1)">▶</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Column Execution Checklist -->
+      <div id="ledger-checklist-grid" class="grid-12"></div>
+
+      <!-- Raw CSV Schema Row Table -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title"><span class="sec-code">CSV ROW</span> <span id="csv-file-tag">WR_52WK.CSV</span></div>
+          <button id="btn-copy-csv-row" class="btn btn-sm" onclick="copyCsvRow()">COPY ROW</button>
+        </div>
+        <div style="overflow-x: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="num">WEEK</th>
+                <th>PHASE</th>
+                <th>THEME</th>
+                <th>SPEED / LIFT TARGET</th>
+                <th>POSITION DRILL</th>
+                <th>RECRUITING / ACADEMIC ACTION</th>
+              </tr>
+            </thead>
+            <tbody id="csv-row-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 03: 40-POINT PLAYBOOK, NCAA 10/7 AUDIT & GENERATORS       -->
+    <!-- =================================================================== -->
+    <section id="view-manual" role="tabpanel" class="hidden" style="display: flex; flex-direction: column; gap: 16px;">
+
+      <div class="grid-12">
+        <!-- NCAA 16-Core & 10/7 Rule Calculator (5 cols) -->
+        <div class="col-5">
+          <div class="panel" style="height: 100%;">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">AUDIT</span> NCAA 16-CORE &amp; 10/7 CALCULATOR</div>
+              <span class="mono" style="font-size: var(--text-meta); font-weight: 700;">CODE 9999</span>
+            </div>
+            <div class="panel-body">
+              <table class="data-table" style="margin-bottom: 12px;">
+                <thead>
+                  <tr>
+                    <th>CORE SUBJECT</th>
+                    <th class="num">REQ</th>
+                    <th class="num">COMPLETED</th>
+                    <th class="num">STEP</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>ENGLISH</strong> <span class="mono" style="font-size: var(--text-meta); color: var(--ink-muted);">[E/M/S]</span></td>
+                    <td class="num">4.0</td>
+                    <td id="c-eng" class="num" style="font-weight: 700;">3.0</td>
+                    <td class="num">
+                      <button class="btn btn-sm" aria-label="Decrease English" onclick="stepCore('eng', -0.5)">−</button>
+                      <button class="btn btn-sm" aria-label="Increase English" onclick="stepCore('eng', 0.5)">+</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>MATH (ALG 1+)</strong> <span class="mono" style="font-size: var(--text-meta); color: var(--ink-muted);">[E/M/S]</span></td>
+                    <td class="num">3.0</td>
+                    <td id="c-math" class="num" style="font-weight: 700;">2.5</td>
+                    <td class="num">
+                      <button class="btn btn-sm" aria-label="Decrease Math" onclick="stepCore('math', -0.5)">−</button>
+                      <button class="btn btn-sm" aria-label="Increase Math" onclick="stepCore('math', 0.5)">+</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>SCIENCE</strong> <span class="mono" style="font-size: var(--text-meta); color: var(--ink-muted);">[E/M/S]</span></td>
+                    <td class="num">2.0</td>
+                    <td id="c-sci" class="num" style="font-weight: 700;">2.0</td>
+                    <td class="num">
+                      <button class="btn btn-sm" aria-label="Decrease Science" onclick="stepCore('sci', -0.5)">−</button>
+                      <button class="btn btn-sm" aria-label="Increase Science" onclick="stepCore('sci', 0.5)">+</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>SOCIAL / EXTRA CORE</strong></td>
+                    <td class="num">7.0</td>
+                    <td id="c-other" class="num" style="font-weight: 700;">4.0</td>
+                    <td class="num">
+                      <button class="btn btn-sm" aria-label="Decrease Social Core" onclick="stepCore('other', -0.5)">−</button>
+                      <button class="btn btn-sm" aria-label="Increase Social Core" onclick="stepCore('other', 0.5)">+</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div id="ncaa-audit-result" style="padding: 12px; border: 1px solid var(--sig-green); background-color: var(--sig-green-bg);">
+                <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: var(--text-meta); font-weight: 700;">
+                  <span id="ncaa-badge" style="color: var(--sig-green);">✓ 10/7 LOCKED</span>
+                  <span id="ncaa-counts">11.5 / 16.0 CORE · 7.5 / 7.0 E/M/S</span>
+                </div>
+                <div id="ncaa-detail" class="mono" style="font-size: var(--text-meta); margin-top: 4px; color: var(--ink-secondary);">
+                  4.5 CORE CREDITS REMAINING FOR D1 QUALIFIER CERTIFICATION
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Outreach Email & X Bio Generator (7 cols) -->
+        <div class="col-7">
+          <div class="panel" style="height: 100%;">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">OUTREACH</span> COACH EMAIL &amp; X BIO GENERATOR</div>
+              <span id="x-len-tag" class="mono" style="font-size: var(--text-meta); font-weight: 700;">124 / 160 CHARS</span>
+            </div>
+            <div class="panel-body">
+              <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px;">
+                <input id="out-school" class="text-input" type="text" value="Appalachian State" oninput="renderOutreach()" aria-label="Target University" />
+                <input id="out-coach" class="text-input" type="text" value="Coach Miller" oninput="renderOutreach()" aria-label="Position Coach" />
+                <input id="out-hudl" class="text-input" type="text" value="hudl.com/v/2Qx9WR" oninput="renderOutreach()" aria-label="Hudl Link" />
+              </div>
+
+              <div style="margin-bottom: 12px;">
+                <div class="field-header">
+                  <span class="field-label">X (TWITTER) BIO</span>
+                  <button id="btn-copy-x" class="btn btn-sm" onclick="copyTextFromEl('x-bio-box', 'btn-copy-x')">COPY BIO</button>
+                </div>
+                <div id="x-bio-box" class="mono" style="padding: 10px; background: var(--bg-recessed); border: 1px solid var(--rule-subtle); font-size: var(--text-sm); line-height: 1.45;"></div>
+              </div>
+
+              <div>
+                <div class="field-header">
+                  <span class="field-label">COACH OUTREACH EMAIL</span>
+                  <button id="btn-copy-email" class="btn btn-sm" onclick="copyTextFromEl('email-box', 'btn-copy-email')">COPY EMAIL</button>
+                </div>
+                <pre id="email-box" class="mono" style="padding: 10px; background: var(--bg-recessed); border: 1px solid var(--rule-subtle); font-size: var(--text-sm); line-height: 1.5; white-space: pre-wrap; max-height: 165px; overflow-y: auto;"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 40-Point Playbook Filter Strip + Grid -->
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title"><span class="sec-code">40-POINT MANUAL</span> <span id="pb-count-tag">SHOWING 40 / 40</span></div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <div class="seg-row">
+              <button id="pb-aud-all" class="seg-opt active" aria-pressed="true" onclick="setPbAudience('all')">ALL (40)</button>
+              <button id="pb-aud-coach" class="seg-opt" aria-pressed="false" onclick="setPbAudience('coach')">COACHES (15)</button>
+              <button id="pb-aud-player" class="seg-opt" aria-pressed="false" onclick="setPbAudience('player')">PLAYERS (15)</button>
+              <button id="pb-aud-parent" class="seg-opt" aria-pressed="false" onclick="setPbAudience('parent')">PARENTS (10)</button>
+            </div>
+            <input id="pb-search" class="text-input" style="width: 220px;" type="text" placeholder="FILTER KEYWORD [/]..." aria-label="Filter Playbook Keyword" oninput="renderPlaybook()" />
+          </div>
+        </div>
+        <div id="pb-grid" class="pb-grid"></div>
+      </div>
+
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- WORKSPACE 04: MULTI-PROSPECT ROSTER MATRIX (COACH BATCH COMPARISON) -->
+    <!-- =================================================================== -->
+    <section id="view-roster" role="tabpanel" class="hidden" style="display: flex; flex-direction: column; gap: 16px;">
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title"><span class="sec-code">ROSTER MATRIX</span> HIGH SCHOOL TEAM D1 PROJECTION BOARD</div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center;">
+            <input id="roster-search" class="text-input" style="width: 190px;" type="text" placeholder="FILTER ROSTER [/]..." aria-label="Filter Roster" oninput="renderRosterMatrix()" />
+            <button class="btn btn-sm btn-primary" onclick="addCurrentProspectToRoster()">+ ADD ACTIVE SIM PROSPECT</button>
+            <button class="btn btn-sm" onclick="openCsvModal('roster')">IMPORT / EXPORT ROSTER CSV</button>
+          </div>
+        </div>
+
+        <div style="overflow-x: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="cursor: pointer;" onclick="sortRoster('name')">PROSPECT ▲▼</th>
+                <th style="cursor: pointer;" onclick="sortRoster('pos')">POS ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('grade')">YR ▲▼</th>
+                <th class="num">HT / WT</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('forty')">40-YD ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('gpa')">CORE GPA ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('adherence')">ADH % ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('p4')">P4 % ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('g5')">G5 % ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('fcs')">FCS % ▲▼</th>
+                <th class="num" style="cursor: pointer;" onclick="sortRoster('d1Total')">TOTAL D1 ▲▼</th>
+                <th>PRIMARY BOTTLENECK</th>
+                <th>ACTION</th>
+              </tr>
+            </thead>
+            <tbody id="roster-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: CMD/CTRL+K QUICK COMMAND PALETTE                               -->
+  <!-- ===================================================================== -->
+  <div id="cmd-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeCmdPalette()">
+    <div class="modal-box" style="max-width: 560px;">
+      <div class="panel-header">
+        <div class="panel-title"><span class="sec-code">⌘K</span> COMMAND PALETTE</div>
+        <button class="btn btn-sm" onclick="closeCmdPalette()">ESC</button>
+      </div>
+      <div style="padding: 12px;">
+        <input id="cmd-input" class="text-input" type="text" placeholder="TYPE POSITION, TAB, ARCHETYPE, OR ACTION..." aria-label="Command Search" oninput="renderCmdList()" onkeydown="handleCmdKey(event)" />
+      </div>
+      <div id="cmd-list" class="cmd-list"></div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: CSV IMPORT / EXPORT (POSITION OR ROSTER)                       -->
+  <!-- ===================================================================== -->
+  <div id="csv-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeCsvModal()">
+    <div class="modal-box">
+      <div class="panel-header">
+        <div class="panel-title"><span class="sec-code">CSV I/O</span> <span id="csv-modal-title">POSITION 52-WEEK CSV</span></div>
+        <button class="btn btn-sm" onclick="closeCsvModal()">ESC</button>
+      </div>
+      <div class="panel-body" style="display: flex; flex-direction: column; gap: 12px;">
+        <div id="csv-schema-hint" class="mono" style="font-size: var(--text-meta); padding: 8px 10px; background: var(--bg-recessed); border: 1px solid var(--rule-subtle);"></div>
+        <div id="csv-status-msg" class="mono hidden" style="font-size: var(--text-meta); font-weight: 700; padding: 6px 10px; border: 1px solid var(--sig-red); background: var(--sig-red-bg); color: var(--sig-red);"></div>
+        <div style="display: flex; gap: 8px; align-items: center;">
+          <input id="csv-file-picker" type="file" accept=".csv,text/csv" onchange="handleCsvFileUpload(event)" style="font-family: var(--font-mono); font-size: var(--text-meta);" />
+        </div>
+        <textarea id="csv-textarea" rows="10" class="mono" style="width: 100%; padding: 10px; background: var(--bg-recessed); border: 1px solid var(--rule-subtle); color: var(--ink-primary); font-size: var(--text-sm); line-height: 1.45;"></textarea>
+        <div style="display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
+          <button class="btn" onclick="downloadModalCsv()">↓ DOWNLOAD .CSV</button>
+          <div style="display: flex; gap: 8px;">
+            <button class="btn" onclick="closeCsvModal()">CANCEL</button>
+            <button class="btn btn-primary" onclick="commitModalCsv()">APPLY CSV</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DETERMINISTIC SIMULATION, SVG CHART & LEDGER ENGINE                   -->
+  <!-- ===================================================================== -->
+  <script>
+    // -------------------------------------------------------------------------
+    // 1. POSITIONAL BENCHMARKS & DEFAULT TEAM ROSTER DATA
+    // -------------------------------------------------------------------------
+    const POSITIONS = {
+      QB: {
+        name: 'Quarterback',
+        speedLift: 'Rotational med-ball throws, hang cleans 4×3, 20-yd burst mechanics',
+        drills: [
+          '3-step & 5-step drop timing with pocket hitch footwork',
+          'Off-platform throw-on-run accuracy & eye manipulation drills',
+          'Pre-snap coverage shell recognition (Cover 1/2/3/4 reads)'
+        ],
+        recruiting: 'Send 3-min varsity throwing/pocket reel + verified camp metrics to QB coaches',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 73,   g5: 74,   p4: 75,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 195,  g5: 205,  p4: 215,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.82, g5: 4.72, p4: 4.62, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.35, g5: 4.25, p4: 4.15, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 29.0, g5: 31.0, p4: 33.5, hb: true }
+        }
+      },
+      RB: {
+        name: 'Running Back',
+        speedLift: 'Trap-bar deadlifts 4×4, Nordic hamstring curls, 10-yd explosive starts',
+        drills: [
+          'One-cut zone press footwork & inside-shoulder pad-level bursts',
+          'Pass-protection scan, anchor & blitz pickup punch technique',
+          'Out-of-backfield wheel/angle route hands & high-and-tight ball security'
+        ],
+        recruiting: 'Highlight vision, contact balance, pass-pro reps & verified 10-yd laser splits',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 69,   g5: 70,   p4: 71,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 190,  g5: 200,  p4: 210,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.58, g5: 4.50, p4: 4.42, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.24, g5: 4.15, p4: 4.06, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 32.0, g5: 34.5, p4: 37.0, hb: true }
+        }
+      },
+      WR: {
+        name: 'Wide Receiver',
+        speedLift: 'Flying 20s max-velocity sprints, Nordic curls, single-leg plyometrics',
+        drills: [
+          'Press-release footwork (split release, speed release, violent hand swipe)',
+          'Zero-drift stem pacing & hip-drop deceleration at top of route breaks',
+          'Contested high-point hands catch & stalk-blocking sustain to whistle'
+        ],
+        recruiting: 'Pin 60s teaser reel + send laser 40/shuttle & varsity tape to WR coaches',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 71,   g5: 72,   p4: 74,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 180,  g5: 195,  p4: 205,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.58, g5: 4.50, p4: 4.42, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.24, g5: 4.15, p4: 4.05, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 32.5, g5: 35.0, p4: 37.5, hb: true }
+        }
+      },
+      TE: {
+        name: 'Tight End',
+        speedLift: 'Power cleans 4×3, front squats, heavy sled pushes & thoracic mobility',
+        drills: [
+          'Inline 3-point stance drive block with inside-hand fit & hip roll',
+          'Seam vertical stem & play-action flat/over route separation',
+          'H-back split-zone kickout angles & core special teams punt protection'
+        ],
+        recruiting: 'Show inline blocking physicality + seam receiving athleticism on first 8 clips',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 75,   g5: 76,   p4: 77,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 220,  g5: 232,  p4: 245,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.82, g5: 4.72, p4: 4.62, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.42, g5: 4.32, p4: 4.22, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 30.0, g5: 32.0, p4: 34.5, hb: true }
+        }
+      },
+      OL: {
+        name: 'Offensive Line',
+        speedLift: 'Back squats 4×4, heavy trap-bar pulls, ankle dorsiflexion & isometric neck',
+        drills: [
+          'Vertical & 45-degree pass-pro kick-slide with independent inside punch',
+          'Inside/outside zone combo-block double-team timing & linebacker climb',
+          'Bull-rush anchor recovery & flat-back pad-level discipline out of stance'
+        ],
+        recruiting: 'List verified height, weight, wingspan, hand size & multi-position OL film',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 75,   g5: 76,   p4: 77,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 265,  g5: 285,  p4: 300,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 5.32, g5: 5.18, p4: 5.05, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.78, g5: 4.65, p4: 4.52, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 24.5, g5: 26.5, p4: 29.0, hb: true }
+        }
+      },
+      DL: {
+        name: 'Defensive Line',
+        speedLift: 'Hang snatches 4×3, heavy prowler bursts, hip-hinge explosiveness & grip work',
+        drills: [
+          'Zero-false-step get-off on ball movement with violent inside-hand strike',
+          'Primary pass-rush move (long-arm / speed-rip) + inside spin/club counter',
+          'Gap-integrity lock-and-peek against double teams & pursuit to whistle'
+        ],
+        recruiting: 'Lead reel with explosive get-offs, TFLs, pass-rush wins & verified wingspan',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 74,   g5: 75,   p4: 76,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 245,  g5: 265,  p4: 280,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 5.02, g5: 4.88, p4: 4.75, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.56, g5: 4.44, p4: 4.32, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 27.5, g5: 29.5, p4: 32.0, hb: true }
+        }
+      },
+      LB: {
+        name: 'Linebacker',
+        speedLift: 'Power cleans 4×3, Bulgarian split squats, 5-10-5 change-of-direction repeats',
+        drills: [
+          'Triangle read keys (guard-to-near-back) & downhill A/B-gap trigger steps',
+          'Block-shed punch-and-rip + rugby hawk tackling with head out of contact',
+          'Hook/curl zone drop depth, hip turn & tight-end/running-back man match'
+        ],
+        recruiting: 'Showcase downhill tackle strikes, zone drops & kickoff/punt coverage reps',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 72,   g5: 73,   p4: 74,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 210,  g5: 222,  p4: 232,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.74, g5: 4.64, p4: 4.54, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.34, g5: 4.24, p4: 4.14, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 31.0, g5: 33.0, p4: 35.5, hb: true }
+        }
+      },
+      CB: {
+        name: 'Cornerback',
+        speedLift: 'Max-velocity 30m flys, eccentric hamstring work, reactive lateral mirror drills',
+        drills: [
+          'Press-man mirror footwork, off-hand jam & hip-flip transition without grabbing',
+          'Off-man pedal-to-weave & T-step plant-and-drive on hitch/out breaks',
+          'Catch-point rake/rip finish & perimeter run-support force tackle leverage'
+        ],
+        recruiting: 'Feature man-coverage reps vs top varsity WRs + verified laser 40/shuttle',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 70,   g5: 71,   p4: 72,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 175,  g5: 185,  p4: 192,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.56, g5: 4.48, p4: 4.40, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.20, g5: 4.10, p4: 4.00, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 33.5, g5: 36.0, p4: 38.5, hb: true }
+        }
+      },
+      S: {
+        name: 'Safety',
+        speedLift: 'Trap-bar jumps, 20-yd deceleration brakes, single-leg RDL & shoulder durability',
+        drills: [
+          'Post/half-field range angles, QB eye-read discipline & ball-hawking breaks',
+          'Alley run-fill pursuit angles & open-field form tackling in space',
+          'Slot nickel man-coverage footwork & pre-snap coverage communication calls'
+        ],
+        recruiting: 'Highlight range, open-field tackling, nickel versatility & special teams impact',
+        t: {
+          height:   { label: 'HEIGHT',       fcs: 71,   g5: 72,   p4: 73,   hb: true },
+          weight:   { label: 'WEIGHT',       fcs: 188,  g5: 198,  p4: 208,  hb: true },
+          forty:    { label: '40-YD DASH',   fcs: 4.62, g5: 4.52, p4: 4.44, hb: false },
+          shuttle:  { label: '5-10-5',       fcs: 4.24, g5: 4.14, p4: 4.04, hb: false },
+          vertical: { label: 'VERTICAL',     fcs: 33.0, g5: 35.0, p4: 37.5, hb: true }
+        }
+      }
+    };
+
+    const DEFAULT_ROSTER = [
+      { id: 'r_1', name: 'Marcus Vance',    pos: 'WR', grade: 11, height: 73, weight: 188, forty: 4.56, timing: 'laser', shuttle: 4.22, vertical: 33.5, gpa: 3.45, adherence: 83, camp: 65, vers: 'st',   film: true },
+      { id: 'r_2', name: 'Devon Brooks',    pos: 'DL', grade: 12, height: 76, weight: 274, forty: 4.82, timing: 'laser', shuttle: 4.38, vertical: 30.5, gpa: 2.75, adherence: 88, camp: 85, vers: 'flex', film: true },
+      { id: 'r_3', name: 'Caleb Sterling',  pos: 'OL', grade: 11, height: 76, weight: 278, forty: 5.18, timing: 'laser', shuttle: 4.62, vertical: 27.0, gpa: 3.92, adherence: 94, camp: 75, vers: 'flex', film: true },
+      { id: 'r_4', name: 'Jalen Mercer',    pos: 'CB', grade: 11, height: 71, weight: 180, forty: 4.46, timing: 'laser', shuttle: 4.08, vertical: 36.5, gpa: 3.15, adherence: 86, camp: 80, vers: 'st',   film: true },
+      { id: 'r_5', name: 'Tyson Reid',      pos: 'LB', grade: 12, height: 73, weight: 224, forty: 4.62, timing: 'laser', shuttle: 4.20, vertical: 33.5, gpa: 3.30, adherence: 90, camp: 78, vers: 'st',   film: true },
+      { id: 'r_6', name: 'Cole Whitaker',   pos: 'QB', grade: 10, height: 74, weight: 196, forty: 4.76, timing: 'hand',  shuttle: 4.28, vertical: 30.0, gpa: 3.70, adherence: 79, camp: 55, vers: 'none', film: true },
+      { id: 'r_7', name: 'Malik Dorsey',    pos: 'RB', grade: 11, height: 70, weight: 194, forty: 4.52, timing: 'laser', shuttle: 4.14, vertical: 35.0, gpa: 2.25, adherence: 74, camp: 60, vers: 'st',   film: true },
+      { id: 'r_8', name: 'Grant Callahan',  pos: 'TE', grade: 12, height: 76, weight: 228, forty: 4.74, timing: 'laser', shuttle: 4.30, vertical: 32.5, gpa: 3.60, adherence: 88, camp: 70, vers: 'flex', film: false }
+    ];
+
+    // -------------------------------------------------------------------------
+    // 2. 40-POINT COACH / PLAYER / PARENT PLAYBOOK (BOLD LEAD-IN + 64CH)
+    // -------------------------------------------------------------------------
+    const PLAYBOOK = [
+      { id: 1,  aud: 'coach',  tag: 'BENCHMARKS', title: 'D1 Position Size & Athletic Thresholds', lead: 'Benchmark against verified Power 4, Group of 5, and FCS standards.', body: 'Track height, weight, wingspan, and laser 40/shuttle minimums per position room so roster projections stay grounded.' },
+      { id: 2,  aud: 'coach',  tag: 'CALENDAR',   title: 'Grade-by-Grade Recruiting Calendar (9th–12th)', lead: 'Lock critical NCAA contact and transcript milestones.', body: 'Track contact windows, dead periods, June 15 post-sophomore contact dates, camp deadlines, and 6-semester transcript uploads.' },
+      { id: 3,  aud: 'coach',  tag: 'OPERATIONS', title: 'Position-Specific Weekly Development Checklists', lead: 'Standardize weekly speed, lift, and drill progression.', body: 'Equip assistant coaches with unified weekly execution checklists per position group across all 52 weeks.' },
+      { id: 4,  aud: 'coach',  tag: 'DURABILITY', title: 'In-Season vs. Off-Season Load Management', lead: 'Preserve central nervous system freshness on Fridays.', body: 'Shift in-season lifting to two low-volume, high-intent sessions (2–4 reps) for multi-sport and two-way starters.' },
+      { id: 5,  aud: 'coach',  tag: 'FILM',       title: 'Film & Hudl Audit Standards', lead: 'Front-load top varsity plays inside the first 30 seconds.', body: 'Verify every prospect reel uses clean pre-snap markers, removes slow-motion or music intros, and pairs with two full games.' },
+      { id: 6,  aud: 'coach',  tag: 'ADVOCACY',   title: 'How to Vouch for Players Effectively', lead: 'Lead college recruiter conversations with Tuesday practice habits.', body: 'Prepare one-page prospect sheets and specific evaluations on coachability, toughness, and classroom reliability.' },
+      { id: 7,  aud: 'coach',  tag: 'EVALUATION', title: 'Realistic Tier Placement Framework', lead: 'Separate Power 4, Group of 5, FCS, D2/D3, and PWO tiers candidly.', body: 'Give families honest tier feedback early so prospects target camps and programs where committable offers exist.' },
+      { id: 8,  aud: 'coach',  tag: 'PORTAL ERA', title: 'Transfer Portal & High School Roster Impact', lead: 'Prioritize college-ready physicality and special teams value.', body: 'With tighter high school scholarship spots, emphasize day-one physical maturity, football IQ, and core special teams utility.' },
+      { id: 9,  aud: 'coach',  tag: 'NCAA RULES', title: 'NCAA Core-Course & 10/7 Rule Compliance Tracker', lead: 'Lock 10 core credits (7 in English, Math, Science) before senior year.', body: 'Audit transcripts twice annually to prevent non-approved credit recovery or pass/fail classes from voiding eligibility.' },
+      { id: 10, aud: 'coach',  tag: 'CAMPS',      title: 'Camp Circuit ROI Guide', lead: 'Direct travel budgets toward college-hosted prospect camps.', body: 'Prioritize on-campus camps and June mega-camps staffed by decision-makers over overpriced third-party showcases.' },
+      { id: 11, aud: 'coach',  tag: 'MULTI-SPORT',title: 'Multi-Sport Athlete Integration', lead: 'Support track, wrestling, and basketball through sophomore year.', body: 'Adjust football weight-room volume during secondary sport seasons to build multi-directional athleticism without burnout.' },
+      { id: 12, aud: 'coach',  tag: 'VERSATILITY',title: 'Special Teams & Versatility Value', lead: 'Cross-train borderline prospects at secondary positions and units.', body: 'Develop guard/tackle, nickel/safety, and long-snapping versatility to multiply D1 roster spot pathways.' },
+      { id: 13, aud: 'coach',  tag: 'OUTREACH',   title: 'Coach-to-College Outreach Templates', lead: 'Send concise, scannable prospect data blocks.', body: 'Include grad year, position, verified height/weight, core GPA, and direct Hudl links in every staff outreach note.' },
+      { id: 14, aud: 'coach',  tag: 'CULTURE',    title: 'Social Media & Locker Room Red-Flag Checklist', lead: 'Enforce strict digital and sideline discipline standards.', body: 'Audit X/Twitter activity, sideline body language, and pre-snap penalty rates before recommending prospects to college staffs.' },
+      { id: 15, aud: 'coach',  tag: 'WORKFLOW',   title: 'Staff Time-Saver Implementation Guide', lead: 'Embed weekly tracker check-ins into existing weight-room blocks.', body: 'Run 5-minute weekly progress audits during Friday study halls or lift rotations without adding administrative bloat.' },
+
+      { id: 16, aud: 'player', tag: 'EXECUTION',  title: 'Weekly Action Plan', lead: 'Execute structured weekly checklists across speed, skill, and outreach.', body: 'Eliminate guesswork by completing measurable lifting, sprint mechanics, film grading, and coach outreach targets every week.' },
+      { id: 17, aud: 'player', tag: 'TECHNIQUE',  title: 'Position-Specific Technical Mastery', lead: 'Eliminate false steps and win inside hand placement.', body: 'Master low pad level, pre-snap eye discipline, and violent inside-hand strikes that translate directly to college schemes.' },
+      { id: 18, aud: 'player', tag: 'TESTING',    title: 'Laser vs. Hand-Timed Reality Check', lead: 'Track verified laser 10-yard splits, 40s, shuttles, and verticals.', body: 'Never list inflated hand-timed splits on your profile—college staffs verify every measurement on campus.' },
+      { id: 19, aud: 'player', tag: 'HIGHLIGHTS', title: 'Highlight Tape Construction Rules', lead: 'Keep highlight reels between 3 and 4 minutes total.', body: 'Put your 5–8 best varsity plays against top competition in the first 30 seconds and keep two full games ready.' },
+      { id: 20, aud: 'player', tag: 'OUTREACH',   title: 'Player-Led Recruiting Outreach', lead: 'Send personalized emails and DMs directly to position coaches.', body: 'Follow up every 4–6 weeks with new varsity film, verified testing PRs, or updated semester transcripts.' },
+      { id: 21, aud: 'player', tag: 'CAMPS',      title: 'Camp Day Survival & Standout Playbook', lead: 'Jump to the front of drill lines and compete in 1-on-1s.', body: 'Introduce yourself with eye contact before and after camp, then send a thank-you note with film within 24 hours.' },
+      { id: 22, aud: 'player', tag: 'FILM STUDY', title: 'Self-Film Grading Rubric', lead: 'Grade every Friday snap honestly every Sunday.', body: 'Score stance, first step, assignment execution, and pursuit to the whistle rather than watching only highlight plays.' },
+      { id: 23, aud: 'player', tag: 'ACADEMICS',  title: 'Classroom & Study Habits Blueprint', lead: 'Maintain a 3.0+ NCAA core GPA from freshman year.', body: 'Sit in the front two rows, submit every assignment on time, and clear admissions thresholds early.' },
+      { id: 24, aud: 'player', tag: 'NUTRITION',  title: 'Nutrition & Clean Weight-Gain Protocol', lead: 'Consume 0.8–1.0g of protein per pound of body weight daily.', body: 'Eat 4–5 whole-food meals per day to add 1–2 lbs of functional lean mass per month without sluggish dirty bulking.' },
+      { id: 25, aud: 'player', tag: 'SAFETY',     title: 'NSF Certified for Sport Supplement Warning', lead: 'Verify every supplement carries the NSF Certified for Sport seal.', body: 'Never consume unverified gas-station pre-workouts or boosters that risk positive NCAA banned-substance tests.' },
+      { id: 26, aud: 'player', tag: 'RECOVERY',   title: 'Sleep & Recovery Standards', lead: 'Log 8.5 to 9.5 hours of sleep every night.', body: 'Pair consistent sleep, daily hydration, and scheduled 4–6 week deload weeks to prevent soft-tissue hamstring pulls.' },
+      { id: 27, aud: 'player', tag: 'MINDSET',    title: 'Handling Adversity & Depth-Chart Patience', lead: 'Stay locked in through quiet recruiting windows and growth curves.', body: 'Continue stacking weight-room PRs and varsity tape—many committable D1 offers arrive senior fall or winter.' },
+      { id: 28, aud: 'player', tag: 'SOCIAL',     title: 'X (Twitter) Recruiting Profile Setup', lead: 'Format a clean bio with grad year, position, frame, GPA, and Hudl.', body: 'Pin a 60-second teaser reel at the top of your feed and keep posts strictly focused on football and academics.' },
+      { id: 29, aud: 'player', tag: 'VISITS',     title: 'Questions to Ask on Campus Visits', lead: 'Ask position coaches about player development and graduation rates.', body: 'Evaluate academic tutoring structure, scheme fit, and how freshmen earn special teams or rotational snaps.' },
+      { id: 30, aud: 'player', tag: 'LEADERSHIP', title: 'Team-First Culture & Practice Habits', lead: 'Win every Tuesday practice rep and mentor underclassmen.', body: 'College recruiters ask your high school head coach about your daily practice effort before discussing Friday stats.' },
+
+      { id: 31, aud: 'parent', tag: 'ROLE',       title: "The Parent's Role on Visits & Calls", lead: 'Support silently while letting the athlete lead conversations.', body: 'College staffs recruit the player—step back during coach introductions, phone calls, and recruiting emails.' },
+      { id: 32, aud: 'parent', tag: 'TIMELINE',   title: 'Realistic Recruiting Timeline & Odds', lead: 'Plan around the reality that under 3% of high school players reach D1.', body: 'Most scholarship offers go out from junior spring through senior winter rather than freshman or sophomore year.' },
+      { id: 33, aud: 'parent', tag: 'BUDGET',     title: 'Unofficial Visit & Camp Budgeting Guide', lead: 'Invest travel funds in targeted college prospect camps.', body: 'Prioritize on-campus position camps and regional junior days over expensive third-party showcase combines.' },
+      { id: 34, aud: 'parent', tag: 'FINANCES',   title: 'Academic Aid Stacking & FAFSA Strategy', lead: 'Leverage strong core GPAs to stack academic merit aid.', body: 'At FCS partial-scholarship, D2, and D3 programs, academic scholarships combine with athletic aid to lower family costs.' },
+      { id: 35, aud: 'parent', tag: 'DUE DILIGENCE',title: 'Questions Parents Should Ask Staffs', lead: 'Audit sports medicine care, tutoring ratios, and degree completion.', body: 'Ask staffs about injury rehabilitation staffing, post-football career placement, and 4-year graduation outcomes.' },
+      { id: 36, aud: 'parent', tag: 'OFFERS',     title: 'Understanding Offer Types', lead: 'Clarify committable scholarships versus soft offers and PWOs.', body: 'Ask coaches directly what steps or roster spots are required to lock a committable place in the recruiting class.' },
+      { id: 37, aud: 'parent', tag: 'HOME FUEL',  title: 'Supporting Nutrition & Sleep at Home', lead: 'Stock high-protein staples and protect weeknight sleep schedules.', body: 'Keep lean proteins, complex carbs, and portable school snacks accessible to fuel afternoon practice and lifting.' },
+      { id: 38, aud: 'parent', tag: 'WELLNESS',   title: 'Protecting Emotional & Mental Health', lead: 'Keep home a steady, low-pressure environment after games.', body: 'Separate family support from Friday night stats, injuries, or slow recruiting stretches.' },
+      { id: 39, aud: 'parent', tag: 'ELIGIBILITY',title: 'NCAA Eligibility Center & Paperwork Checklist', lead: 'Track registration, transcripts, test code 9999, and April 1 certification.', body: 'Verify 6-semester transcript uploads after junior year and request final amateurism certification in April of senior year.' },
+      { id: 40, aud: 'parent', tag: 'PROTECTION', title: 'Red Flags in Recruiting Services & Trainers', lead: 'Reject third-party services promising guaranteed D1 scholarships.', body: 'No paid scouting service or private trainer can manufacture a D1 offer without verified film, measurables, and grades.' }
+    ];
+
+    // -------------------------------------------------------------------------
+    // 4. APPLICATION STATE (WITH BASELINE SNAPSHOT DIFFING)
+    // -------------------------------------------------------------------------
+    const state = {
+      tab: 'simulator',
+      dark: false,
+      pos: 'WR',
+      seed: 2026,
+      chartMetric: 'rating',
+      prospect: { ...DEFAULT_ROSTER[0] },
+      baseline: null,
+      ledger: {
+        week: 6,
+        phase: 'winter',
+        doneMap: { 'WR-6': [true, true, true, true, true, false] },
+        customCsv: {}
+      },
+      manual: {
+        aud: 'all',
+        ncaa: { eng: 3.0, math: 2.5, sci: 2.0, other: 4.0 }
+      },
+      roster: JSON.parse(JSON.stringify(DEFAULT_ROSTER)),
+      rosterSort: { key: 'd1Total', dir: -1 },
+      modalMode: 'position',
+      cmdIndex: 0
+    };
+
+    // -------------------------------------------------------------------------
+    // 5. DETERMINISTIC MONTE CARLO ENGINE (PURE FUNCTION FOR SINGLE & BATCH)
+    // -------------------------------------------------------------------------
+    function mulberry32(seed) {
+      return function() {
+        let t = (seed += 0x6D2B79F5);
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function gaussianRand(rng) {
+      let u = 0, v = 0;
+      while (u === 0) u = rng();
+      while (v === 0) v = rng();
+      return Math.sqrt(-2.0 * Math.log(u)) * Math.cos(2.0 * Math.PI * v);
+    }
+
+    function effectiveForty(prospect) {
+      return prospect.timing === 'hand' ? prospect.forty + 0.24 : prospect.forty;
+    }
+
+    function evaluateProspectMonteCarlo(prospect, seed = 2026) {
+      const rng = mulberry32(seed);
+      const posCfg = POSITIONS[prospect.pos];
+      const t = posCfg.t;
+      const runs = 500;
+
+      const currWk = Math.min(196, (prospect.grade - 9) * 52 + 26);
+      const yrsLeft = Math.max(4, 196 - currWk) / 52;
+      const adh = prospect.adherence / 100;
+      const eff40 = effectiveForty(prospect);
+
+      let p4 = 0, g5 = 0, fcs = 0, pwo = 0;
+
+      for (let i = 0; i < runs; i++) {
+        const noise = gaussianRand(rng);
+        const injPenalty = rng() < (0.14 - adh * 0.08) ? 0.72 : 1.0;
+
+        const projHt = prospect.height + (prospect.grade <= 10 ? Math.max(0, 0.6 + gaussianRand(rng) * 0.4) : 0.15);
+        const maxGain = yrsLeft * (prospect.pos === 'OL' || prospect.pos === 'DL' ? 14 : 9);
+        const projWt = prospect.weight + maxGain * adh * injPenalty + gaussianRand(rng) * 2.4;
+
+        const proj40 = eff40 - (yrsLeft * 0.085 * adh * injPenalty) + gaussianRand(rng) * 0.026;
+        const projSh = prospect.shuttle - (yrsLeft * 0.06 * adh * injPenalty) + gaussianRand(rng) * 0.024;
+        const projVt = prospect.vertical + (yrsLeft * 2.2 * adh * injPenalty) + gaussianRand(rng) * 0.75;
+
+        const htScore = 100 + (projHt - t.height.g5) * 6.5;
+        const wtScore = 100 + ((projWt - t.weight.g5) / Math.max(8, t.weight.p4 - t.weight.g5)) * 15;
+        const f40Score= 100 + ((t.forty.g5 - proj40) / Math.max(0.06, t.forty.g5 - t.forty.p4)) * 16;
+        const agScore = 100 + ((t.shuttle.g5 - projSh) / 0.10) * 12 + ((projVt - t.vertical.g5) / 2.5) * 6;
+
+        let acadBonus = (prospect.gpa - 2.8) * 8;
+        if (prospect.gpa < 2.3) acadBonus -= 30;
+
+        const versBonus = prospect.vers === 'st' ? 3.2 : prospect.vers === 'flex' ? 2.4 : 0;
+        const visScore = (prospect.camp - 50) * 0.22 + (prospect.film ? 5 : -11) + (adh - 0.75) * 14 + versBonus;
+
+        const comp = (htScore * 0.16 + wtScore * 0.22 + f40Score * 0.28 + agScore * 0.14) + acadBonus * 0.10 + visScore * 0.10 + noise * 3.1;
+
+        if (prospect.gpa < 2.25) {
+          pwo++;
+        } else if (comp >= 112.5 && projHt >= t.height.g5 && proj40 <= t.forty.g5 + 0.03) {
+          p4++;
+        } else if (comp >= 100.5) {
+          g5++;
+        } else if (comp >= 89.5 || (prospect.gpa >= 3.65 && comp >= 85.0)) {
+          fcs++;
+        } else {
+          pwo++;
+        }
+      }
+
+      const pctP4 = Number(((p4 / runs) * 100).toFixed(1));
+      const pctG5 = Number(((g5 / runs) * 100).toFixed(1));
+      const pctFCS = Number(((fcs / runs) * 100).toFixed(1));
+      const pctPWO = Number(((pwo / runs) * 100).toFixed(1));
+      const d1Total = Number((pctP4 + pctG5 + pctFCS).toFixed(1));
+
+      return {
+        runs, p4, g5, fcs, pwo,
+        pctP4, pctG5, pctFCS, pctPWO, d1Total,
+        bottleneck: computeBottleneck(prospect)
+      };
+    }
+
+    function computeBottleneck(prospect) {
+      const t = POSITIONS[prospect.pos].t;
+      const eff40 = effectiveForty(prospect);
+      const issues = [];
+
+      if (prospect.gpa < 2.50) {
+        issues.push({
+          sev: 100,
+          code: `GPA RISK (${prospect.gpa.toFixed(2)} CORE)`,
+          msg: `NCAA D1 MINIMUM REQUIRES 2.30 CORE GPA ACROSS 16 APPROVED COURSES · LOCK 10 CORE CREDITS BEFORE YR 12`
+        });
+      }
+      if (prospect.timing === 'hand') {
+        issues.push({
+          sev: 88,
+          code: `HAND-TIMED 40 PENALTY (+0.24S)`,
+          msg: `RAW ${prospect.forty.toFixed(2)}S HAND TIME ADJUSTED TO ${eff40.toFixed(2)}S LASER EQUIVALENT · VERIFY AT LASER COMBINE`
+        });
+      }
+      if (!prospect.film) {
+        issues.push({
+          sev: 92,
+          code: `MISSING VARSITY FILM`,
+          msg: `BUILD 3-MIN VARSITY REEL (TOP 8 PLAYS IN FIRST 30S) + TWO FULL-GAME CUTUPS`
+        });
+      }
+      const gap40 = eff40 - t.forty.g5;
+      if (gap40 > 0.04) {
+        issues.push({
+          sev: 70 + gap40 * 140,
+          code: `40-YD DEFICIT (+${gap40.toFixed(2)}S OFF G5)`,
+          msg: `EFFECTIVE ${eff40.toFixed(2)}S TRAILS ${t.forty.g5.toFixed(2)}S G5 ${prospect.pos} BENCHMARK · ADD 2×/WK MAX-VELOCITY LASER SPRINTS`
+        });
+      }
+      const gapWt = t.weight.g5 - prospect.weight;
+      if (gapWt > 4) {
+        issues.push({
+          sev: 65 + gapWt * 1.8,
+          code: `MASS DEFICIT (−${gapWt} LBS OFF G5)`,
+          msg: `${prospect.weight} LBS TRAILS ${t.weight.g5} LBS G5 ${prospect.pos} MINIMUM · TARGET +1.5 LBS/MO LEAN MASS AT 0.9G/LB PROTEIN`
+        });
+      }
+      if (prospect.camp < 50) {
+        issues.push({
+          sev: 68,
+          code: `LOW CAMP EXPOSURE (${prospect.camp}/100)`,
+          msg: `ATTEND ON-CAMP COLLEGE PROSPECT CAMPS & SEND 4-WEEK HUDL UPDATES TO POSITION COACHES`
+        });
+      }
+      if (prospect.adherence < 75) {
+        issues.push({
+          sev: 66,
+          code: `LOW CSV ADHERENCE (${prospect.adherence}%)`,
+          msg: `RAISE WEEKLY EXECUTION ABOVE 90% TO CAPTURE FULL SENIOR SIGNING DAY CEILING`
+        });
+      }
+
+      if (issues.length === 0) {
+        return {
+          clear: true,
+          code: `ZERO CRITICAL BOTTLENECKS · D1 TRAJECTORY`,
+          msg: `VERIFIED MEASURABLES, ${prospect.gpa.toFixed(2)} CORE GPA & ${prospect.adherence}% ADHERENCE MEET D1 SCHOLARSHIP STANDARDS`
+        };
+      }
+      issues.sort((a, b) => b.sev - a.sev);
+      return { clear: false, code: issues[0].code, msg: issues[0].msg };
+    }
+
+    // -------------------------------------------------------------------------
+    // 6. INITIALIZATION, KEYBOARD SHORTCUTS & CMD/CTRL+K PALETTE
+    // -------------------------------------------------------------------------
+    document.addEventListener('DOMContentLoaded', () => {
+      hydrateFromStorage();
+      buildPositionSelectors();
+      syncInputsFromProspect();
+      renderAll();
+
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          const modal = document.getElementById('cmd-modal');
+          if (modal.classList.contains('hidden')) openCmdPalette();
+          else closeCmdPalette();
+          return;
+        }
+        if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) {
+          if (e.key === 'Escape') {
+            closeCsvModal();
+            closeCmdPalette();
+          }
+          return;
+        }
+        if (e.key === '/') {
+          e.preventDefault();
+          if (state.tab === 'manual') document.getElementById('pb-search').focus();
+          else if (state.tab === 'roster') document.getElementById('roster-search').focus();
+          else openCmdPalette();
+        } else if (e.key === '1') switchTab('simulator');
+        else if (e.key === '2') switchTab('ledger');
+        else if (e.key === '3') switchTab('manual');
+        else if (e.key === '4') switchTab('roster');
+        else if (e.key.toLowerCase() === 't') toggleTheme();
+        else if (e.key.toLowerCase() === 'r') resetAllDefaults();
+        else if (e.key === 'Escape') {
+          closeCsvModal();
+          closeCmdPalette();
+        }
+      });
+    });
+
+    function hydrateFromStorage() {
+      try {
+        const saved = localStorage.getItem('gridiron_d1_v5');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed.dark) {
+            state.dark = true;
+            document.documentElement.classList.add('dark');
+            document.getElementById('theme-label').textContent = 'FIELD CHALK';
+          }
+          if (parsed.prospect) state.prospect = { ...state.prospect, ...parsed.prospect };
+          if (parsed.baseline) state.baseline = parsed.baseline;
+          if (parsed.pos) state.pos = parsed.pos;
+          if (parsed.ledger) state.ledger = { ...state.ledger, ...parsed.ledger };
+          if (parsed.roster) state.roster = parsed.roster;
+          if (parsed.manual) state.manual = { ...state.manual, ...parsed.manual };
+        }
+      } catch (e) {}
+    }
+
+    function persistState() {
+      try {
+        localStorage.setItem('gridiron_d1_v5', JSON.stringify({
+          dark: state.dark,
+          pos: state.pos,
+          prospect: state.prospect,
+          baseline: state.baseline,
+          ledger: state.ledger,
+          roster: state.roster,
+          manual: state.manual
+        }));
+      } catch (e) {}
+    }
+
+    function resetAllDefaults() {
+      localStorage.removeItem('gridiron_d1_v5');
+      state.pos = 'WR';
+      state.seed = 2026;
+      state.baseline = null;
+      state.prospect = { ...DEFAULT_ROSTER[0] };
+      state.ledger = {
+        week: 6,
+        phase: 'winter',
+        doneMap: { 'WR-6': [true, true, true, true, true, false] },
+        customCsv: {}
+      };
+      state.manual = { aud: 'all', ncaa: { eng: 3.0, math: 2.5, sci: 2.0, other: 4.0 } };
+      state.roster = JSON.parse(JSON.stringify(DEFAULT_ROSTER));
+      syncInputsFromProspect();
+      renderAll();
+    }
+
+    function toggleTheme() {
+      state.dark = !state.dark;
+      document.documentElement.classList.toggle('dark', state.dark);
+      document.getElementById('theme-label').textContent = state.dark ? 'FIELD CHALK' : 'NIGHT FILM';
+      persistState();
+      renderTrajectorySvg();
+    }
+
+    function switchTab(tab) {
+      state.tab = tab;
+      ['simulator', 'ledger', 'manual', 'roster'].forEach(t => {
+        const view = document.getElementById(`view-${t}`);
+        const btn = document.getElementById(`tab-${t}`);
+        const active = t === tab;
+        view.classList.toggle('hidden', !active);
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+      if (tab === 'simulator') renderTrajectorySvg();
+      if (tab === 'roster') renderRosterMatrix();
+    }
+
+    function buildPositionSelectors() {
+      const keys = Object.keys(POSITIONS);
+      document.getElementById('pos-strip').innerHTML = keys.map(k => `
+        <button id="pbtn-${k}" class="pos-btn ${k === state.pos ? 'active' : ''}" onclick="selectPosition('${k}')">${k}</button>
+      `).join('');
+
+      document.getElementById('ledger-pos').innerHTML = keys.map(k => `
+        <option value="${k}" ${k === state.pos ? 'selected' : ''}>${k} — ${POSITIONS[k].name.toUpperCase()}</option>
+      `).join('');
+    }
+
+    function selectPosition(pos) {
+      state.pos = pos;
+      state.prospect.pos = pos;
+      document.querySelectorAll('.pos-btn').forEach(b => b.classList.remove('active'));
+      const active = document.getElementById(`pbtn-${pos}`);
+      if (active) active.classList.add('active');
+      document.getElementById('ledger-pos').value = pos;
+      document.getElementById('bench-pos-header').textContent = `${pos} — ${POSITIONS[pos].name.toUpperCase()}`;
+      persistState();
+      renderAll();
+    }
+
+    // -------------------------------------------------------------------------
+    // 7. SIMULATOR INPUTS & ARCHETYPES
+    // -------------------------------------------------------------------------
+    function loadArchetype(code) {
+      const t = POSITIONS[state.pos].t;
+      if (code === 'jr_tech') {
+        state.prospect = {
+          id: 'custom', name: 'Marcus Vance', pos: state.pos, grade: 11,
+          height: t.height.fcs, weight: t.weight.fcs - 6,
+          forty: Number((t.forty.g5 + 0.03).toFixed(2)), timing: 'laser',
+          shuttle: Number(t.shuttle.g5.toFixed(2)), vertical: t.vertical.g5 - 1.0,
+          gpa: 3.45, adherence: 83, camp: 65, vers: 'st', film: true
+        };
+      } else if (code === 'sr_p4') {
+        state.prospect = {
+          id: 'custom', name: 'Devon Brooks', pos: state.pos, grade: 12,
+          height: t.height.p4 + 1, weight: t.weight.p4 + 4,
+          forty: Number((t.forty.p4 + 0.02).toFixed(2)), timing: 'laser',
+          shuttle: Number((t.shuttle.g5 + 0.04).toFixed(2)), vertical: t.vertical.p4 + 1.0,
+          gpa: 2.65, adherence: 72, camp: 85, vers: 'flex', film: true
+        };
+      } else {
+        state.prospect = {
+          id: 'custom', name: 'Caleb Sterling', pos: state.pos, grade: 11,
+          height: t.height.g5, weight: t.weight.fcs + 3,
+          forty: Number(t.forty.fcs.toFixed(2)), timing: 'laser',
+          shuttle: Number(t.shuttle.fcs.toFixed(2)), vertical: t.vertical.fcs + 1.5,
+          gpa: 3.95, adherence: 95, camp: 78, vers: 'none', film: true
+        };
+      }
+      syncInputsFromProspect();
+      persistState();
+      renderAll();
+    }
+
+    function syncInputsFromProspect() {
+      const p = state.prospect;
+      document.getElementById('in-name').value = p.name;
+      document.getElementById('in-grade').value = String(p.grade);
+      document.getElementById('sl-height').value = p.height;
+      document.getElementById('sl-weight').value = p.weight;
+      document.getElementById('sl-forty').value = p.forty.toFixed(2);
+      document.getElementById('sl-shuttle').value = p.shuttle.toFixed(2);
+      document.getElementById('sl-vert').value = p.vertical.toFixed(1);
+      document.getElementById('sl-gpa').value = p.gpa.toFixed(2);
+      document.getElementById('sl-adh').value = p.adherence;
+      document.getElementById('sl-camp').value = p.camp;
+
+      document.getElementById('timing-laser').classList.toggle('active', p.timing === 'laser');
+      document.getElementById('timing-hand').classList.toggle('active', p.timing === 'hand');
+
+      ['none', 'flex', 'st'].forEach(v => {
+        document.getElementById(`vers-${v}`).classList.toggle('active', p.vers === v);
+      });
+
+      document.getElementById('film-yes').classList.toggle('active', p.film);
+      document.getElementById('film-no').classList.toggle('active', !p.film);
+      updateInputReadouts();
+    }
+
+    function updateInputReadouts() {
+      const p = state.prospect;
+      const ft = Math.floor(p.height / 12);
+      const inc = p.height % 12;
+      const eff40 = effectiveForty(p);
+      const bmi = ((p.weight / (p.height * p.height)) * 703).toFixed(1);
+
+      document.getElementById('sim-bmi-tag').textContent = `BMI ${bmi}`;
+      document.getElementById('out-height').innerHTML = `${ft}'${inc}" · ${p.height}<span class="unit">IN</span>`;
+      document.getElementById('out-weight').innerHTML = `${p.weight}<span class="unit">LBS</span>`;
+      document.getElementById('out-forty').innerHTML = p.timing === 'hand'
+        ? `${p.forty.toFixed(2)}<span class="unit">S</span> → ${eff40.toFixed(2)}<span class="unit">EFF</span>`
+        : `${p.forty.toFixed(2)}<span class="unit">SEC</span>`;
+      document.getElementById('out-shuttle').innerHTML = `${p.shuttle.toFixed(2)}<span class="unit">SEC</span>`;
+      document.getElementById('out-vert').innerHTML = `${p.vertical.toFixed(1)}<span class="unit">IN</span>`;
+      document.getElementById('out-gpa').innerHTML = `${p.gpa.toFixed(2)}<span class="unit">GPA</span>`;
+      document.getElementById('out-adh').innerHTML = `${p.adherence}<span class="unit">%</span>`;
+      document.getElementById('out-camp').innerHTML = `${p.camp}<span class="unit">/ 100</span>`;
+    }
+
+    function syncFromInputs() {
+      const p = state.prospect;
+      p.name = (document.getElementById('in-name').value || 'PROSPECT').trim().slice(0, 42);
+      p.grade = Math.max(9, Math.min(12, parseInt(document.getElementById('in-grade').value, 10) || 11));
+      p.height = Math.max(62, Math.min(82, parseInt(document.getElementById('sl-height').value, 10) || 73));
+      p.weight = Math.max(145, Math.min(365, parseInt(document.getElementById('sl-weight').value, 10) || 188));
+      p.forty = Math.max(4.20, Math.min(6.20, parseFloat(document.getElementById('sl-forty').value) || 4.56));
+      p.shuttle = Math.max(3.85, Math.min(5.40, parseFloat(document.getElementById('sl-shuttle').value) || 4.22));
+      p.vertical = Math.max(16.0, Math.min(46.0, parseFloat(document.getElementById('sl-vert').value) || 33.5));
+      p.gpa = Math.max(1.50, Math.min(4.00, parseFloat(document.getElementById('sl-gpa').value) || 3.45));
+      p.adherence = Math.max(0, Math.min(100, parseInt(document.getElementById('sl-adh').value, 10) || 83));
+      p.camp = Math.max(0, Math.min(100, parseInt(document.getElementById('sl-camp').value, 10) || 65));
+      updateInputReadouts();
+      persistState();
+      renderAll();
+    }
+
+    function setTimingType(type) {
+      state.prospect.timing = type;
+      document.getElementById('timing-laser').setAttribute('aria-pressed', String(type === 'laser'));
+      document.getElementById('timing-hand').setAttribute('aria-pressed', String(type === 'hand'));
+      syncInputsFromProspect();
+      persistState();
+      renderAll();
+    }
+
+    function setVersatility(v) {
+      state.prospect.vers = v;
+      ['none', 'flex', 'st'].forEach(k => {
+        document.getElementById(`vers-${k}`).setAttribute('aria-pressed', String(k === v));
+      });
+      syncInputsFromProspect();
+      persistState();
+      renderAll();
+    }
+
+    function setFilmReady(val) {
+      state.prospect.film = val;
+      document.getElementById('film-yes').setAttribute('aria-pressed', String(val));
+      document.getElementById('film-no').setAttribute('aria-pressed', String(!val));
+      syncInputsFromProspect();
+      persistState();
+      renderAll();
+    }
+
+    function saveBaselineSnapshot() {
+      const sim = evaluateProspectMonteCarlo(state.prospect, state.seed);
+      state.baseline = {
+        name: state.prospect.name,
+        pos: state.pos,
+        eff40: effectiveForty(state.prospect),
+        weight: state.prospect.weight,
+        gpa: state.prospect.gpa,
+        pctP4: sim.pctP4,
+        d1Total: sim.d1Total
+      };
+      persistState();
+      renderSimulator();
+    }
+
+    function clearBaselineSnapshot() {
+      state.baseline = null;
+      persistState();
+      renderSimulator();
+    }
+
+    function reseedAndRun() {
+      state.seed = Math.floor(Math.random() * 9000) + 1000;
+      document.getElementById('seed-readout').textContent = `SEED ${state.seed}`;
+      renderSimulator();
+    }
+
+    // -------------------------------------------------------------------------
+    // 8. MASTER RENDER PIPELINE
+    // -------------------------------------------------------------------------
+    function renderAll() {
+      renderSimulator();
+      renderLedger();
+      renderManual();
+      renderRosterMatrix();
+    }
+
+    function fmtSigned(val, decimals = 1, unit = '', invertGood = false) {
+      if (Math.abs(val) < 0.005) return `0${unit ? ' ' + unit : ''}`;
+      const sign = val > 0 ? '+' : '−';
+      const absStr = Math.abs(val).toFixed(decimals);
+      const isGood = invertGood ? val < 0 : val > 0;
+      const col = isGood ? 'var(--sig-green)' : 'var(--sig-red)';
+      return `<span style="color: ${col};">${sign}${absStr}${unit ? ' ' + unit : ''}</span>`;
+    }
+
+    function renderSimulator() {
+      const p = state.prospect;
+      const res = evaluateProspectMonteCarlo(p, state.seed);
+      const eff40 = effectiveForty(p);
+
+      // Update Top Telemetry Strip with separated .unit spans
+      document.getElementById('tel-name').textContent = `${p.name.toUpperCase()} · ${state.pos}`;
+      const winEl = document.getElementById('tel-window');
+      if (p.grade >= 11) {
+        winEl.textContent = 'OPEN · POST-JUN 15';
+        winEl.style.color = 'var(--sig-green)';
+      } else {
+        winEl.textContent = 'QUIET · CAMP EVAL ONLY';
+        winEl.style.color = 'var(--sig-amber)';
+      }
+
+      document.getElementById('tel-forty').innerHTML = `${eff40.toFixed(2)}<span class="unit">SEC · ${p.timing.toUpperCase()}</span>`;
+      const gpaEl = document.getElementById('tel-gpa');
+      gpaEl.innerHTML = `${p.gpa.toFixed(2)}<span class="unit">${p.gpa >= 2.3 ? 'QUALIFIER' : 'AT RISK'}</span>`;
+      gpaEl.style.color = p.gpa >= 2.3 ? 'var(--ink-primary)' : 'var(--sig-red)';
+
+      document.getElementById('tel-adh').innerHTML = `${p.adherence}%<span class="unit">WK ${String(state.ledger.week).padStart(2, '0')}</span>`;
+      const d1El = document.getElementById('tel-d1');
+      d1El.textContent = `${res.d1Total.toFixed(1)}%`;
+      d1El.style.color = res.d1Total >= 60 ? 'var(--sig-green)' : res.d1Total >= 30 ? 'var(--sig-amber)' : 'var(--sig-red)';
+
+      // Probability Matrix (Barlow Condensed Display KPIs + Separated .unit)
+      document.getElementById('kpi-p4').innerHTML = `${res.pctP4.toFixed(1)}<span class="unit">%</span>`;
+      document.getElementById('bar-p4').style.width = `${res.pctP4}%`;
+      document.getElementById('cnt-p4').textContent = `${res.p4} / 500 RUNS`;
+
+      document.getElementById('kpi-g5').innerHTML = `${res.pctG5.toFixed(1)}<span class="unit">%</span>`;
+      document.getElementById('bar-g5').style.width = `${res.pctG5}%`;
+      document.getElementById('cnt-g5').textContent = `${res.g5} / 500 RUNS`;
+
+      document.getElementById('kpi-fcs').innerHTML = `${res.pctFCS.toFixed(1)}<span class="unit">%</span>`;
+      document.getElementById('bar-fcs').style.width = `${res.pctFCS}%`;
+      document.getElementById('cnt-fcs').textContent = `${res.fcs} / 500 RUNS`;
+
+      document.getElementById('kpi-pwo').innerHTML = `${res.pctPWO.toFixed(1)}<span class="unit">%</span>`;
+      document.getElementById('bar-pwo').style.width = `${res.pctPWO}%`;
+      document.getElementById('cnt-pwo').textContent = `${res.pwo} / 500 RUNS`;
+
+      // Baseline Snapshot Diffing Strip
+      const diffBar = document.getElementById('baseline-diff-bar');
+      if (state.baseline) {
+        diffBar.classList.remove('hidden');
+        const b = state.baseline;
+        const d40 = eff40 - b.eff40;
+        const dWt = p.weight - b.weight;
+        const dGpa = p.gpa - b.gpa;
+        const dP4 = res.pctP4 - b.pctP4;
+        const dD1 = res.d1Total - b.d1Total;
+        document.getElementById('baseline-diff-metrics').innerHTML = `
+          <span>DIFF VS BASELINE (${escapeHtml(b.name.toUpperCase())}):</span>
+          <span>40-YD ${fmtSigned(d40, 2, 'S', true)}</span>
+          <span>WT ${fmtSigned(dWt, 0, 'LBS', false)}</span>
+          <span>GPA ${fmtSigned(dGpa, 2, '', false)}</span>
+          <span>P4 ${fmtSigned(dP4, 1, '%', false)}</span>
+          <span>D1 ODDS ${fmtSigned(dD1, 1, '%', false)}</span>
+        `;
+      } else {
+        diffBar.classList.add('hidden');
+      }
+
+      // Bottleneck Strip
+      const bBox = document.getElementById('bottleneck-box');
+      const bTag = document.getElementById('bottleneck-tag');
+      const bMsg = document.getElementById('bottleneck-msg');
+      bBox.classList.toggle('clear', res.bottleneck.clear);
+      bTag.style.color = res.bottleneck.clear ? 'var(--sig-green)' : 'var(--sig-red)';
+      bTag.textContent = `BOTTLENECK 01 // ${res.bottleneck.code}`;
+      bMsg.textContent = res.bottleneck.msg;
+
+      renderBulletTable();
+      renderTrajectorySvg();
+    }
+
+    // -------------------------------------------------------------------------
+    // 9. TUFTE BULLET GAUGE TABLE (TRUE MINUS SIGN + DECIMAL ALIGNMENT)
+    // -------------------------------------------------------------------------
+    function formatDelta(val, decimals, unit) {
+      if (Math.abs(val) < 0.005) return `0${unit ? ' ' + unit : ''}`;
+      const sign = val > 0 ? '+' : '−';
+      return `${sign}${Math.abs(val).toFixed(decimals)}${unit ? ' ' + unit : ''}`;
+    }
+
+    function renderBulletTable() {
+      const p = state.prospect;
+      const t = POSITIONS[state.pos].t;
+      const eff40 = effectiveForty(p);
+
+      const rows = [
+        { k: 'height',   val: p.height,   fmt: v => `${Math.floor(v/12)}'${v%12}"`, deltaFmt: d => formatDelta(d, 0, 'IN') },
+        { k: 'weight',   val: p.weight,   fmt: v => `${v} LBS`,                    deltaFmt: d => formatDelta(d, 0, 'LBS') },
+        { k: 'forty',    val: eff40,      fmt: v => `${v.toFixed(2)} S`,           deltaFmt: d => formatDelta(d, 2, 'S') },
+        { k: 'shuttle',  val: p.shuttle,  fmt: v => `${v.toFixed(2)} S`,           deltaFmt: d => formatDelta(d, 2, 'S') },
+        { k: 'vertical', val: p.vertical, fmt: v => `${v.toFixed(1)}"`,            deltaFmt: d => formatDelta(d, 1, 'IN') }
+      ];
+
+      document.getElementById('bench-tbody').innerHTML = rows.map(r => {
+        const cfg = t[r.k];
+        let pct = 50;
+        if (cfg.hb) {
+          const span = Math.max(1, cfg.p4 - cfg.fcs);
+          pct = 50 + ((r.val - cfg.fcs) / span) * 42;
+        } else {
+          const span = Math.max(0.05, cfg.fcs - cfg.p4);
+          pct = 50 + ((cfg.fcs - r.val) / span) * 42;
+        }
+        pct = Math.max(8, Math.min(100, pct));
+
+        const clearsP4  = cfg.hb ? r.val >= cfg.p4  : r.val <= cfg.p4;
+        const clearsG5  = cfg.hb ? r.val >= cfg.g5  : r.val <= cfg.g5;
+        const clearsFCS = cfg.hb ? r.val >= cfg.fcs : r.val <= cfg.fcs;
+
+        const rawDelta = cfg.hb ? (r.val - cfg.g5) : (cfg.g5 - r.val);
+        const stamp = clearsP4
+          ? '<span class="stamp stamp-amber">P4</span>'
+          : clearsG5
+            ? '<span class="stamp stamp-blue">G5</span>'
+            : clearsFCS
+              ? '<span class="stamp stamp-green">FCS</span>'
+              : '<span class="stamp stamp-red">SUB-FCS</span>';
+
+        return `
+          <tr>
+            <td><strong>${cfg.label}</strong></td>
+            <td class="num" style="font-weight: 700;">${r.fmt(r.val)}</td>
+            <td class="num" style="color: var(--ink-muted);">${r.fmt(cfg.fcs)}</td>
+            <td class="num" style="color: var(--ink-muted);">${r.fmt(cfg.g5)}</td>
+            <td class="num" style="color: var(--ink-muted);">${r.fmt(cfg.p4)}</td>
+            <td>
+              <div class="bullet-wrap">
+                <div class="bullet-band-g5" style="left: 50%; width: 42%;"></div>
+                <div class="bullet-bar" style="width: ${pct}%;"></div>
+                <div class="bullet-tick" style="left: 50%; background: var(--sig-green);"></div>
+                <div class="bullet-tick" style="left: 72%; background: var(--sig-blue);"></div>
+                <div class="bullet-tick" style="left: 92%; background: var(--sig-amber);"></div>
+              </div>
+            </td>
+            <td class="num" style="color: ${rawDelta >= 0 ? 'var(--sig-green)' : 'var(--sig-red)'}; font-weight: 700;">
+              ${r.deltaFmt(rawDelta)}
+            </td>
+            <td>${stamp}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // -------------------------------------------------------------------------
+    // 10. 208-WEEK TUFTE SVG CHART (11PX JETBRAINS MONO + LABEL BACKING + TOUCH)
+    // -------------------------------------------------------------------------
+    function setChartMetric(m) {
+      state.chartMetric = m;
+      ['rating', 'forty', 'weight'].forEach(k => {
+        const btn = document.getElementById(`m-btn-${k}`);
+        btn.classList.toggle('active', k === m);
+        btn.setAttribute('aria-pressed', String(k === m));
+      });
+      renderTrajectorySvg();
+    }
+
+    function renderTrajectorySvg() {
+      const svg = document.getElementById('traj-svg');
+      const p = state.prospect;
+      const t = POSITIONS[state.pos].t;
+      const metric = state.chartMetric;
+      const eff40 = effectiveForty(p);
+
+      const W = 780, H = 250;
+      const padL = 62, padR = 104, padT = 26, padB = 32;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      const currWk = Math.min(208, Math.max(1, (p.grade - 9) * 52 + 26));
+      const adh = p.adherence / 100;
+
+      const weeks = [];
+      for (let w = 0; w <= 208; w += 8) weeks.push(w);
+
+      function valAt(w, adhRate) {
+        const dy = (w - currWk) / 52;
+        if (metric === 'weight') {
+          const gain = (state.pos === 'OL' || state.pos === 'DL' ? 13 : 8.5) * adhRate;
+          return p.weight + dy * gain;
+        } else if (metric === 'forty') {
+          return Math.max(4.28, eff40 - dy * (0.08 * adhRate));
+        } else {
+          const base = Math.min(95, Math.max(25,
+            68 + ((p.weight - t.weight.fcs) * 0.45) + ((t.forty.fcs - eff40) * 85) + ((p.gpa - 2.5) * 6)
+          ));
+          return Math.min(99, Math.max(15, base + dy * (11.5 * adhRate)));
+        }
+      }
+
+      const currPts = weeks.map(w => ({ w, v: valAt(w, adh) }));
+      const ceilPts = weeks.map(w => ({ w, v: w < currWk ? valAt(w, adh) : valAt(w, 0.96) }));
+
+      const futureWks = weeks.filter(w => w >= currWk);
+      const upperBand = futureWks.map(w => {
+        const spread = ((w - currWk) / 208) * (metric === 'forty' ? 0.08 : metric === 'weight' ? 11 : 10);
+        return { w, v: valAt(w, adh) + (metric === 'forty' ? -spread : spread) };
+      });
+      const lowerBand = futureWks.map(w => {
+        const spread = ((w - currWk) / 208) * (metric === 'forty' ? 0.08 : metric === 'weight' ? 11 : 10);
+        return { w, v: valAt(w, adh) + (metric === 'forty' ? spread : -spread) };
+      }).reverse();
+
+      const allVals = [
+        ...currPts.map(d => d.v),
+        ...ceilPts.map(d => d.v),
+        ...upperBand.map(d => d.v),
+        ...lowerBand.map(d => d.v)
+      ];
+      let minV = Math.min(...allVals);
+      let maxV = Math.max(...allVals);
+      if (maxV - minV < 0.14) { minV -= 0.08; maxV += 0.08; }
+      const padV = (maxV - minV) * 0.14;
+      minV -= padV;
+      maxV += padV;
+
+      const xScale = w => padL + (w / 208) * plotW;
+      const invY = metric === 'forty';
+      const yScale = v => {
+        const n = (v - minV) / (maxV - minV);
+        return invY ? padT + n * plotH : padT + (1 - n) * plotH;
+      };
+
+      const toPath = arr => arr.map((pt, i) => `${i === 0 ? 'M' : 'L'} ${xScale(pt.w).toFixed(1)} ${yScale(pt.v).toFixed(1)}`).join(' ');
+      const fmt = v => metric === 'forty' ? `${v.toFixed(2)} S` : metric === 'weight' ? `${Math.round(v)} LB` : `${Math.round(v)}`;
+
+      const surfCol = state.dark ? '#14171B' : '#FAF8F3';
+      const ruleCol = state.dark ? '#2B3039' : '#CFC8B8';
+      const inkCol  = state.dark ? '#EDE9E0' : '#111316';
+      const muteCol = state.dark ? '#949BA4' : '#525863';
+      const grnCol  = state.dark ? '#22C55E' : '#146C38';
+      const ambCol  = state.dark ? '#F59E0B' : '#B45309';
+
+      let hGrid = '';
+      for (let i = 0; i <= 4; i++) {
+        const f = i / 4;
+        const val = invY ? minV + f * (maxV - minV) : maxV - f * (maxV - minV);
+        const y = padT + f * plotH;
+        hGrid += `
+          <line x1="${padL}" y1="${y}" x2="${padL + plotW}" y2="${y}" stroke="${ruleCol}" stroke-width="1" />
+          <text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="${muteCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">${fmt(val)}</text>
+        `;
+      }
+
+      const yrs = [
+        { w: 0, lbl: 'YR 09 · WK 01' },
+        { w: 52, lbl: 'YR 10 · WK 52' },
+        { w: 104, lbl: 'YR 11 · WK 104' },
+        { w: 156, lbl: 'YR 12 · WK 156' },
+        { w: 208, lbl: 'SIGN · WK 208' }
+      ];
+      const vGrid = yrs.map(g => {
+        const x = xScale(g.w);
+        return `
+          <line x1="${x}" y1="${padT}" x2="${x}" y2="${padT + plotH}" stroke="${ruleCol}" stroke-dasharray="3 3" stroke-width="1" />
+          <text x="${x}" y="${H - 8}" text-anchor="middle" fill="${muteCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">${g.lbl}</text>
+        `;
+      }).join('');
+
+      const bandPoly = [...upperBand, ...lowerBand].map(pt => `${xScale(pt.w).toFixed(1)},${yScale(pt.v).toFixed(1)}`).join(' ');
+      const endCurr = currPts[currPts.length - 1];
+      const endCeil = ceilPts[ceilPts.length - 1];
+      const nowX = xScale(currWk);
+      const nowY = yScale(valAt(currWk, adh));
+      const nowLabelX = Math.max(padL + 46, Math.min(padL + plotW - 46, nowX));
+
+      const yCeil = yScale(endCeil.v);
+      let yCurr = yScale(endCurr.v);
+      if (Math.abs(yCurr - yCeil) < 16) yCurr = yCeil + 16;
+
+      svg.innerHTML = `
+        ${hGrid}
+        ${vGrid}
+        <polygon points="${bandPoly}" fill="${inkCol}" fill-opacity="0.08" />
+        <path d="${toPath(ceilPts)}" fill="none" stroke="${grnCol}" stroke-width="1.5" stroke-dasharray="5 4" />
+        <path d="${toPath(currPts)}" fill="none" stroke="${inkCol}" stroke-width="2.2" />
+
+        <rect x="${nowX - 4}" y="${nowY - 4}" width="8" height="8" fill="${ambCol}" stroke="${inkCol}" stroke-width="1.5" />
+        <rect x="${nowLabelX - 46}" y="${Math.max(2, nowY - 22)}" width="92" height="15" fill="${surfCol}" stroke="${ambCol}" stroke-width="1" />
+        <text x="${nowLabelX}" y="${Math.max(13, nowY - 11)}" text-anchor="middle" fill="${ambCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">
+          NOW: ${fmt(valAt(currWk, adh))}
+        </text>
+
+        <!-- Direct Endpoint Labels with Crisp Backing -->
+        <rect x="${padL + plotW + 5}" y="${yCeil - 9}" width="92" height="16" fill="${surfCol}" />
+        <text x="${padL + plotW + 7}" y="${yCeil + 3}" fill="${grnCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">
+          96%: ${fmt(endCeil.v)}
+        </text>
+        <rect x="${padL + plotW + 5}" y="${yCurr - 9}" width="92" height="16" fill="${surfCol}" />
+        <text x="${padL + plotW + 7}" y="${yCurr + 3}" fill="${inkCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">
+          PRJ: ${fmt(endCurr.v)}
+        </text>
+
+        <!-- Interactive Edge-Clamped Crosshair -->
+        <g id="svg-crosshair" class="hidden">
+          <line id="ch-line" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="${ambCol}" stroke-width="1.5" stroke-dasharray="2 2" />
+          <rect id="ch-box" x="0" y="${padT + 4}" width="150" height="38" fill="${inkCol}" />
+          <text id="ch-t1" x="0" y="${padT + 19}" fill="${surfCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700"></text>
+          <text id="ch-t2" x="0" y="${padT + 34}" fill="${surfCol}" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600"></text>
+        </g>
+      `;
+
+      const scrubHandler = (clientX) => {
+        const rect = svg.getBoundingClientRect();
+        const relX = ((clientX - rect.left) / rect.width) * W;
+        const clampedX = Math.max(padL, Math.min(padL + plotW, relX));
+        const wk = Math.round(((clampedX - padL) / plotW) * 208);
+        const yr = 9 + Math.min(3, Math.floor(wk / 52));
+        const vProj = valAt(wk, adh);
+
+        const ch = document.getElementById('svg-crosshair');
+        ch.classList.remove('hidden');
+        document.getElementById('ch-line').setAttribute('x1', clampedX);
+        document.getElementById('ch-line').setAttribute('x2', clampedX);
+
+        const boxW = 150;
+        const boxX = Math.max(padL + 2, Math.min(padL + plotW - boxW - 2, clampedX > padL + plotW - boxW - 10 ? clampedX - boxW - 6 : clampedX + 6));
+        document.getElementById('ch-box').setAttribute('x', boxX);
+        document.getElementById('ch-t1').setAttribute('x', boxX + 8);
+        document.getElementById('ch-t2').setAttribute('x', boxX + 8);
+        document.getElementById('ch-t1').textContent = `YR ${String(yr).padStart(2,'0')} · WK ${String(wk).padStart(3,'0')}`;
+        document.getElementById('ch-t2').textContent = `PROJ: ${fmt(vProj)}`;
+      };
+
+      svg.onpointermove = (evt) => scrubHandler(evt.clientX);
+      svg.onpointerdown = (evt) => scrubHandler(evt.clientX);
+      svg.onpointerleave = () => {
+        const ch = document.getElementById('svg-crosshair');
+        if (ch) ch.classList.add('hidden');
+      };
+    }
+
+    // -------------------------------------------------------------------------
+    // 11. WEEKLY CSV LEDGER & 52-WEEK HEATMAP
+    // -------------------------------------------------------------------------
+    const PHASES = {
+      winter:     { label: 'WINTER OFFSEASON', range: [1, 14] },
+      spring:     { label: 'SPRING BALL & TRACK', range: [15, 22] },
+      summer:     { label: 'SUMMER CAMP CIRCUIT', range: [23, 31] },
+      inseason:   { label: 'IN-SEASON VARSITY', range: [32, 44] },
+      postseason: { label: 'POSTSEASON & PORTAL', range: [45, 52] }
+    };
+
+    const THEMES = [
+      'POSTERIOR CHAIN & STANCE',
+      'ACCELERATION SHIN ANGLES',
+      '5-10-5 LATERAL DECELERATION',
+      'DELOAD · MOBILITY & FILM AUDIT',
+      'OLYMPIC TRIPLE EXTENSION',
+      'MAX VELOCITY & POSTERIOR CHAIN',
+      'CONTACT BALANCE & HAND STRIKE',
+      'COMBINE LASER BASELINE',
+      'SPRING INSTALL & PRE-SNAP KEYS',
+      'TRACK SPEED CARRYOVER',
+      'SUMMER CAMP 1-ON-1 PREP',
+      'JUNE MEGA-CAMP CIRCUIT',
+      'GAME-WEEK PREP & SUNDAY GRADE',
+      'MID-SEASON REEL & TRANSCRIPT AUDIT'
+    ];
+
+    function phaseForWeek(w) {
+      if (w <= 14) return 'winter';
+      if (w <= 22) return 'spring';
+      if (w <= 31) return 'summer';
+      if (w <= 44) return 'inseason';
+      return 'postseason';
+    }
+
+    function getCsvRow(pos, week) {
+      const custom = state.ledger.customCsv[pos];
+      if (custom) {
+        const hit = custom.find(r => parseInt(r.week, 10) === week);
+        if (hit) return hit;
+      }
+      const p = POSITIONS[pos];
+      const pk = phaseForWeek(week);
+      const theme = THEMES[(week - 1) % THEMES.length];
+      const drill = p.drills[(week - 1) % p.drills.length];
+
+      let speedLift = p.speedLift;
+      if (week % 5 === 0) speedLift = 'DELOAD: 65% lift volume, 20-min hip/ankle mobility, 9+ hrs sleep';
+      else if (pk === 'inseason') speedLift = 'IN-SEASON: 2x/wk low-rep power lifts (3x3) + Friday freshness flush';
+
+      let rec = p.recruiting;
+      if (week % 4 === 0) rec = 'Send personalized 4-wk progress update + Hudl link to 10 target coaches';
+      else if (week === 18 || week === 36 || week === 50) rec = 'Audit 16 NCAA core credits & 10/7 rule lock with guidance counselor';
+
+      return {
+        week,
+        phase: PHASES[pk].label,
+        theme,
+        speed_lift_target: speedLift,
+        position_drill: drill,
+        recruiting_academic: rec
+      };
+    }
+
+    function getWeekChecks(pos, week) {
+      const key = `${pos}-${week}`;
+      if (!state.ledger.doneMap[key]) {
+        state.ledger.doneMap[key] = [true, true, true, false, true, false];
+      }
+      return state.ledger.doneMap[key];
+    }
+
+    function renderLedger() {
+      const pos = state.pos;
+      const wk = state.ledger.week;
+      const row = getCsvRow(pos, wk);
+      const checks = getWeekChecks(pos, wk);
+      const done = checks.filter(Boolean).length;
+
+      document.getElementById('ledger-wk-tag').textContent = `WK ${String(wk).padStart(2, '0')} · ${done}/6 DONE`;
+      document.getElementById('ledger-wk-slider').value = wk;
+      document.getElementById('ledger-phase').value = phaseForWeek(wk);
+      document.getElementById('csv-file-tag').textContent = `${pos}_52WK.CSV`;
+
+      // Render 52-Week Heatmap Strip
+      let heatHtml = '';
+      for (let w = 1; w <= 52; w++) {
+        const arr = getWeekChecks(pos, w);
+        const c = arr.filter(Boolean).length;
+        const cls = c === 6 ? 'complete' : c > 0 ? 'partial' : '';
+        const cur = w === wk ? 'current' : '';
+        heatHtml += `<div class="heat-cell ${cls} ${cur}" onclick="jumpToWeek(${w})" title="WK ${w}: ${c}/6">${String(w).padStart(2, '0')}</div>`;
+      }
+      document.getElementById('heatmap-strip').innerHTML = heatHtml;
+
+      // Render 3 Execution Pillars
+      const groups = [
+        {
+          code: '01', title: 'SPEED, LIFT & RECOVERY',
+          items: [
+            { idx: 0, text: row.speed_lift_target },
+            { idx: 1, text: '8.5+ hrs sleep nightly + 0.9g/lb daily protein intake' }
+          ]
+        },
+        {
+          code: '02', title: 'ON-FIELD TECHNIQUE & IQ',
+          items: [
+            { idx: 2, text: row.position_drill },
+            { idx: 3, text: 'Sunday self-film grade: stance, first step & finish to whistle' }
+          ]
+        },
+        {
+          code: '03', title: 'RECRUITING & ACADEMICS',
+          items: [
+            { idx: 4, text: row.recruiting_academic },
+            { idx: 5, text: 'Verify X/Twitter bio & mobile Hudl link (top 8 plays in 30s)' }
+          ]
+        }
+      ];
+
+      document.getElementById('ledger-checklist-grid').innerHTML = groups.map(g => `
+        <div class="col-4">
+          <div class="panel" style="height: 100%;">
+            <div class="panel-header">
+              <div class="panel-title"><span class="sec-code">${g.code}</span> ${g.title}</div>
+            </div>
+            <div>
+              ${g.items.map(it => {
+                const isDone = checks[it.idx];
+                return `
+                  <div class="check-row ${isDone ? 'done' : ''}" onclick="toggleLedgerItem(${it.idx})">
+                    <div class="check-box">${isDone ? '✓' : ''}</div>
+                    <div class="check-text" style="font-size: 13px; font-weight: 500;">${it.text}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // CSV Schema Preview Table
+      document.getElementById('csv-row-tbody').innerHTML = `
+        <tr>
+          <td class="num" style="font-weight: 700;">${String(row.week).padStart(2, '0')}</td>
+          <td class="mono" style="font-size: 11px;">${row.phase}</td>
+          <td><strong>${row.theme}</strong></td>
+          <td>${row.speed_lift_target}</td>
+          <td>${row.position_drill}</td>
+          <td>${row.recruiting_academic}</td>
+        </tr>
+      `;
+    }
+
+    function jumpToWeek(w) {
+      state.ledger.week = w;
+      state.ledger.phase = phaseForWeek(w);
+      persistState();
+      renderLedger();
+    }
+
+    function onLedgerPhaseChange() {
+      const ph = document.getElementById('ledger-phase').value;
+      jumpToWeek(PHASES[ph].range[0]);
+    }
+
+    function onLedgerSlider(val) {
+      jumpToWeek(parseInt(val, 10));
+    }
+
+    function stepLedgerWeek(d) {
+      const next = Math.max(1, Math.min(52, state.ledger.week + d));
+      jumpToWeek(next);
+    }
+
+    function toggleLedgerItem(idx) {
+      const arr = getWeekChecks(state.pos, state.ledger.week);
+      arr[idx] = !arr[idx];
+      syncAdherenceFromChecks(arr);
+    }
+
+    function completeActiveWeek() {
+      const arr = getWeekChecks(state.pos, state.ledger.week);
+      for (let i = 0; i < arr.length; i++) arr[i] = true;
+      syncAdherenceFromChecks(arr);
+    }
+
+    function syncAdherenceFromChecks(arr) {
+      const done = arr.filter(Boolean).length;
+      state.prospect.adherence = Math.round(40 + (done / arr.length) * 60);
+      syncInputsFromProspect();
+      persistState();
+      renderAll();
+    }
+
+    // -------------------------------------------------------------------------
+    // 12. 40-POINT MANUAL, NCAA 10/7 CALCULATOR & OUTREACH GENERATORS
+    // -------------------------------------------------------------------------
+    function setPbAudience(aud) {
+      state.manual.aud = aud;
+      ['all', 'coach', 'player', 'parent'].forEach(k => {
+        document.getElementById(`pb-aud-${k}`).classList.toggle('active', k === aud);
+      });
+      renderPlaybook();
+    }
+
+    function renderManual() {
+      renderNcaaAudit();
+      renderOutreach();
+      renderPlaybook();
+    }
+
+    function renderPlaybook() {
+      const aud = state.manual.aud;
+      const q = (document.getElementById('pb-search').value || '').toLowerCase().trim();
+      const filtered = PLAYBOOK.filter(item => {
+        const okAud = aud === 'all' || item.aud === aud;
+        const okQ = !q || item.title.toLowerCase().includes(q) || item.body.toLowerCase().includes(q) || item.tag.toLowerCase().includes(q);
+        return okAud && okQ;
+      });
+
+      document.getElementById('pb-count-tag').textContent = `SHOWING ${filtered.length} / 40`;
+
+      const stampMap = {
+        coach: 'stamp-blue',
+        player: 'stamp-green',
+        parent: 'stamp-amber'
+      };
+
+      document.getElementById('pb-grid').innerHTML = filtered.map(item => `
+        <div class="pb-card">
+          <div class="pb-card-head">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <span class="pb-num">${String(item.id).padStart(2, '0')}</span>
+              <span class="stamp ${stampMap[item.aud]}">${item.aud}</span>
+            </div>
+            <span class="mono" style="font-size: var(--text-meta); font-weight: 700; letter-spacing: 0.06em; color: var(--ink-muted);">${item.tag}</span>
+          </div>
+          <div class="pb-title">${item.title}</div>
+          <div class="pb-body"><span class="pb-lead">${item.lead}</span> ${item.body}</div>
+        </div>
+      `).join('');
+    }
+
+    function stepCore(k, delta) {
+      state.manual.ncaa[k] = Math.max(0, Math.min(8, Number((state.manual.ncaa[k] + delta).toFixed(1))));
+      persistState();
+      renderNcaaAudit();
+    }
+
+    function renderNcaaAudit() {
+      const n = state.manual.ncaa;
+      document.getElementById('c-eng').textContent = n.eng.toFixed(1);
+      document.getElementById('c-math').textContent = n.math.toFixed(1);
+      document.getElementById('c-sci').textContent = n.sci.toFixed(1);
+      document.getElementById('c-other').textContent = n.other.toFixed(1);
+
+      const ems = n.eng + n.math + n.sci;
+      const tot = ems + n.other;
+
+      const box = document.getElementById('ncaa-audit-result');
+      const badge = document.getElementById('ncaa-badge');
+      const counts = document.getElementById('ncaa-counts');
+      const detail = document.getElementById('ncaa-detail');
+
+      counts.textContent = `${tot.toFixed(1)} / 16.0 CORE · ${ems.toFixed(1)} / 7.0 E/M/S`;
+
+      if (tot >= 10 && ems >= 7) {
+        box.style.borderColor = 'var(--sig-green)';
+        box.style.backgroundColor = 'var(--sig-green-bg)';
+        badge.style.color = 'var(--sig-green)';
+        badge.textContent = tot >= 16 ? '✓ 16/16 CORE COMPLETE' : '✓ 10/7 LOCKED';
+        detail.textContent = tot >= 16
+          ? 'REQUEST FINAL NCAA AMATEURISM CERTIFICATION APRIL 1 OF SENIOR YEAR'
+          : `${(16 - tot).toFixed(1)} CORE CREDITS REMAINING FOR D1 QUALIFIER CERTIFICATION`;
+      } else {
+        box.style.borderColor = 'var(--sig-red)';
+        box.style.backgroundColor = 'var(--sig-red-bg)';
+        badge.style.color = 'var(--sig-red)';
+        badge.textContent = '⚠ 10/7 LOCK DEFICIT';
+        detail.textContent = `NEED ${Math.max(0, 10 - tot).toFixed(1)} MORE TOTAL CORE & ${Math.max(0, 7 - ems).toFixed(1)} MORE E/M/S CREDITS BEFORE YR 12`;
+      }
+    }
+
+    function renderOutreach() {
+      const p = state.prospect;
+      const pos = state.pos;
+      const gradMap = { 9: '2030', 10: '2029', 11: '2028', 12: '2027' };
+      const yr = gradMap[p.grade] || '2028';
+      const ft = Math.floor(p.height / 12);
+      const inc = p.height % 12;
+      const eff40 = effectiveForty(p);
+
+      const school = document.getElementById('out-school').value || 'Target University';
+      const coach = document.getElementById('out-coach').value || 'Coach';
+      const hudl = document.getElementById('out-hudl').value || 'hudl.com/profile';
+
+      const timingTag = p.timing === 'laser' ? 'Laser' : 'Adj';
+      const bio = `${yr} ${pos} | ${ft}'${inc}" ${p.weight} lbs | ${eff40.toFixed(2)}s 40 (${timingTag}) | ${p.gpa.toFixed(2)} Core GPA | Film: ${hudl}`;
+      document.getElementById('x-bio-box').textContent = bio;
+      document.getElementById('x-len-tag').textContent = `${bio.length} / 160 CHARS`;
+
+      document.getElementById('email-box').textContent =
+`Subject: ${yr} ${pos} | ${p.name} | ${ft}'${inc}" ${p.weight} lbs | ${eff40.toFixed(2)}s 40 | ${p.gpa.toFixed(2)} GPA
+
+${coach},
+
+I am ${p.name}, a ${yr} ${pos} (${ft}'${inc}", ${p.weight} lbs) with a ${p.gpa.toFixed(2)} NCAA core GPA, writing to share my varsity tape for ${school}'s ${yr} recruiting board.
+
+Verified Metrics:
+- Class / Position: ${yr} ${pos} (${p.vers === 'st' ? 'Core Special Teams' : p.vers === 'flex' ? '2-Way / Flex' : 'Primary Position'})
+- Frame: ${ft}'${inc}" · ${p.weight} lbs
+- Speed / Agility: ${eff40.toFixed(2)}s 40 (${timingTag}) · ${p.shuttle.toFixed(2)}s 5-10-5 · ${p.vertical.toFixed(1)}" Vert
+- Academics: ${p.gpa.toFixed(2)} NCAA Core GPA (16-Core Track)
+- Varsity Reel: ${hudl}
+
+Thank you for your evaluation, Coach.
+
+${p.name} | ${yr} ${pos}`;
+    }
+
+    // -------------------------------------------------------------------------
+    // 13. WORKSPACE 04: MULTI-PROSPECT ROSTER MATRIX (SEARCH + DECIMAL ALIGN)
+    // -------------------------------------------------------------------------
+    function renderRosterMatrix() {
+      const q = (document.getElementById('roster-search')?.value || '').toLowerCase().trim();
+      const evaluated = state.roster
+        .map((player, idx) => {
+          const sim = evaluateProspectMonteCarlo(player, 2026 + idx);
+          return { ...player, idx, sim };
+        })
+        .filter(r => !q || r.name.toLowerCase().includes(q) || r.pos.toLowerCase().includes(q) || r.sim.bottleneck.code.toLowerCase().includes(q));
+
+      const { key, dir } = state.rosterSort;
+      evaluated.sort((a, b) => {
+        let va, vb;
+        if (key === 'p4') { va = a.sim.pctP4; vb = b.sim.pctP4; }
+        else if (key === 'g5') { va = a.sim.pctG5; vb = b.sim.pctG5; }
+        else if (key === 'fcs') { va = a.sim.pctFCS; vb = b.sim.pctFCS; }
+        else if (key === 'd1Total') { va = a.sim.d1Total; vb = b.sim.d1Total; }
+        else if (key === 'forty') { va = effectiveForty(a); vb = effectiveForty(b); }
+        else { va = a[key]; vb = b[key]; }
+
+        if (typeof va === 'string') return va.localeCompare(vb) * dir;
+        return (va - vb) * dir;
+      });
+
+      document.getElementById('roster-tbody').innerHTML = evaluated.map(r => {
+        const ft = Math.floor(r.height / 12);
+        const inc = r.height % 12;
+        const eff40 = effectiveForty(r);
+        const d1Col = r.sim.d1Total >= 65 ? 'var(--sig-green)' : r.sim.d1Total >= 35 ? 'var(--sig-amber)' : 'var(--sig-red)';
+
+        return `
+          <tr>
+            <td><strong>${escapeHtml(r.name)}</strong></td>
+            <td><span class="stamp">${r.pos}</span></td>
+            <td class="num">${r.grade}TH</td>
+            <td class="num">${ft}'${inc}" · ${r.weight}</td>
+            <td class="num">${eff40.toFixed(2)} S <span style="font-size: var(--text-meta); color: var(--ink-muted);">[${r.timing === 'laser' ? 'L' : 'H'}]</span></td>
+            <td class="num" style="color: ${r.gpa < 2.3 ? 'var(--sig-red)' : 'inherit'};">${r.gpa.toFixed(2)}</td>
+            <td class="num">${r.adherence}%</td>
+            <td class="num">${r.sim.pctP4.toFixed(1)}%</td>
+            <td class="num">${r.sim.pctG5.toFixed(1)}%</td>
+            <td class="num">${r.sim.pctFCS.toFixed(1)}%</td>
+            <td class="num" style="font-weight: 700; color: ${d1Col};">${r.sim.d1Total.toFixed(1)}%</td>
+            <td class="mono" style="font-size: var(--text-meta); font-weight: 600; color: ${r.sim.bottleneck.clear ? 'var(--sig-green)' : 'var(--sig-red)'};">
+              ${r.sim.bottleneck.code}
+            </td>
+            <td>
+              <button class="btn btn-sm" onclick="loadRosterPlayerIntoSim(${r.idx})">LOAD SIM</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function sortRoster(key) {
+      if (state.rosterSort.key === key) {
+        state.rosterSort.dir *= -1;
+      } else {
+        state.rosterSort.key = key;
+        state.rosterSort.dir = key === 'forty' || key === 'name' || key === 'pos' ? 1 : -1;
+      }
+      renderRosterMatrix();
+    }
+
+    function loadRosterPlayerIntoSim(idx) {
+      const target = state.roster[idx];
+      if (!target) return;
+      state.prospect = { ...target };
+      selectPosition(target.pos);
+      syncInputsFromProspect();
+      switchTab('simulator');
+    }
+
+    function addCurrentProspectToRoster() {
+      const p = { ...state.prospect, id: 'r_' + Date.now() };
+      const existingIdx = state.roster.findIndex(x => x.name.toLowerCase() === p.name.toLowerCase());
+      if (existingIdx >= 0) state.roster[existingIdx] = p;
+      else state.roster.unshift(p);
+      persistState();
+      renderRosterMatrix();
+    }
+
+    // -------------------------------------------------------------------------
+    // 14. CMD/CTRL+K COMMAND PALETTE & CSV IMPORT / EXPORT MODAL
+    // -------------------------------------------------------------------------
+    function buildCmdActions() {
+      const base = [
+        { cat: 'TAB', label: '01 · Open Monte Carlo Simulator', key: '1', run: () => switchTab('simulator') },
+        { cat: 'TAB', label: '02 · Open 52-Week Position CSV Ledger', key: '2', run: () => switchTab('ledger') },
+        { cat: 'TAB', label: '03 · Open 40-Point Playbook & NCAA 10/7 Audit', key: '3', run: () => switchTab('manual') },
+        { cat: 'TAB', label: '04 · Open Multi-Prospect Roster Matrix', key: '4', run: () => switchTab('roster') },
+        { cat: 'ACTION', label: 'Save Baseline Snapshot for Diffing', key: 'DIFF', run: () => { switchTab('simulator'); saveBaselineSnapshot(); } },
+        { cat: 'ACTION', label: 'Clear Baseline Snapshot', key: 'DIFF', run: () => clearBaselineSnapshot() },
+        { cat: 'ACTION', label: 'Toggle Night Film / Field Chalk Theme', key: 'T', run: () => toggleTheme() },
+        { cat: 'ACTION', label: 'Import / Export Active Position CSV', key: 'CSV', run: () => openCsvModal('position') },
+        { cat: 'ACTION', label: 'Import / Export Team Roster CSV', key: 'CSV', run: () => openCsvModal('roster') },
+        { cat: 'ACTION', label: 'Reset All Defaults', key: 'R', run: () => resetAllDefaults() },
+        { cat: 'ARCHETYPE', label: 'Load Archetype 01: Rising Junior Undersized Tech', key: 'PRE', run: () => { switchTab('simulator'); loadArchetype('jr_tech'); } },
+        { cat: 'ARCHETYPE', label: 'Load Archetype 02: Senior Power 4 Frame', key: 'PRE', run: () => { switchTab('simulator'); loadArchetype('sr_p4'); } },
+        { cat: 'ARCHETYPE', label: 'Load Archetype 03: Ivy / FCS Academic Standout', key: 'PRE', run: () => { switchTab('simulator'); loadArchetype('ivy_fcs'); } }
+      ];
+      Object.keys(POSITIONS).forEach(k => {
+        base.push({
+          cat: 'POSITION',
+          label: `Switch Active Position to ${k} (${POSITIONS[k].name})`,
+          key: k,
+          run: () => selectPosition(k)
+        });
+      });
+      return base;
+    }
+
+    function openCmdPalette() {
+      state.cmdIndex = 0;
+      const modal = document.getElementById('cmd-modal');
+      const input = document.getElementById('cmd-input');
+      input.value = '';
+      modal.classList.remove('hidden');
+      renderCmdList();
+      setTimeout(() => input.focus(), 10);
+    }
+
+    function closeCmdPalette() {
+      document.getElementById('cmd-modal').classList.add('hidden');
+    }
+
+    function getFilteredCmds() {
+      const q = (document.getElementById('cmd-input').value || '').toLowerCase().trim();
+      return buildCmdActions().filter(c => !q || c.label.toLowerCase().includes(q) || c.cat.toLowerCase().includes(q) || c.key.toLowerCase().includes(q));
+    }
+
+    function renderCmdList() {
+      const items = getFilteredCmds();
+      state.cmdIndex = Math.max(0, Math.min(items.length - 1, state.cmdIndex));
+      document.getElementById('cmd-list').innerHTML = items.length === 0
+        ? `<div class="mono" style="padding: 14px; font-size: var(--text-meta); color: var(--ink-muted);">NO MATCHING COMMANDS</div>`
+        : items.map((c, idx) => `
+          <div class="cmd-item ${idx === state.cmdIndex ? 'selected' : ''}" onclick="executeCmd(${idx})">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span class="cmd-cat mono" style="font-size: var(--text-meta); font-weight: 700; color: var(--ink-muted); min-width: 74px;">${c.cat}</span>
+              <span style="font-size: var(--text-sm); font-weight: 600;">${c.label}</span>
+            </div>
+            <span class="keycap">${c.key}</span>
+          </div>
+        `).join('');
+    }
+
+    function handleCmdKey(e) {
+      const items = getFilteredCmds();
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        state.cmdIndex = (state.cmdIndex + 1) % Math.max(1, items.length);
+        renderCmdList();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        state.cmdIndex = (state.cmdIndex - 1 + Math.max(1, items.length)) % Math.max(1, items.length);
+        renderCmdList();
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        executeCmd(state.cmdIndex);
+      } else if (e.key === 'Escape') {
+        closeCmdPalette();
+      }
+    }
+
+    function executeCmd(idx) {
+      const items = getFilteredCmds();
+      if (items[idx]) {
+        closeCmdPalette();
+        items[idx].run();
+      }
+    }
+
+    function openCsvModal(mode) {
+      state.modalMode = mode || 'position';
+      const titleEl = document.getElementById('csv-modal-title');
+      const hintEl = document.getElementById('csv-schema-hint');
+      const statusEl = document.getElementById('csv-status-msg');
+      const ta = document.getElementById('csv-textarea');
+      statusEl.classList.add('hidden');
+      statusEl.textContent = '';
+
+      if (state.modalMode === 'roster') {
+        titleEl.textContent = 'TEAM ROSTER CSV IMPORT / EXPORT';
+        hintEl.textContent = 'SCHEMA: name,pos,grade,height,weight,forty,timing,shuttle,vertical,gpa,adherence,camp,vers,film';
+        const rows = ['name,pos,grade,height,weight,forty,timing,shuttle,vertical,gpa,adherence,camp,vers,film'];
+        state.roster.forEach(r => {
+          rows.push(`"${r.name}",${r.pos},${r.grade},${r.height},${r.weight},${r.forty},${r.timing},${r.shuttle},${r.vertical},${r.gpa},${r.adherence},${r.camp},${r.vers},${r.film}`);
+        });
+        ta.value = rows.join('\n');
+      } else {
+        titleEl.textContent = `${state.pos} 52-WEEK CSV IMPORT / EXPORT`;
+        hintEl.textContent = 'SCHEMA: week,phase,theme,speed_lift_target,position_drill,recruiting_academic';
+        const rows = ['week,phase,theme,speed_lift_target,position_drill,recruiting_academic'];
+        for (let w = 1; w <= 12; w++) {
+          const r = getCsvRow(state.pos, w);
+          rows.push(`${r.week},"${r.phase}","${r.theme}","${r.speed_lift_target}","${r.position_drill}","${r.recruiting_academic}"`);
+        }
+        ta.value = rows.join('\n');
+      }
+
+      document.getElementById('csv-modal').classList.remove('hidden');
+    }
+
+    function closeCsvModal() {
+      document.getElementById('csv-modal').classList.add('hidden');
+    }
+
+    function handleCsvFileUpload(evt) {
+      const file = evt.target.files && evt.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        document.getElementById('csv-textarea').value = e.target.result;
+      };
+      reader.readAsText(file);
+    }
+
+    function parseCsvRow(line) {
+      const out = [];
+      let cur = '', q = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') q = !q;
+        else if (ch === ',' && !q) { out.push(cur.trim()); cur = ''; }
+        else cur += ch;
+      }
+      out.push(cur.trim());
+      return out;
+    }
+
+    function commitModalCsv() {
+      const statusEl = document.getElementById('csv-status-msg');
+      const lines = document.getElementById('csv-textarea').value.trim().split(/\r?\n/).filter(Boolean);
+      if (lines.length < 2) {
+        statusEl.textContent = 'ERROR: CSV REQUIRES HEADER ROW + AT LEAST 1 DATA ROW';
+        statusEl.classList.remove('hidden');
+        return;
+      }
+
+      if (state.modalMode === 'roster') {
+        const imported = [];
+        let skipped = 0;
+        for (let i = 1; i < lines.length; i++) {
+          const c = parseCsvRow(lines[i]);
+          const posCode = (c[1] || '').toUpperCase();
+          if (c.length >= 10 && POSITIONS[posCode]) {
+            imported.push({
+              id: 'imp_' + i,
+              name: (c[0] || `Player ${i}`).slice(0, 42),
+              pos: posCode,
+              grade: Math.max(9, Math.min(12, parseInt(c[2], 10) || 11)),
+              height: Math.max(62, Math.min(82, parseInt(c[3], 10) || 72)),
+              weight: Math.max(145, Math.min(365, parseInt(c[4], 10) || 195)),
+              forty: Math.max(4.20, Math.min(6.20, parseFloat(c[5]) || 4.65)),
+              timing: (c[6] || 'laser').toLowerCase() === 'hand' ? 'hand' : 'laser',
+              shuttle: Math.max(3.85, Math.min(5.40, parseFloat(c[7]) || 4.25)),
+              vertical: Math.max(16.0, Math.min(46.0, parseFloat(c[8]) || 32.0)),
+              gpa: Math.max(1.50, Math.min(4.00, parseFloat(c[9]) || 3.20)),
+              adherence: Math.max(0, Math.min(100, parseInt(c[10], 10) || 80)),
+              camp: Math.max(0, Math.min(100, parseInt(c[11], 10) || 60)),
+              vers: ['none', 'flex', 'st'].includes((c[12] || '').toLowerCase()) ? c[12].toLowerCase() : 'none',
+              film: (c[13] || 'true').toLowerCase() !== 'false'
+            });
+          } else {
+            skipped++;
+          }
+        }
+        if (imported.length > 0) {
+          state.roster = imported;
+          persistState();
+          renderRosterMatrix();
+          closeCsvModal();
+        } else {
+          statusEl.textContent = `ERROR: 0 VALID ROWS PARSED (${skipped} INVALID POSITION OR COLUMN ROWS)`;
+          statusEl.classList.remove('hidden');
+        }
+      } else {
+        const parsed = [];
+        for (let i = 1; i < lines.length; i++) {
+          const c = parseCsvRow(lines[i]);
+          if (c.length >= 6) {
+            parsed.push({
+              week: Math.max(1, Math.min(52, parseInt(c[0], 10) || i)),
+              phase: c[1],
+              theme: c[2],
+              speed_lift_target: c[3],
+              position_drill: c[4],
+              recruiting_academic: c[5]
+            });
+          }
+        }
+        if (parsed.length > 0) {
+          state.ledger.customCsv[state.pos] = parsed;
+          persistState();
+          renderLedger();
+          closeCsvModal();
+        } else {
+          statusEl.textContent = 'ERROR: EXPECTED 6 COLUMNS (week,phase,theme,speed_lift_target,position_drill,recruiting_academic)';
+          statusEl.classList.remove('hidden');
+        }
+      }
+    }
+
+    function downloadModalCsv() {
+      let content = '';
+      let filename = '';
+      if (state.modalMode === 'roster') {
+        filename = 'team_d1_roster_projections.csv';
+        const rows = ['name,pos,grade,height,weight,forty,timing,shuttle,vertical,gpa,adherence,camp,vers,film'];
+        state.roster.forEach(r => {
+          rows.push(`"${r.name}",${r.pos},${r.grade},${r.height},${r.weight},${r.forty},${r.timing},${r.shuttle},${r.vertical},${r.gpa},${r.adherence},${r.camp},${r.vers},${r.film}`);
+        });
+        content = rows.join('\n');
+      } else {
+        filename = `${state.pos.toLowerCase()}_52wk_d1_ledger.csv`;
+        const rows = ['week,phase,theme,speed_lift_target,position_drill,recruiting_academic'];
+        for (let w = 1; w <= 52; w++) {
+          const r = getCsvRow(state.pos, w);
+          rows.push(`${r.week},"${r.phase}","${r.theme}","${r.speed_lift_target}","${r.position_drill}","${r.recruiting_academic}"`);
+        }
+        content = rows.join('\n');
+      }
+      const blob = new Blob([content], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    // -------------------------------------------------------------------------
+    // 15. CLIPBOARD & HTML ESCAPE UTILITIES
+    // -------------------------------------------------------------------------
+    function copyCsvRow() {
+      const r = getCsvRow(state.pos, state.ledger.week);
+      const str = `${r.week},"${r.phase}","${r.theme}","${r.speed_lift_target}","${r.position_drill}","${r.recruiting_academic}"`;
+      execCopy(str, 'btn-copy-csv-row');
+    }
+
+    function copyTextFromEl(elId, btnId) {
+      const str = document.getElementById(elId).textContent;
+      execCopy(str, btnId);
+    }
+
+    function execCopy(str, btnId) {
+      const ta = document.createElement('textarea');
+      ta.value = str;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+
+      const btn = document.getElementById(btnId);
+      if (btn) {
+        const orig = btn.textContent;
+        btn.textContent = 'COPIED ✓';
+        setTimeout(() => { btn.textContent = orig; }, 1400);
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+  </script>
+</body>
+</html>
