@@ -45,6 +45,7 @@
   .hide{display:none} details>summary{cursor:pointer}
   .tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
   .look{margin-top:10px;padding:8px 12px;border-left:3px solid var(--accent,#2f6fed);background:rgba(47,111,237,.07);border-radius:6px;font-size:14px}.look ul{margin:4px 0 0 18px;padding:0}
+  .look.acad{border-left-color:#c9821f;background:rgba(201,130,31,.08)}
 </style>
 </head>
 <body>
@@ -432,6 +433,8 @@
       h+=`<tr><td>${mt.label} (${mt.unit})</td><td><b>${Number.isNaN(x)?'–':fmt(mt,x)}</b></td><td>${mv(r,i,'peer')}</td><td>${mv(r,i,'floor')}</td><td><b>${mv(r,i,'target')}</b></td><td>${mv(r,i,'stretch')}</td><td>${mv(r,i,'p4')}</td><td>${s==='–'?'':`<span class="chip ${c}">${s}</span>`}</td></tr>`;
       const hint=$('h_'+mt.id);if(hint)hint.textContent='D1 target this week: '+mv(r,i,'target');});
     h+='</table></div>';
+    const ac=r[r.length-2];
+    h+='<div class="look acad"><b>Grades &amp; tutor this week</b><ul>'+ac.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
     const lk=r[r.length-1];
     h+='<div class="look"><b>What to look for this week</b><ul>'+lk.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
     // next milestones

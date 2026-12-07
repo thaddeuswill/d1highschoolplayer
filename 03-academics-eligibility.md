@@ -67,3 +67,18 @@ Check with the counselor each semester that every course appears on the school's
 - Homeschool/online school: check the NCAA's accepted-program list before enrolling.
 
 See also `06` T8 (academic risk tree).
+
+## Weekly grades and tutor plan (built into every weekly line)
+
+Every week of every grade and position in `roadmap/<POS>.md`, the roadmap page and the combined page has a **Grades & tutor** block: a Sunday grade check, a tutor session, a rotating study habit, and the dated academic milestones above (progress reports, grade days, exam prep, transcript upload, the 10-of-16 count, senior-slide guard). Source: `tools/academics.js`.
+
+**Tutor tier rule (a plan rule, assumption D, not an NCAA rule):**
+
+| Class grade | Tutor |
+|---|---|
+| Under 3.0 (red) | 2 sessions a week plus teacher office hours |
+| 3.0 to 3.29 (yellow) | 1 session a week |
+| 3.3 or above (green) | None, except in the 2 weeks before an exam |
+| Core GPA under 2.3 | Below the D1 minimum: counselor meeting that week and `06` T8 |
+
+The school calendar in the weekly plan is an **assumption** (progress reports wk 6/15/25/36, grades wk 10/20/31/43, exams wk 18-19 and 40-42). Change the weeks in `tools/academics.js` to match your school, then rebuild with `node tools/build_site_data.js && node tools/build_combined.js && node tools/build_roadmap.js`.

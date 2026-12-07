@@ -39,69 +39,125 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 
 - [ ] **Wk 1 · Aug 3** · pace: Snap 0.81 · Acc% 72
   - [ ] Map 4-yr NCAA core courses with counselor
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Schedule check: every core course on the school's NCAA-approved list (87, 91); no credit-recovery or online course until the counselor confirms it is approved
+  - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
+  - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
+  - *Grades & tutor:* Register the free NCAA Profile Page if not done (90)
   - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* Milestone check: Map 4-yr NCAA core courses with counselor: confirm done and note the date
 - [ ] **Wk 2 · Aug 10** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 3 · Aug 17** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 4 · Aug 24** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 5 · Aug 31** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 6 · Sep 7** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 7 · Sep 14** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 8 · Sep 21** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 9 · Sep 28** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 10 · Oct 5** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 11 · Oct 12** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 12 · Oct 19** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 13 · Oct 26** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 14 · Nov 2** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
 - [ ] **Wk 15 · Nov 9** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 16 · Nov 16** · pace: Snap 0.81 · Acc% 72
   - [ ] Season highlight + 2 full games ready
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
@@ -112,48 +168,83 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 18 · Nov 30** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 19 · Dec 7** · pace: Snap 0.81 · Acc% 72
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Test week is next: steady sleep and water, no new heavy loads
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Snap 0.81 · Acc% 72
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
   - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
 - [ ] **Wk 21 · Dec 21** · pace: Snap 0.81 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Test results from last week reviewed and the next block adjusted
 - [ ] **Wk 22 · Dec 28** · pace: Snap 0.81 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 23 · Jan 4** · pace: Snap 0.81 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 24 · Jan 11** · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
 - [ ] **Wk 26 · Jan 25** · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -163,39 +254,67 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 28 · Feb 8** · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 29 · Feb 15** · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
 - [ ] **Wk 31 · Mar 1** · pace: Snap 0.80 · Acc% 73
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 32 · Mar 8** · pace: Snap 0.80 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 33 · Mar 15** · pace: Snap 0.80 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 34 · Mar 22** · pace: Snap 0.80 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Snap 0.80 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -203,42 +322,76 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Test week is next: steady sleep and water, no new heavy loads
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Snap 0.80 · Acc% 74
   - [ ] TEST: full battery
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
   - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
 - [ ] **Wk 37 · Apr 12** · pace: Snap 0.79 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Test results from last week reviewed and the next block adjusted
 - [ ] **Wk 38 · Apr 19** · pace: Snap 0.79 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 39 · Apr 26** · pace: Snap 0.79 · Acc% 74
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
 - [ ] **Wk 41 · May 10** · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 42 · May 17** · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
 - [ ] **Wk 43 · May 24** · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Grades & tutor:* Count core credits earned this year against the four-year map (88)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
 - [ ] **Wk 44 · May 31** · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Ask the counselor to upload the official transcript to the Eligibility Center account (94)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -248,41 +401,60 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
 - [ ] **Wk 46 · Jun 14** · pace: Snap 0.79 · Acc% 75
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Test week is next: steady sleep and water, no new heavy loads
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Snap 0.79 · Acc% 75
   - [ ] TEST: pre-camp numbers, post verified results
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* TEST WEEK: same surface, shoes and time of day, laser timing, all numbers recorded. Compare with floor and target before changing anything; two results in a row below the floor means check sleep, soreness and weight first, then the decision trees (06 T4)
   - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
 - [ ] **Wk 48 · Jun 28** · pace: Snap 0.79 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Test results from last week reviewed and the next block adjusted
 - [ ] **Wk 49 · Jul 5** · pace: Snap 0.79 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Confirm next year's schedule still has every core course on the NCAA list
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
 - [ ] **Wk 51 · Jul 19** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
 - [ ] **Wk 52 · Jul 26** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
@@ -368,6 +540,13 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 
 - [ ] **Wk 1 · Aug 3** · pace: Snap 0.78 · Acc% 76
   - [ ] Update Hudl bio + title card; confirm cores on pace
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Schedule check: every core course on the school's NCAA-approved list (87, 91); no credit-recovery or online course until the counselor confirms it is approved
+  - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
+  - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
+  - *Grades & tutor:* If D1 or D2 programs are recruiting: upgrade to the Academic and Athletics Certification account (90)
   - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Blocks after the snap
@@ -375,81 +554,130 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Update Hudl bio + title card; confirm cores on pace: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 2 · Aug 10** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 3 · Aug 17** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 4 · Aug 24** · pace: Snap 0.78 · Acc% 76
   - [ ] Eligibility Center: check task list / NCAA ID
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* Milestone check: Eligibility Center: check task list / NCAA ID: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 5 · Aug 31** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 6 · Sep 7** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 7 · Sep 14** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 8 · Sep 21** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 9 · Sep 28** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 10 · Oct 5** · pace: Snap 0.78 · Acc% 76
   - [ ] Mid-season cutup after 3-4 games
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* Milestone check: Mid-season cutup after 3-4 games: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 11 · Oct 12** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 12 · Oct 19** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 13 · Oct 26** · pace: Snap 0.78 · Acc% 76
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 14 · Nov 2** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 15 · Nov 9** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 16 · Nov 16** · pace: Snap 0.78 · Acc% 77
   - [ ] Season highlight + 2 full games ready
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
@@ -461,17 +689,28 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 18 · Nov 30** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 19 · Dec 7** · pace: Snap 0.78 · Acc% 77
   - [ ] Send full-season tape to full target list
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -480,6 +719,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Snap 0.78 · Acc% 77
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -487,29 +730,46 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 21 · Dec 21** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Test results from last week reviewed and the next block adjusted
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 22 · Dec 28** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus
 - [ ] **Wk 23 · Jan 4** · pace: Snap 0.78 · Acc% 77
   - [ ] 4-6 week follow-up with new fact
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Milestone check: 4-6 week follow-up with new fact: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 24 · Jan 11** · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus, then contact period: coaches can visit schools
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Snap 0.78 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -517,6 +777,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 26 · Jan 25** · pace: Snap 0.78 · Acc% 77
   - [ ] Junior days / unofficial visits (check calendar)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -528,22 +791,34 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Snap 0.77 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 28 · Feb 8** · pace: Snap 0.77 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 29 · Feb 15** · pace: Snap 0.77 · Acc% 77
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Snap 0.77 · Acc% 78
   - [ ] Spring evaluation: coach gives head coach your one-pager
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -551,26 +826,42 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Spring evaluation: coach gives head coach your one-pager: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 31 · Mar 1** · pace: Snap 0.77 · Acc% 78
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 32 · Mar 8** · pace: Snap 0.77 · Acc% 78
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 33 · Mar 15** · pace: Snap 0.77 · Acc% 78
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 34 · Mar 22** · pace: Snap 0.77 · Acc% 78
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Snap 0.77 · Acc% 78
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -579,6 +870,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Snap 0.77 · Acc% 78
   - [ ] TEST: full battery
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -586,6 +881,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 37 · Apr 12** · pace: Snap 0.77 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -593,38 +891,65 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 38 · Apr 19** · pace: Snap 0.76 · Acc% 79
   - [ ] Register/plan summer camps (target + foundation staffs)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Milestone check: Register/plan summer camps (target + foundation staffs): confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 39 · Apr 26** · pace: Snap 0.76 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Snap 0.76 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 41 · May 10** · pace: Snap 0.76 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 42 · May 17** · pace: Snap 0.76 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 43 · May 24** · pace: Snap 0.76 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Grades & tutor:* Core credits count: you should be on pace for 10 of 16 before the start of the 7th semester
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 44 · May 31** · pace: Snap 0.76 · Acc% 79
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Ask the counselor to upload the official transcript to the Eligibility Center account (94)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -635,6 +960,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Snap 0.76 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
@@ -642,6 +969,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 46 · Jun 14** · pace: Snap 0.76 · Acc% 80
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
@@ -650,6 +980,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Snap 0.76 · Acc% 80
   - [ ] TEST: pre-camp numbers, post verified results
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
@@ -657,28 +989,40 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 48 · Jun 28** · pace: Snap 0.76 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* Test results from last week reviewed and the next block adjusted
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 49 · Jul 5** · pace: Snap 0.76 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Snap 0.76 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Confirm next year's schedule still has every core course on the NCAA list
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 51 · Jul 19** · pace: Snap 0.76 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 52 · Jul 26** · pace: Snap 0.75 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
@@ -765,6 +1109,13 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 
 - [ ] **Wk 1 · Aug 3** · pace: Snap 0.75 · Acc% 80
   - [ ] Update Hudl bio + title card; confirm cores on pace
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Schedule check: every core course on the school's NCAA-approved list (87, 91); no credit-recovery or online course until the counselor confirms it is approved
+  - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
+  - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
+  - *Grades & tutor:* Four-year core plan check: how many of the 16 cores are done; what is left for senior year
   - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Same snap on punts and field goals
@@ -772,81 +1123,130 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Update Hudl bio + title card; confirm cores on pace: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 2 · Aug 10** · pace: Snap 0.75 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 3 · Aug 17** · pace: Snap 0.75 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 4 · Aug 24** · pace: Snap 0.75 · Acc% 80
   - [ ] Eligibility Center: check task list / NCAA ID
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Milestone check: Eligibility Center: check task list / NCAA ID: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 5 · Aug 31** · pace: Snap 0.75 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 6 · Sep 7** · pace: Snap 0.75 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 7 · Sep 14** · pace: Snap 0.75 · Acc% 80
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 8 · Sep 21** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 9 · Sep 28** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 10 · Oct 5** · pace: Snap 0.75 · Acc% 81
   - [ ] Mid-season cutup after 3-4 games
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Milestone check: Mid-season cutup after 3-4 games: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 11 · Oct 12** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 12 · Oct 19** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 13 · Oct 26** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 14 · Nov 2** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 15 · Nov 9** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 16 · Nov 16** · pace: Snap 0.75 · Acc% 81
   - [ ] Season highlight + 2 full games ready
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
@@ -858,17 +1258,28 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 18 · Nov 30** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 19 · Dec 7** · pace: Snap 0.75 · Acc% 81
   - [ ] Send full-season tape to full target list
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -877,6 +1288,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Snap 0.75 · Acc% 81
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -884,29 +1299,46 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 21 · Dec 21** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Test results from last week reviewed and the next block adjusted
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 22 · Dec 28** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus
 - [ ] **Wk 23 · Jan 4** · pace: Snap 0.75 · Acc% 81
   - [ ] 4-6 week follow-up with new fact
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Milestone check: 4-6 week follow-up with new fact: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 24 · Jan 11** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus, then contact period: coaches can visit schools
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -914,6 +1346,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 26 · Jan 25** · pace: Snap 0.75 · Acc% 81
   - [ ] Junior days / unofficial visits (check calendar)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -925,22 +1360,34 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 28 · Feb 8** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 29 · Feb 15** · pace: Snap 0.75 · Acc% 81
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Snap 0.75 · Acc% 82
   - [ ] Spring evaluation: coach gives head coach your one-pager
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -948,26 +1395,42 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Spring evaluation: coach gives head coach your one-pager: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 31 · Mar 1** · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 32 · Mar 8** · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 33 · Mar 15** · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 34 · Mar 22** · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -976,6 +1439,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Snap 0.74 · Acc% 82
   - [ ] TEST: full battery
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -983,6 +1450,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 37 · Apr 12** · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Test decision (92, 93): only if a target school needs SAT/ACT, book one in spring and one retake in summer or fall; otherwise skip
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -990,38 +1461,65 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 38 · Apr 19** · pace: Snap 0.74 · Acc% 82
   - [ ] Register/plan summer camps (target + foundation staffs)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Milestone check: Register/plan summer camps (target + foundation staffs): confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 39 · Apr 26** · pace: Snap 0.74 · Acc% 82
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Snap 0.74 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 41 · May 10** · pace: Snap 0.74 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Grades & tutor:* Count cores: 10 of 16 must be done before the 7th semester (fall of senior year), 7 of them in English, math or science (88). Behind: counselor and summer-course plan this week
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 42 · May 17** · pace: Snap 0.74 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 43 · May 24** · pace: Snap 0.74 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 44 · May 31** · pace: Snap 0.74 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Ask the counselor to upload the official transcript to the Eligibility Center account (94)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -1033,6 +1531,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Snap 0.74 · Acc% 83
   - [ ] Deload week before camp run
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
@@ -1041,6 +1541,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 46 · Jun 14** · pace: Snap 0.74 · Acc% 83
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
@@ -1049,6 +1552,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Snap 0.73 · Acc% 83
   - [ ] TEST: pre-camp numbers, post verified results
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
@@ -1056,28 +1561,40 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 48 · Jun 28** · pace: Snap 0.73 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Test results from last week reviewed and the next block adjusted
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 49 · Jul 5** · pace: Snap 0.73 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Snap 0.73 · Acc% 83
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Confirm next year's schedule still has every core course on the NCAA list
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 51 · Jul 19** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 52 · Jul 26** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
@@ -1164,6 +1681,13 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 
 - [ ] **Wk 1 · Aug 3** · pace: Snap 0.73 · Acc% 84
   - [ ] Update Hudl bio + title card; confirm cores on pace
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Schedule check: every core course on the school's NCAA-approved list (87, 91); no credit-recovery or online course until the counselor confirms it is approved
+  - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
+  - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
+  - *Grades & tutor:* Confirm the 10-of-16 rule was met (7 in English, math, science) (88); if not, counselor this week and a retake or approved course plan (104)
   - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Spiral and accuracy at snap speed
@@ -1171,81 +1695,133 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Update Hudl bio + title card; confirm cores on pace: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 2 · Aug 10** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Send transcripts the day a coach or school asks; keep PDFs on the phone (99); FAFSA as soon as it opens (104)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 3 · Aug 17** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 4 · Aug 24** · pace: Snap 0.73 · Acc% 84
   - [ ] Eligibility Center: check task list / NCAA ID
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* Milestone check: Eligibility Center: check task list / NCAA ID: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 5 · Aug 31** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 6 · Sep 7** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 7 · Sep 14** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Send transcripts the day a coach or school asks; keep PDFs on the phone (99); FAFSA as soon as it opens (104)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 8 · Sep 21** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 9 · Sep 28** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 10 · Oct 5** · pace: Snap 0.73 · Acc% 84
   - [ ] Mid-season cutup after 3-4 games
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* Milestone check: Mid-season cutup after 3-4 games: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 11 · Oct 12** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 12 · Oct 19** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Send transcripts the day a coach or school asks; keep PDFs on the phone (99); FAFSA as soon as it opens (104)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 13 · Oct 26** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 14 · Nov 2** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 15 · Nov 9** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 16 · Nov 16** · pace: Snap 0.73 · Acc% 84
   - [ ] Season highlight + 2 full games ready
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
@@ -1257,18 +1833,29 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Evaluation period: coaches can watch games but not meet in person
 - [ ] **Wk 18 · Nov 30** · pace: Snap 0.73 · Acc% 84
   - [ ] Early signing window (Dec 2-4 in 2026-27): decisions per 06 T3/T12
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Milestone check: Early signing window (Dec 2-4 in 2026-27): decisions per 06 T3/T12: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 19 · Dec 7** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -1276,6 +1863,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 20 · Dec 14** · [TEST] · pace: Snap 0.73 · Acc% 84
   - [ ] TEST: laser 40, vertical, 5-10-5, weight, height
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -1283,29 +1874,47 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: laser 40, vertical, 5-10-5, weight, height: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 21 · Dec 21** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Test results from last week reviewed and the next block adjusted
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 22 · Dec 28** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Senior-slide guard: every class graded in the second semester counts; offers can be pulled for slipping grades (101)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits, then quiet period: contact only on the college campus
 - [ ] **Wk 23 · Jan 4** · pace: Snap 0.73 · Acc% 84
   - [ ] 4-6 week follow-up with new fact
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* Milestone check: 4-6 week follow-up with new fact: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 24 · Jan 11** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus, then contact period: coaches can visit schools
 - [ ] **Wk 25 · Jan 18** · [DELOAD] · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -1313,6 +1922,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 26 · Jan 25** · pace: Snap 0.73 · Acc% 84
   - [ ] Junior days / unofficial visits (check calendar)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -1324,22 +1936,34 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 **Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 28 · Feb 8** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 29 · Feb 15** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 30 · Feb 22** · [DELOAD] · pace: Snap 0.73 · Acc% 84
   - [ ] Spring evaluation: coach gives head coach your one-pager
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
@@ -1347,27 +1971,43 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Spring evaluation: coach gives head coach your one-pager: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 31 · Mar 1** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 32 · Mar 8** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 33 · Mar 15** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 34 · Mar 22** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus
 - [ ] **Wk 35 · Mar 29** · [DELOAD] · pace: Snap 0.73 · Acc% 84
   - [ ] Request final athletics certification (opens Apr 1)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -1377,6 +2017,10 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 36 · Apr 5** · [TEST] · pace: Snap 0.73 · Acc% 84
   - [ ] TEST: full battery
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -1384,6 +2028,9 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: full battery: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 37 · Apr 12** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
@@ -1391,38 +2038,64 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 38 · Apr 19** · pace: Snap 0.73 · Acc% 84
   - [ ] Register/plan summer camps (target + foundation staffs)
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Milestone check: Register/plan summer camps (target + foundation staffs): confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 39 · Apr 26** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 40 · May 3** · [DELOAD] · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
   - *Look for:* Deload week: volume down, not stopped. Energy and speed should be coming back by the end of the week
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 41 · May 10** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Blocks after the snap
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 42 · May 17** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Shoulder comfort after volume
   - *Look for:* FBS calendar (2026-27): Contact period: coaches can visit schools
 - [ ] **Wk 43 · May 24** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Grades & tutor:* Final grades in: request the final transcript with graduation date for the NCAA after graduation (98)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Hamstrings and low back (hip hinge)
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 44 · May 31** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Grip and hip drive
   - *Look for:* Shoulder comfort after volume
@@ -1434,6 +2107,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Snap 0.73 · Acc% 84
   - [ ] Deload week before camp run
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
@@ -1442,6 +2117,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 46 · Jun 14** · pace: Snap 0.73 · Acc% 84
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
@@ -1450,6 +2127,8 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 47 · Jun 21** · [TEST] · pace: Snap 0.73 · Acc% 84
   - [ ] TEST: pre-camp numbers, post verified results
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
@@ -1457,18 +2136,24 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: TEST: pre-camp numbers, post verified results: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Quiet period: contact only on the college campus (camps and visits)
 - [ ] **Wk 48 · Jun 28** · pace: Snap 0.73 · Acc% 84
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)
   - *Look for:* Test results from last week reviewed and the next block adjusted
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 49 · Jul 5** · pace: Snap 0.73 · Acc% 85
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Spiral and accuracy at snap speed
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 50 · Jul 12** · [DELOAD] · pace: Snap 0.73 · Acc% 85
   - [ ] Final transcript; arrive early; strength block
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Grip and hip drive
   - *Look for:* Backup-position value (48)
@@ -1476,11 +2161,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Look for:* Milestone check: Final transcript; arrive early; strength block: confirm done and note the date
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 51 · Jul 19** · pace: Snap 0.73 · Acc% 85
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Blocks after the snap
   - *Look for:* Snap time and accuracy under pressure
   - *Look for:* FBS calendar (2026-27): Dead period: no in-person contact or visits
 - [ ] **Wk 52 · Jul 26** · pace: Snap 0.73 · Acc% 85
+  - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
+  - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Same snap on punts and field goals
   - *Look for:* Backup-position value (48)

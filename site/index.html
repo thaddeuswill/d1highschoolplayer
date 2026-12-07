@@ -50,6 +50,7 @@
   .warnbox{border:1px solid var(--line);border-left:4px solid var(--warn);background:var(--card);border-radius:0 8px 8px 0;padding:8px 12px;font-size:13px;margin:10px 0}
   .hide{display:none}
   .look{margin-top:10px;padding:8px 12px;border-left:3px solid var(--accent,#2f6fed);background:rgba(47,111,237,.07);border-radius:6px;font-size:14px}.look ul{margin:4px 0 0 18px;padding:0}
+  .look.acad{border-left-color:#c9821f;background:rgba(201,130,31,.08)}
 </style>
 </head>
 <body>
@@ -145,6 +146,8 @@
         (r[4]?`<td><input type="text" inputmode="decimal" data-res="${key}" data-i="${i}" data-w="${w}" value="${val}" aria-label="My ${mt.label}"><div class="note" data-st="${key}"></div></td>`:'')+`</tr>`;
     });
     h+='</table></div>';
+    const ac=r[r.length-2];
+    h+='<div class="look acad"><b>Grades &amp; tutor this week</b><ul>'+ac.map(x=>'<li>'+x.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';
     const lk=r[r.length-1];
     h+='<div class="look"><b>What to look for this week</b><ul>'+lk.map(x=>'<li>'+x.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';
     return h;
