@@ -68,6 +68,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         seen = []
         ACS = {}
         FUS = {}
+        MIS = {}
         items = {}  # week -> list of following sub-lines text
         lines = check.split('\n')
         for idx, line in enumerate(lines):
@@ -94,6 +95,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
                 if lines[k3].startswith('  - *Trainer & food:* '): fus.append(lines[k3][len('  - *Trainer & food:* '):])
                 k3 += 1
             FUS[(grade, a)] = fus
+            mis = []
+            k4 = idx + 1
+            while k4 < len(lines) and lines[k4].startswith('  - '):
+                if lines[k4].startswith('  - *Sleep & mind:* '): mis.append(lines[k4][len('  - *Sleep & mind:* '):])
+                k4 += 1
+            MIS[(grade, a)] = mis
             ACS[(grade, a)] = acs
             items[a] = (line, subs, b, looks)
         if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
@@ -115,8 +122,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         for x in site_rows:
             w = x[1]
             if w not in items or items[w][2] != w: fail(f'{pos} g{grade} wk{w}: week not on its own line'); continue
-            if ACS.get((grade, w)) != x[-3] or len(x[-3]) < 2: fail(f'{pos} g{grade} wk{w}: grades-and-tutor bullets differ from site data')
-            if FUS.get((grade, w)) != x[-2] or len(x[-2]) < 4: fail(f'{pos} g{grade} wk{w}: trainer-and-food bullets differ from site data')
+            if ACS.get((grade, w)) != x[-4] or len(x[-4]) < 2: fail(f'{pos} g{grade} wk{w}: grades-and-tutor bullets differ from site data')
+            if FUS.get((grade, w)) != x[-3] or len(x[-3]) < 4: fail(f'{pos} g{grade} wk{w}: trainer-and-food bullets differ from site data')
+            if MIS.get((grade, w)) != x[-2] or len(x[-2]) < 3: fail(f'{pos} g{grade} wk{w}: sleep-and-mind bullets differ from site data')
             if items[w][3] != x[-1] or not x[-1]: fail(f'{pos} g{grade} wk{w}: look-for bullets differ from site data')
         # 5. scorecard
         for r in [x for x in grows if x['test_week']]:

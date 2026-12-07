@@ -107,3 +107,9 @@ Every week in `roadmap/<POS>.md`, the roadmap page and the combined page has a *
 - Protein, water, breakfast, and post-training timing come from the Nutrition table above. Amounts are computed from that week's **D1 target weight** (model estimate): use the player's own weight instead.
 - **Trainer session caps are plan rules (assumption D):** in-season at most 1 light session, base/build/peak up to 2, always counted on top of team practice (24). Check the trainer is qualified (for example CSCS), shares the plan with the school coach, and sends injuries to the athletic trainer (58).
 - Not medical or dietitian advice: have a registered dietitian and the family doctor review the plan, especially for weight change and any supplement (143).
+
+## Weekly sleep and mental-training plan (built into every weekly line)
+
+Every week has a **Sleep & mind** block (source: `tools/mind.js`): the sleep target and a rotating sleep habit (136), the Sunday controllables list, a rotating mental skill (reset ritual, process goal, visualization, short memory, gratitude, patience, circle; tips 144-150), plus extras for exam weeks, test weeks, deload weeks, post-game resets, camp nerves, recruiting patience, the junior-spring late-bloomer check (147), senior decision stress, a planned rest day, and a wellbeing check in weeks 1, 17 and 27.
+
+Cadences (reset after a loss, rest-day timing, follow-up timing) are plan rules (assumption D). The wellbeing check is not a substitute for professional care: persistent low mood, worry or sleep trouble goes to a parent, the school counselor or a doctor.

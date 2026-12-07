@@ -6,6 +6,7 @@ const M = require('../calculator/model.js');
 const { lookFor } = require('./lookfor.js');
 const { acad } = require('./academics.js');
 const { fuel } = require('./fuel.js');
+const { mind } = require('./mind.js');
 const root = path.join(__dirname, '..');
 function splitCSV(line) { const o = []; let c = '', q = false; for (const ch of line) { if (ch === '"') q = !q; else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
 const SHORT = { height: 'Height', weight: 'Weight', forty: '40-yd', vertical: 'Vertical', agility: '5-10-5', bench: 'Bench', throwvel: 'Velocity', fgrange: 'FG range', fgpct: 'FG %', touchback: 'Touchbacks', puntdist: 'Punt dist', hang: 'Hang time', optime: 'Op time', snaptime: 'Snap time', snapacc: 'Accuracy' };
@@ -26,6 +27,7 @@ Object.keys(M.POSITIONS).forEach((pos) => {
     r.push(acad(r[0], r[1]));
     const wi = metrics.findIndex((m) => m.id === 'weight');
     r.push(fuel(pos, r[0], r[1], r[3], r[4], r[5], wi >= 0 ? r[7 + wi * 7 + 3] : ''));
+    r.push(mind(r[0], r[1], r[3], r[4], r[5]));
     r.push(lookFor(pos, r[0], r[1], r[2], r[3], r[4], r[5], r[6]));
     return r;
   });

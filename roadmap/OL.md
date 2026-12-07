@@ -60,6 +60,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -74,6 +78,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -86,6 +93,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -99,6 +110,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -111,6 +126,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -124,6 +142,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -135,6 +156,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -146,6 +170,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -157,6 +185,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -169,6 +200,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -180,6 +215,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -191,6 +229,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -202,6 +244,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -213,6 +258,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -225,6 +273,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -237,6 +288,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -255,6 +310,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -267,6 +327,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -279,6 +343,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -294,6 +362,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -308,6 +380,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -320,6 +395,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -331,6 +409,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -342,6 +423,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -355,6 +440,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -367,6 +456,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -384,6 +476,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -395,6 +491,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (266 lb; use the player's own weight): protein 213-266 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -406,6 +505,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (267 lb; use the player's own weight): protein 214-267 g a day, water about 134 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -418,6 +520,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -431,6 +537,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (268 lb; use the player's own weight): protein 214-268 g a day, water about 134 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -442,6 +552,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (268 lb; use the player's own weight): protein 214-268 g a day, water about 134 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -453,6 +566,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (269 lb; use the player's own weight): protein 215-269 g a day, water about 135 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -464,6 +580,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (269 lb; use the player's own weight): protein 215-269 g a day, water about 135 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -476,6 +595,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -492,6 +615,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -505,6 +632,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (271 lb; use the player's own weight): protein 217-271 g a day, water about 136 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -517,6 +647,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (271 lb; use the player's own weight): protein 217-271 g a day, water about 136 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -528,6 +662,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (272 lb; use the player's own weight): protein 218-272 g a day, water about 136 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -541,6 +678,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -554,6 +696,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (273 lb; use the player's own weight): protein 218-273 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -566,6 +712,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (273 lb; use the player's own weight): protein 218-273 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -579,6 +729,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (274 lb; use the player's own weight): protein 219-274 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -591,6 +744,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (274 lb; use the player's own weight): protein 219-274 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -607,6 +763,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -621,6 +782,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -636,6 +801,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -650,6 +820,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -664,6 +838,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -678,6 +856,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -691,6 +873,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -703,6 +888,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -807,6 +996,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Get-off with no false step (34)
@@ -822,6 +1015,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -835,6 +1031,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -850,6 +1050,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -864,6 +1068,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -878,6 +1085,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -890,6 +1101,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -902,6 +1116,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -914,6 +1132,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -928,6 +1149,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -941,6 +1166,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -953,6 +1181,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -965,6 +1198,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -977,6 +1213,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -990,6 +1229,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1003,6 +1245,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1022,6 +1268,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1035,6 +1286,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1049,6 +1305,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1066,6 +1326,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1081,6 +1345,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1094,6 +1361,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1107,6 +1377,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1120,6 +1393,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1134,6 +1412,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1148,6 +1430,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (282 lb; use the player's own weight): protein 226-282 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1167,6 +1452,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1179,6 +1468,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (283 lb; use the player's own weight): protein 226-283 g a day, water about 142 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1191,6 +1483,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (283 lb; use the player's own weight): protein 226-283 g a day, water about 142 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1205,6 +1500,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1220,6 +1520,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (284 lb; use the player's own weight): protein 227-284 g a day, water about 142 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1232,6 +1536,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (285 lb; use the player's own weight): protein 228-285 g a day, water about 143 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1244,6 +1551,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (285 lb; use the player's own weight): protein 228-285 g a day, water about 143 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1256,6 +1566,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (286 lb; use the player's own weight): protein 229-286 g a day, water about 143 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1269,6 +1582,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1286,6 +1603,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1300,6 +1622,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (287 lb; use the player's own weight): protein 230-287 g a day, water about 144 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1314,6 +1639,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (288 lb; use the player's own weight): protein 230-288 g a day, water about 144 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1327,6 +1656,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (288 lb; use the player's own weight): protein 230-288 g a day, water about 144 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1341,6 +1673,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1355,6 +1692,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (289 lb; use the player's own weight): protein 231-289 g a day, water about 145 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1368,6 +1709,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (290 lb; use the player's own weight): protein 232-290 g a day, water about 145 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1382,6 +1728,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (290 lb; use the player's own weight): protein 232-290 g a day, water about 145 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1395,6 +1744,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (291 lb; use the player's own weight): protein 233-291 g a day, water about 146 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1412,6 +1764,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -1428,6 +1785,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1445,6 +1806,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1460,6 +1826,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1475,6 +1846,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1490,6 +1865,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1504,6 +1883,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1517,6 +1899,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1622,6 +2008,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -1637,6 +2027,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1650,6 +2043,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1665,6 +2062,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1679,6 +2080,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1693,6 +2097,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1705,6 +2113,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1717,6 +2128,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -1729,6 +2144,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -1743,6 +2161,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -1756,6 +2178,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1768,6 +2193,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1780,6 +2210,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1792,6 +2225,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1805,6 +2241,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1818,6 +2257,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1837,6 +2280,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1850,6 +2298,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1864,6 +2317,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1881,6 +2338,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1896,6 +2357,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1909,6 +2373,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1922,6 +2389,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1935,6 +2405,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1949,6 +2424,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1963,6 +2442,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1982,6 +2464,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1994,6 +2480,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2006,6 +2495,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2020,6 +2512,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2035,6 +2532,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (299 lb; use the player's own weight): protein 239-299 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2047,6 +2548,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (299 lb; use the player's own weight): protein 239-299 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2059,6 +2563,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2071,6 +2578,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2084,6 +2594,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2101,6 +2615,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Sleep & mind:* Late-bloomer protocol check (147): no offers by junior spring is common; extend the plan to a senior summer and the PWO, FCS or D2 path (06 T4)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2116,6 +2636,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2130,6 +2653,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2143,6 +2670,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (302 lb; use the player's own weight): protein 242-302 g a day, water about 151 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2157,6 +2687,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2172,6 +2707,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2185,6 +2724,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2198,6 +2742,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2211,6 +2758,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (304 lb; use the player's own weight): protein 243-304 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2229,6 +2779,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -2246,6 +2801,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -2263,6 +2822,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2278,6 +2842,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2293,6 +2862,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2308,6 +2881,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2322,6 +2899,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -2335,6 +2915,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -2440,6 +3024,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -2456,6 +3044,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2469,6 +3060,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2484,6 +3079,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2498,6 +3097,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2512,6 +3114,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -2525,6 +3131,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -2537,6 +3146,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -2549,6 +3163,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -2563,6 +3180,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -2576,6 +3197,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -2589,6 +3213,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2601,6 +3230,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2613,6 +3245,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2626,6 +3261,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2639,6 +3277,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -2658,6 +3301,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2672,6 +3320,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2686,6 +3339,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2702,6 +3359,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2717,6 +3378,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2731,6 +3395,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2744,6 +3411,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2757,6 +3427,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2771,6 +3447,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2785,6 +3465,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2804,6 +3487,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2816,6 +3503,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2828,6 +3518,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2842,6 +3535,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2857,6 +3555,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2869,6 +3571,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2881,6 +3587,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2893,6 +3602,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2907,6 +3619,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2925,6 +3641,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2939,6 +3660,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2953,6 +3677,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2966,6 +3694,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2980,6 +3711,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2994,6 +3731,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3007,6 +3748,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -3021,6 +3767,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3033,6 +3782,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -3051,6 +3803,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -3067,6 +3824,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -3084,6 +3845,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -3099,6 +3865,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -3113,6 +3885,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -3128,6 +3904,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Same wake time every day, weekends included (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -3143,6 +3923,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Cool, dark room; screens off before bed (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -3156,6 +3939,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
+  - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
+  - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
