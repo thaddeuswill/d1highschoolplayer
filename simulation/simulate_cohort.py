@@ -242,13 +242,19 @@ def why_not(seed, reps=300):
     return dict(non_signees=miss / tot, below_cutoff=below / miss, ineligible=inel / miss, near_miss=near / tot)
 
 
+SUFFIX = ''
+
+
 def pct(x, d=1): return f'{100 * x:.{d}f}%'
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--reps', type=int, default=300); ap.add_argument('--seed', type=int, default=7)
+    ap = argparse.ArgumentParser(); ap.add_argument('--reps', type=int, default=300); ap.add_argument('--seed', type=int, default=7); ap.add_argument('--adh', type=float, default=None, help='mean adherence, e.g. 0.8')
     a = ap.parse_args()
     R = a.reps
+    global SUFFIX
+    if a.adh is not None:
+        PARAMS['adh_mean'] = a.adh; SUFFIX = f'_adh{int(round(a.adh * 100))}'
     res, pace, extra, calib = run(R, a.seed)
     summ = {}
     for arm in res:
@@ -283,9 +289,9 @@ def main():
     out = dict(params={k: (v if not isinstance(v, dict) else {str(kk): vv for kk, vv in v.items()}) for k, v in PARAMS.items()}, reps=R, seed=a.seed, summary=summ, lift=lift, lift_ci=lift_ci,
                pace=pace_tab, eligible=elig, gpa_ge_3=gpa, mean_training_share=adh_eff, calibration=cal, brier=brier, brier_baseline=brier0,
                share_model_p75_without_offers=float(top.mean()), max_model_p_d1=float(pred[:, 1].max()), grid=grid)
-    json.dump(out, open(os.path.join(OUT, 'results.json'), 'w'), indent=1)
+    json.dump(out, open(os.path.join(OUT, 'results' + SUFFIX + '.json'), 'w'), indent=1)
     out['why_not'] = why_not(a.seed)
-    json.dump(out, open(os.path.join(OUT, 'results.json'), 'w'), indent=1)
+    json.dump(out, open(os.path.join(OUT, 'results' + SUFFIX + '.json'), 'w'), indent=1)
     write_report(out)
     print('D1 signees per 100 (mean, 90% range): control', f"{summ['control']['d1']['mean']:.2f}", f"[{summ['control']['d1']['p05']:.0f}-{summ['control']['d1']['p95']:.0f}]",
           '| playbook', f"{summ['playbook']['d1']['mean']:.2f}", f"[{summ['playbook']['d1']['p05']:.0f}-{summ['playbook']['d1']['p95']:.0f}]")
@@ -346,7 +352,7 @@ def write_report(o):
     L.append('- The cohort has the position mix of a typical roster, not a recruited group; real players self-select, coaches change, injuries and transfers are richer than modelled, and recruiting depends on the school and the year.')
     L.append('- No claim here is evidence about real players. To test the playbook you need real athletes logging real results in `trackers/`; `tools/funnel.py` and `tools/test_against_recruits.js` are the places to compare.')
     L.append('- Re-run with different assumptions: edit `PARAMS` at the top of `simulation/simulate_cohort.py`.')
-    open(os.path.join(OUT, 'REPORT.md'), 'w').write('\n'.join(L) + '\n')
+    open(os.path.join(OUT, 'REPORT' + SUFFIX + '.md'), 'w').write('\n'.join(L) + '\n')
 
 
 if __name__ == '__main__':
