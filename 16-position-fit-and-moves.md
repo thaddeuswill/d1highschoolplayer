@@ -12,6 +12,8 @@ node tools/posfit.js --grade 10 --week 36 --height 6-3 --weight 235 --forty 5.0 
 
 Inputs: grade, week (use a test week: 20, 36 or 47), height (ft-in), weight, laser 40, vertical, 5-10-5 (`--agility`), wingspan, and optional `--throwvel` (needed to score QB) and `--bench`. `--current` is the position now played. It prints each position's P(D1) from metrics alone (no academics or exposure), the same number adjusted for wingspan, how many metrics are at or above the D1 25th-percentile line for that position, and a recommendation. K, P and LS are not scored here; they are chosen by kicking and snapping skill (see `positions/K-P-LS.md`).
 
+**On the roadmap pages:** both `site/index.html` and `site/combined/index.html` have a "Position fit" card (same logic, `calculator/posfit.js`). "Fill from my page" copies your position, grade and any numbers you've entered or logged. Rebuild with `node tools/build_site_data.js && node tools/build_combined.js`.
+
 ## What it looks at
 
 | Piece | How it is used |
