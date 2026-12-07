@@ -33,6 +33,7 @@ function sends(grade, w) {
   if (grade === 11) return inS ? 3 : (w <= 44 ? 5 : 0);
   return w <= 16 ? 3 : (w >= 19 && w <= 35 ? 2 : 0);
 }
+const { campLines } = require('./camps_week.js');
 function recruit(pos, grade, week) {
   const o = [], n = sends(grade, week), inS = week <= 16;
   // ---- contacts
@@ -48,7 +49,6 @@ function recruit(pos, grade, week) {
   if (grade >= 10 && week % 6 === 4) o.push('Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py');
   if (grade >= 10 && !inS && (week >= 17 && week <= 22)) o.push('Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)');
   if (grade >= 10 && week >= 27 && week <= 32) o.push('Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice');
-  if (grade >= 10 && week >= 46 && week <= 49) o.push('Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)');
   if (grade >= 10 && week === 46) o.push('Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call');
   if (grade >= 11 && week >= 21 && week <= 44 && week % 4 === 1) o.push('Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)');
   if (grade === 12 && week >= 1 && week <= 16 && week % 4 === 0) o.push('Offers: ask where you rank at your position and the deadline; get any offer in writing and confirm it with the school\'s compliance office (131-133). Decision trees: 06 T3, T6, T12');
@@ -66,6 +66,7 @@ function recruit(pos, grade, week) {
   if ([21, 37, 48].includes(week)) o.push('Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)');
   if (week >= 17 && week <= 44 && week % 5 === 1) o.push('Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)');
   if (week >= 46 && week <= 49) o.push('Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you');
+  campLines(pos, grade, week).forEach((t) => o.push(t));
   return o;
 }
 module.exports = { recruit, sends };

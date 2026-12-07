@@ -70,6 +70,12 @@ function daily(grade, week, phase, test, deload) {
     o.push(`${d(4)}: ${week === 45 ? 'deload: short lift or mobility only' : 'short lift' + lite}; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)`);
     o.push(`${d(5)}: ${week >= 46 && week <= 49 ? 'CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours' : 'camp simulation or position skills; film clips'}`);
   }
+  if (grade >= 10 && grade <= 11) {
+    if (week === 30) o.push(`${d(2)}: CAMPS: send the camp-info emails to every shortlisted position coach today (dates, fee, staff list, reps per player)`);
+    if (week === 38) o.push(`${d(0)}: CAMPS: register for every camp that passed the worth-it check, and record it in trackers/camps.csv`);
+    if (week >= 46 && week <= 49) { o.push(`${d(5)}: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager`); o.push(`${d(6)}: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv`); }
+    if (week === 50) o.push(`${d(0)}: CAMPS: review each camp: coaching quality, replies, cost; decide whether any more camps are worth the money`);
+  }
   o.push(`${d(6)}: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one`);
   const a = iso(day(week, 0)), b = iso(day(week, 6));
   EV.filter((e) => e[0] >= a && e[0] <= b && grade >= e[1]).forEach((e) => {

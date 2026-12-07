@@ -1319,6 +1319,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Camps: grade 9 is for learning only. Coaches rarely evaluate freshmen at camps, so go to a camp only if it is cheap, local and your coach recommends it; spend first on film, a trainer and grades (11)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -1943,6 +1944,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Camps: review last summer's camp log (trackers/camps.csv): which staffs replied after camp; those go to the top of the contact list
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Wind adjustments
   - *Look for:* A repeatable pressure routine (23)
@@ -2833,6 +2835,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Camps: start the camp shortlist now (week of Jan 25): rank the target and foundation schools that have replied; the types that fit a P are specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -2971,6 +2974,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Feb 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Feb 26: lift C (deload: cut sets and reps by about a third)
   - *Day by day:* Sat Feb 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Wed Feb 24: CAMPS: send the camp-info emails to every shortlisted position coach today (dates, fee, staff list, reps per player)
   - *Day by day:* Sun Feb 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -2979,6 +2983,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Camps: week of Feb 22: email each shortlisted position coach: ask for 2027 camp dates, fee, the position-group coaches on the field and the reps per player, in writing
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -3116,6 +3121,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -3151,6 +3157,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -3192,6 +3199,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -3227,6 +3235,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -3255,6 +3264,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Apr 22: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Apr 23: lift C
   - *Day by day:* Sat Apr 24: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Mon Apr 19: CAMPS: register for every camp that passed the worth-it check, and record it in trackers/camps.csv
   - *Day by day:* Sun Apr 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -3262,6 +3272,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Camps: week of Apr 19: register for every camp that passed the check, pay deposits only after the staff list is confirmed in writing, and log it in trackers/camps.csv; ask each camp whether spots are limited
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -3295,6 +3306,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -3332,6 +3344,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -3368,6 +3381,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -3404,6 +3418,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -3439,6 +3454,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -3473,6 +3489,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (week of May 31: final readiness check).
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -3511,6 +3528,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Camps: week of Jun 7 is the deload before the camp run: short lifts, mobility, sleep; pack the camp bag (cleats for turf and grass, clean gear, ID, NCAA ID printed)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Directional control, especially inside the 20
@@ -3541,17 +3559,20 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jun 17: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jun 18: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jun 19: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jun 19: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jun 20: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jun 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Day by day:* DATED: Tue Jun 15: Calls and texts may begin for players who finished sophomore year (unconfirmed, verify in 00 and 09): decide with a parent who answers
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Wind adjustments
   - *Look for:* A repeatable pressure routine (23)
@@ -3585,15 +3606,18 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jun 24: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jun 25: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jun 26: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jun 26: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jun 27: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jun 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Day by day:* DATED: Sun Jun 27: Last day of the FBS quiet period (camps and campus visits)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Directional control, especially inside the 20
@@ -3624,16 +3648,20 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jul 1: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jul 2: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jul 3: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jul 3: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jul 4: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jul 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Day by day:* DATED: Mon Jun 28: FBS dead period begins Jun 28-Aug 31: no in-person FBS contact; FCS stays quiet to Jul 31
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
+  - *Contacts & film:* Camps: FBS quiet period ended Jun 27, FCS quiet runs to Jul 31, so later camps are likely FCS, D2 or D3; confirm each date with the school
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* A repeatable pressure routine (23)
@@ -3663,14 +3691,18 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jul 8: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jul 9: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jul 10: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jul 10: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jul 11: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jul 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
+  - *Contacts & film:* Camps: FBS quiet period ended Jun 27, FCS quiet runs to Jul 31, so later camps are likely FCS, D2 or D3; confirm each date with the school
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Directional control, especially inside the 20
@@ -3700,12 +3732,14 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jul 15: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jul 16: short lift (deload: cut sets and reps by about a third); pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jul 17: camp simulation or position skills; film clips
+  - *Day by day:* Mon Jul 12: CAMPS: review each camp: coaching quality, replies, cost; decide whether any more camps are worth the money
   - *Day by day:* Sun Jul 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Camps: week of Jul 12: review every camp: which gave real coaching and replies; if none did, stop paying for camps and put the money into film, verified testing and visits (11)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Wind adjustments
   - *Look for:* A repeatable pressure routine (23)
@@ -3739,6 +3773,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Camps: 2-3 weeks after each camp send a follow-up with a new fact (camp result, new numbers, grades) to the staff that coached you (125)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Directional control, especially inside the 20
@@ -3775,6 +3810,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Camps: 2-3 weeks after each camp send a follow-up with a new fact (camp result, new numbers, grades) to the staff that coached you (125)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* A repeatable pressure routine (23)
@@ -3930,6 +3966,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Camps: review last summer's camp log (trackers/camps.csv): which staffs replied after camp; those go to the top of the contact list
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Directional control, especially inside the 20
@@ -4838,6 +4875,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Camps: start the camp shortlist now (week of Jan 25): rank the target and foundation schools that have replied; the types that fit a P are specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -4977,6 +5015,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Feb 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Feb 26: lift C (deload: cut sets and reps by about a third)
   - *Day by day:* Sat Feb 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Wed Feb 24: CAMPS: send the camp-info emails to every shortlisted position coach today (dates, fee, staff list, reps per player)
   - *Day by day:* Sun Feb 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -4985,6 +5024,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Camps: week of Feb 22: email each shortlisted position coach: ask for 2027 camp dates, fee, the position-group coaches on the field and the reps per player, in writing
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5123,6 +5163,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5158,6 +5199,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -5200,6 +5242,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5237,6 +5280,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -5265,6 +5309,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Apr 22: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Apr 23: lift C
   - *Day by day:* Sat Apr 24: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Mon Apr 19: CAMPS: register for every camp that passed the worth-it check, and record it in trackers/camps.csv
   - *Day by day:* Sun Apr 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -5272,6 +5317,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Camps: week of Apr 19: register for every camp that passed the check, pay deposits only after the staff list is confirmed in writing, and log it in trackers/camps.csv; ask each camp whether spots are limited
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5305,6 +5351,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -5342,6 +5389,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5380,6 +5428,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -5416,6 +5465,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5450,6 +5500,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Wind adjustments
   - *Look for:* Plant-leg knee comfort
@@ -5484,6 +5535,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (week of May 31: final readiness check).
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -5523,6 +5575,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Camps: week of Jun 7 is the deload before the camp run: short lifts, mobility, sleep; pack the camp bag (cleats for turf and grass, clean gear, ID, NCAA ID printed)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Wind adjustments
   - *Look for:* A repeatable pressure routine (23)
@@ -5554,17 +5607,20 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jun 17: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jun 18: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jun 19: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jun 19: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jun 20: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jun 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Day by day:* DATED: Tue Jun 15: Calls and texts may begin for players who finished sophomore year (unconfirmed, verify in 00 and 09): decide with a parent who answers
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Directional control, especially inside the 20
@@ -5598,15 +5654,18 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jun 24: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jun 25: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jun 26: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jun 26: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jun 27: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jun 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Day by day:* DATED: Sun Jun 27: Last day of the FBS quiet period (camps and campus visits)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* A repeatable pressure routine (23)
@@ -5637,16 +5696,20 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jul 1: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jul 2: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jul 3: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jul 3: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jul 4: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jul 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Day by day:* DATED: Mon Jun 28: FBS dead period begins Jun 28-Aug 31: no in-person FBS contact; FCS stays quiet to Jul 31
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
+  - *Contacts & film:* Camps: FBS quiet period ended Jun 27, FCS quiet runs to Jul 31, so later camps are likely FCS, D2 or D3; confirm each date with the school
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Operation time from snap to kick
   - *Look for:* Directional control, especially inside the 20
@@ -5676,14 +5739,18 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jul 8: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jul 9: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jul 10: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sat Jul 10: CAMP DAY (if registered for this weekend): wake 3 hours before check-in, eat breakfast, arrive 30 minutes early with ID, NCAA ID and one-pager
+  - *Day by day:* Sun Jul 11: CAMPS: thank-you email with film to every coach you met, sent within 24 hours of the camp; log feedback in trackers/camps.csv
   - *Day by day:* Sun Jul 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
+  - *Contacts & film:* Camps: camp window (Jun 14-Jul 11). At most one camp a weekend, never the day of a test, and 3-5 in total. Types for a P: specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days
+  - *Contacts & film:* Camp day: arrive early, introduce yourself with name, grad year and school, front of the line every rep, ask the position coach one question, thank-you email with film within 24 hours (118-120), log feedback and reps in trackers/camps.csv within 48 hours
+  - *Contacts & film:* Camps: FBS quiet period ended Jun 27, FCS quiet runs to Jul 31, so later camps are likely FCS, D2 or D3; confirm each date with the school
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Wind adjustments
   - *Look for:* A repeatable pressure routine (23)
@@ -5713,12 +5780,14 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Day by day:* Thu Jul 15: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
   - *Day by day:* Fri Jul 16: short lift (deload: cut sets and reps by about a third); pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
   - *Day by day:* Sat Jul 17: camp simulation or position skills; film clips
+  - *Day by day:* Mon Jul 12: CAMPS: review each camp: coaching quality, replies, cost; decide whether any more camps are worth the money
   - *Day by day:* Sun Jul 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Camps: week of Jul 12: review every camp: which gave real coaching and replies; if none did, stop paying for camps and put the money into film, verified testing and visits (11)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Drop consistency and foot contact
   - *Look for:* Directional control, especially inside the 20
@@ -5752,6 +5821,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Camps: 2-3 weeks after each camp send a follow-up with a new fact (camp result, new numbers, grades) to the staff that coached you (125)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* A repeatable pressure routine (23)
@@ -5788,6 +5858,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Camps: 2-3 weeks after each camp send a follow-up with a new fact (camp result, new numbers, grades) to the staff that coached you (125)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Directional control, especially inside the 20
@@ -6605,6 +6676,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Camps: senior-year camps are rare. If you have no offers yet, ask target and foundation staffs whether they host winter or spring prospect days, and check each school's rule on senior prospects (11)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Operation time from snap to kick
   - *Look for:* Hip-flexor and hamstring warm-up, volume capped
@@ -6940,6 +7012,7 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Camps: run the worth-it check (combined page) on any prospect day you were invited to; if you already hold an offer, visit instead of paying for a camp
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hang time and direction over raw distance
   - *Look for:* Plant-leg knee comfort
@@ -7578,7 +7651,6 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
@@ -7621,7 +7693,6 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: inside-the-20 punts (P must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
@@ -7661,7 +7732,6 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: full-speed in-game punts (P must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
@@ -7698,7 +7768,6 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
-  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
   - *Contacts & film:* Film clips to collect this week: camp-style charts with hang time and direction (P must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
