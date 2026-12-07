@@ -10,6 +10,7 @@ const { mind } = require('./mind.js');
 const PG = require('./phaseguide.js');
 const ST = require('./stats.js');
 const RC = require('./recruit.js');
+const DY = require('./daily.js');
 const root = path.join(__dirname, '..');
 fs.mkdirSync(path.join(root, 'roadmap'), { recursive: true });
 
@@ -72,6 +73,7 @@ POS.forEach((pos) => {
         fuel(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload'), g(r, 'weight_d1_target_p50') || '').forEach((t) => { md += `  - *Trainer & food:* ${t}\n`; });
         mind(+g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Sleep & mind:* ${t}\n`; });
         ST.statLines(pos, +g(r, 'grade'), +g(r, 'week')).forEach((t) => { md += `  - *Stats & pace:* ${t}\n`; });
+        DY.daily(+g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Day by day:* ${t}\n`; });
         RC.recruit(pos, +g(r, 'grade'), +g(r, 'week')).forEach((t) => { md += `  - *Contacts & film:* ${t}\n`; });
         lookFor(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'week_of'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload'), g(r, 'action')).forEach((t) => { md += `  - *Look for:* ${t}\n`; });
       });
@@ -95,6 +97,7 @@ r += '## Pick your position\n\n| Position | Guide | Metrics tracked |\n|---|---|
 POS.forEach((p) => { r += `| ${M.POSITIONS[p].name} | [roadmap/${p}.md](roadmap/${p}.md) | ${M.POSITIONS[p].metrics.map((m) => m.label).join(', ')} |\n`; });
 r += '\n## The year at a glance (same for every position)\n\nWeek 1 = first week of August. Dates are the 2026-27 calendar.\n\n| Phase | Weeks | Dates | Main job |\n|---|---|---|---|\n';
 r += '| In-season | 1-16 | Aug 3 - Nov 22 | Play, film, mid-season cutup, outreach emails |\n| Base block | 17-26 | Nov 23 - Jan 31 | Mobility, tempo, technique; **test week 20**; signing window (seniors) |\n| Build block | 27-44 | Feb 1 - Jun 6 | Strength + speed; **test week 36**; spring evaluation; camp registration |\n| Peak block | 45-52 | Jun 7 - Aug 1 | Deload, camps, **test week 47**, verified numbers |\n\n';
+r += 'Camps and where else to spend the money: `11-camps-and-resources.md` (with the camp worth-it check on the combined page). Every weekly line has a **Day by day** block with exact dates.\n\n';
 r += '**Test weeks:** 20 (mid-Dec), 36 (early Apr), 47 (late Jun). **Deload weeks:** every 5th week from week 25 (25, 30, 35, 40, 45, 50) except test weeks.\n\n';
 r += '**Recruiting milestones by week** (all in each position guide): wk 1 update film bio and confirm NCAA cores; wk 10 mid-season cutup; wk 16 season highlight + 2 full games; wk 18 early signing window (seniors); wk 19 send full-season tape (grades 10-11); wk 35 request final athletics certification (seniors, Apr 1); wk 38 register for summer camps; wk 46 camp window, thank-you within 24 hours.\n\n';
 r += '## Senior-year gate numbers (grade 12, week 1): worst OK / **target** / stretch\n\nFor athletes who go on to sign D1. Compare with `calculator/index.html`.\n\n| Position | Metrics (see each guide for units) |\n|---|---|\n';

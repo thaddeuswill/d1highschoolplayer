@@ -29,6 +29,8 @@ Week 1 = first week of August. Dates are the 2026-27 calendar.
 | Build block | 27-44 | Feb 1 - Jun 6 | Strength + speed; **test week 36**; spring evaluation; camp registration |
 | Peak block | 45-52 | Jun 7 - Aug 1 | Deload, camps, **test week 47**, verified numbers |
 
+Camps and where else to spend the money: `11-camps-and-resources.md` (with the camp worth-it check on the combined page). Every weekly line has a **Day by day** block with exact dates.
+
 **Test weeks:** 20 (mid-Dec), 36 (early Apr), 47 (late Jun). **Deload weeks:** every 5th week from week 25 (25, 30, 35, 40, 45, 50) except test weeks.
 
 **Recruiting milestones by week** (all in each position guide): wk 1 update film bio and confirm NCAA cores; wk 10 mid-season cutup; wk 16 season highlight + 2 full games; wk 18 early signing window (seniors); wk 19 send full-season tape (grades 10-11); wk 35 request final athletics certification (seniors, Apr 1); wk 38 register for summer camps; wk 46 camp window, thank-you within 24 hours.

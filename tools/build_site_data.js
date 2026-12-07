@@ -10,6 +10,7 @@ const { mind } = require('./mind.js');
 const PG = require('./phaseguide.js');
 const ST = require('./stats.js');
 const RC = require('./recruit.js');
+const DY = require('./daily.js');
 const root = path.join(__dirname, '..');
 function splitCSV(line) { const o = []; let c = '', q = false; for (const ch of line) { if (ch === '"') q = !q; else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
 const SHORT = { height: 'Height', weight: 'Weight', forty: '40-yd', vertical: 'Vertical', agility: '5-10-5', bench: 'Bench', throwvel: 'Velocity', fgrange: 'FG range', fgpct: 'FG %', touchback: 'Touchbacks', puntdist: 'Punt dist', hang: 'Hang time', optime: 'Op time', snaptime: 'Snap time', snapacc: 'Accuracy' };
@@ -19,6 +20,7 @@ const out = { generated: 'tools/build_site_data.js', cols: ['peer', 'floor', 'p2
   'Base block': 'Mobility 15 min/day, tempo runs, technique. 3-4 lifts a week at 8-12 reps with tempo eccentrics and single-leg work. Two acceleration sessions a week at 10-20 m.',
   'Build block': 'Strength and power: 3 lifts a week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust). Sprints to 30 m twice a week. Position-specific intervals. Track season.',
   'Peak block': 'Max power and camp readiness: 3 lifts a week at 2-5 reps with jumps and contrast sets. Flying 20s and 5-10-5 work. Camp simulation days. Deload the week before camps.' }, pos: {} };
+const seenDays = {};
 Object.keys(M.POSITIONS).forEach((pos) => {
   const L = fs.readFileSync(path.join(root, 'weekly', pos + '.csv'), 'utf8').split('\n').filter(Boolean);
   const h = splitCSV(L[0]); const metrics = M.POSITIONS[pos].metrics;
@@ -27,6 +29,7 @@ Object.keys(M.POSITIONS).forEach((pos) => {
     const c = splitCSV(l);
     const r = [+c[ix('grade')], +c[ix('week')], c[ix('week_of')], c[ix('phase')], c[ix('test_week')] ? 1 : 0, c[ix('deload')] ? 1 : 0, c[ix('action')]];
     metrics.forEach((m) => ['age_peer_avg', 'd1_floor_p10', 'd1_p25', 'd1_target_p50', 'd1_p75', 'd1_stretch_p90', 'p4_target'].forEach((k) => r.push(c[ix(m.id + '_' + k)])));
+    if (!seenDays[r[0] + '|' + r[1]]) seenDays[r[0] + '|' + r[1]] = DY.daily(r[0], r[1], r[3], r[4], r[5]);
     r.push(acad(r[0], r[1]));
     const wi = metrics.findIndex((m) => m.id === 'weight');
     r.push(fuel(pos, r[0], r[1], r[3], r[4], r[5], wi >= 0 ? r[7 + wi * 7 + 3] : ''));
@@ -39,5 +42,6 @@ Object.keys(M.POSITIONS).forEach((pos) => {
   const stat = {}; rows.forEach((r) => { stat[r[0] + '|' + r[1]] = ST.statLines(pos, r[0], r[1]); });
   out.pos[pos] = { recruit, stat, statDefs: ST.pageDefs(pos), phaseGuide, name: M.POSITIONS[pos].name, key: KEY[pos], metrics: metrics.map((m) => ({ id: m.id, label: m.label, short: SHORT[m.id], unit: m.unit, dir: m.dir })), rows };
 });
+out.days = seenDays;
 fs.writeFileSync(path.join(root, 'site', 'roadmap-data.json'), JSON.stringify(out));
 console.log('site/roadmap-data.json', fs.statSync(path.join(root, 'site', 'roadmap-data.json')).size, 'bytes');

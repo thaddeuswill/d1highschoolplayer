@@ -50,6 +50,7 @@
   .look.mind{border-left-color:#7a5cc9;background:rgba(122,92,201,.08)}
   .look.stat{border-left-color:#d4572a;background:rgba(212,87,42,.08)}
   .look.rec{border-left-color:#1c8aa8;background:rgba(28,138,168,.08)}
+  .look.day{border-left-color:#444;background:rgba(100,100,100,.09)}
 </style>
 </head>
 <body>
@@ -112,6 +113,21 @@
     </div>
 
     <section class="card" id="weekCard"></section>
+    <section class="card" id="campCard">
+      <h2>Is this camp worth the money?</h2>
+      <p class="note">A plan-rule scorecard (not NCAA data). Answer about one specific camp. Go, maybe or skip, plus what to ask first and what to spend on instead.</p>
+      <div class="grid2" style="gap:10px">
+        <label>Camp type <select id="cc_type"></select></label>
+        <label>School tier <select id="cc_tier"><option value="target">Target</option><option value="foundation">Foundation</option><option value="reach">Reach</option><option value="none">Not on my list</option></select></label>
+        <label>Invitation <select id="cc_invite"><option value="open">Open registration, no contact</option><option value="replied">Coach has replied to me</option><option value="invite">Personal invite from the position coach</option></select></label>
+        <label>Staff on the field <select id="cc_staff"><option value="unknown">Unknown</option><option value="hosting">School hosting coaches my position</option><option value="attending">Named staffs for my position listed</option><option value="none">No college coaches</option></select></label>
+        <label>Total cost ($: camp + travel + lodging) <input id="cc_cost" type="number" min="0" value="300"></label>
+        <label><input id="cc_ready" type="checkbox" checked> Verified numbers and film are ready</label>
+      </div>
+      <button id="cc_go" class="btn" style="margin-top:8px">Check this camp</button>
+      <div id="cc_out" style="margin-top:10px"></div>
+    </section>
+
 
     <section class="card">
       <h2>Pace chart · all four years</h2>
@@ -137,6 +153,22 @@
 <script>
 /*MODEL*/
 </script>
+<script>
+/*CAMPS*/
+</script>
+<script>
+(function(){
+  const $=id=>document.getElementById(id),esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  $('cc_type').innerHTML=Object.keys(CampCheck.TYPES).map(k=>`<option value="${k}">${esc(CampCheck.TYPES[k].label)}</option>`).join('');
+  $('cc_go').addEventListener('click',()=>{
+    let grade=9;try{grade=JSON.parse(localStorage.getItem('cm_state')||'{}').grade||11;}catch(e){grade=11;}
+    const r=CampCheck.evaluate({type:$('cc_type').value,tier:$('cc_tier').value,invite:$('cc_invite').value,staff:$('cc_staff').value,cost:$('cc_cost').value,ready:$('cc_ready').checked,grade});
+    const cls=r.verdict==='GO'?'c-good':r.verdict==='MAYBE'?'c-warn':'c-bad';
+    $('cc_out').innerHTML=`<div class="big2"><span class="chip ${cls}">${r.verdict}</span> score ${r.score} (7+ go, 4-6 maybe, under 4 skip; grade ${grade} from the page)</div><ul>${r.reasons.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><b>Ask before paying</b><ul>${r.ask.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`+(r.instead.length?`<b>Spend on this instead</b><ul>${r.instead.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`:'');
+  });
+})();
+</script>
+
 <script>
 (function(){
   const M=window.D1Model; const $=(id)=>document.getElementById(id);
@@ -212,6 +244,7 @@
   const stEsc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
   function stLoad(){try{return JSON.parse(localStorage.getItem(ST_KEY)||'{}');}catch(e){return {};}}
   function stFmt(x,d){return (+x.toFixed(d.dec===0?0:d.dec)).toString();}
+  function dayBlock(grade,w){const L=((D.days||{})[grade+'|'+w])||[];return '<div class="look day"><b>Day by day this week (exact dates)</b><ul>'+L.map(x=>'<li'+(x.startsWith('DATED:')?' style="font-weight:600"':'')+'>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
   function rcBlock(pos,grade,w){const L=((D.pos[pos].recruit||{})[grade+'|'+w])||[];return '<div class="look rec"><b>Recruiting contacts &amp; film this week</b><ul>'+L.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
   function stBlock(pos,grade,w){
     const PD=D.pos[pos]; const lines=(PD.stat||{})[grade+'|'+w]||[]; const SD=PD.statDefs; const gi=SD.games.indexOf(w);
@@ -246,6 +279,7 @@
       h+=`<tr><td>${mt.label} (${mt.unit})</td><td><b>${Number.isNaN(x)?'–':fmt(mt,x)}</b></td><td>${mv(r,i,'peer')}</td><td>${mv(r,i,'floor')}</td><td><b>${mv(r,i,'target')}</b></td><td>${mv(r,i,'stretch')}</td><td>${mv(r,i,'p4')}</td><td>${s==='–'?'':`<span class="chip ${c}">${s}</span>`}</td></tr>`;
       const hint=$('h_'+mt.id);if(hint)hint.textContent='D1 target this week: '+mv(r,i,'target');});
     h+='</table></div>';
+    h+=dayBlock(state.grade,w);
     h+=stBlock(state.pos,state.grade,w);
     h+=rcBlock(state.pos,state.grade,w);
     const ac=r[r.length-4];

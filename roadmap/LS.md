@@ -59,6 +59,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 4: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 5: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 6: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 7: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 8: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -84,6 +92,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 11: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 12: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 13: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 14: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 15: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -108,6 +124,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 18: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 19: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 20: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 21: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 22: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -133,6 +157,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 25: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 26: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 27: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 28: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 29: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -162,6 +194,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 1: 0.1 tkl (floor 0.1, stretch 0.2)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 31: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 1: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 2: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 3: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 4: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 5: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -190,6 +230,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 2: 0 bad (worst OK 0.1, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 2: 0.3 tkl (floor 0.2, stretch 0.4)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 7: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 8: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 9: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 10: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 11: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 12: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -216,6 +264,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 3: 0 bad (worst OK 0.2, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 3: 0.4 tkl (floor 0.3, stretch 0.6)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 14: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 15: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 16: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 17: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 18: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 19: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -243,6 +299,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 4: 0 bad (worst OK 0.2, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 4: 0.6 tkl (floor 0.4, stretch 0.8)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 21: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 22: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 23: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 24: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 25: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 26: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -269,6 +333,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 5: 0 bad (worst OK 0.3, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 5: 0.8 tkl (floor 0.5, stretch 1)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 28: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 29: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 30: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 1: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 2: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 3: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -298,6 +370,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 6: 0 bad (worst OK 0.3, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 6: 0.9 tkl (floor 0.6, stretch 1.2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 5: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 6: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 7: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 8: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 9: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 10: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -324,6 +404,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 7: 0 bad (worst OK 0.4, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 7: 1.1 tkl (floor 0.7, stretch 1.4)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 12: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 13: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 14: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 15: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 16: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 17: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -351,6 +439,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 8: 0 bad (worst OK 0.4, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 8: 1.2 tkl (floor 0.8, stretch 1.6)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 19: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 20: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 21: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 22: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 23: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 24: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -377,6 +473,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 9: 0 bad (worst OK 0.5, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 9: 1.3 tkl (floor 0.9, stretch 1.8)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 26: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 27: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 28: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 29: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 30: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 31: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -403,6 +507,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 10: 0 bad (worst OK 0.5, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.1 (floor 0.1, stretch 0.2); season pace after game 10: 1.5 tkl (floor 1.1, stretch 2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 2: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 3: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 4: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Nov 5: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 6: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Nov 7: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 8: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -428,6 +540,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 9: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 10: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 11: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Nov 12: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 13: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 14: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 15: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -455,6 +575,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 16: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 17: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 18: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Nov 19: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 20: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 21: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 22: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -488,6 +616,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Nov 24: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Nov 25: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Nov 26: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 27: lift C; film clips for the week
+  - *Day by day:* Sat Nov 28: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Nov 29: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -512,6 +648,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 1: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 2: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Dec 3: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 4: lift C; film clips for the week
+  - *Day by day:* Sat Dec 5: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -536,6 +680,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 8: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 9: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Dec 10: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 11: lift C; film clips for the week
+  - *Day by day:* Sat Dec 12: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -564,6 +716,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 15: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 16: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing: 40, vertical, 5-10-5, weight, height; record every number
+  - *Day by day:* Thu Dec 17: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 18: lift C; film clips for the week
+  - *Day by day:* Sat Dec 19: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -589,6 +749,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 22: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 23: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Dec 24: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 25: lift C; film clips for the week
+  - *Day by day:* Sat Dec 26: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -614,6 +782,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 29: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 30: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Dec 31: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 1: lift C; film clips for the week
+  - *Day by day:* Sat Jan 2: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 3: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -636,6 +812,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 5: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 6: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Jan 7: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 8: lift C; film clips for the week
+  - *Day by day:* Sat Jan 9: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 10: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -659,6 +843,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 12: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 13: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Jan 14: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 15: lift C; film clips for the week
+  - *Day by day:* Sat Jan 16: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 17: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -684,6 +876,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
+  - *Day by day:* Tue Jan 19: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 20: 15-minute block: follow-ups and replies only (no first emails); lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jan 21: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 22: lift C (deload: cut sets and reps by about a third); film clips for the week
+  - *Day by day:* Sat Jan 23: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 24: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -707,6 +907,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 26: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 27: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Jan 28: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 29: lift C; film clips for the week
+  - *Day by day:* Sat Jan 30: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 31: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -737,6 +945,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 3: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Feb 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 5: lift C
+  - *Day by day:* Sat Feb 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -759,6 +975,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 10: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Feb 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 12: lift C
+  - *Day by day:* Sat Feb 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -781,6 +1005,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 17: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Feb 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 19: lift C
+  - *Day by day:* Sat Feb 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -805,6 +1037,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Feb 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 24: 15-minute block: follow-ups and replies only (no first emails); lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Feb 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 26: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Feb 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -830,6 +1070,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 3: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Mar 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 5: lift C
+  - *Day by day:* Sat Mar 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -853,6 +1101,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 10: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 12: lift C
+  - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -875,6 +1131,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 17: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 19: lift C
+  - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -897,6 +1161,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 24: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Mar 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 26: lift C
+  - *Day by day:* Sat Mar 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -921,6 +1193,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Mar 30: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 31: 15-minute block: follow-ups and replies only (no first emails); lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Apr 1: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 2: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Apr 3: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -950,6 +1230,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 6: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 7: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing, full battery; record every number
+  - *Day by day:* Thu Apr 8: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 9: lift C
+  - *Day by day:* Sat Apr 10: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -975,6 +1263,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 13: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 14: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 16: lift C
+  - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1000,6 +1296,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 20: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 21: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Apr 22: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 23: lift C
+  - *Day by day:* Sat Apr 24: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1022,6 +1326,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 27: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 28: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Apr 29: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 30: lift C
+  - *Day by day:* Sat May 1: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 2: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1048,6 +1360,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue May 4: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 5: 15-minute block: follow-ups and replies only (no first emails); lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu May 6: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 7: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat May 8: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1073,6 +1393,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 11: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 12: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 14: lift C
+  - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1098,6 +1426,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 18: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 19: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu May 20: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 21: lift C
+  - *Day by day:* Sat May 22: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1122,6 +1458,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 25: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 26: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu May 27: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 28: lift C
+  - *Day by day:* Sat May 29: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1145,6 +1489,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Jun 1: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Jun 2: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Jun 3: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Jun 4: lift C
+  - *Day by day:* Sat Jun 5: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Jun 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1174,6 +1526,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jun 8: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 9: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jun 10: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 11: deload: short lift or mobility only; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 12: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jun 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1200,6 +1560,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 15: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 16: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jun 17: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 18: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 19: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1230,6 +1598,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 22: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 23: TEST DAY (assumed Wednesday): pre-camp numbers, same surface, shoes and time of day, laser timing; post verified results
+  - *Day by day:* Thu Jun 24: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 25: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 26: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1257,6 +1633,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 29: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 30: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 1: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 2: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 3: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1285,6 +1669,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 6: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 7: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 8: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 9: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 10: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1312,6 +1704,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jul 13: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 14: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jul 15: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 16: short lift (deload: cut sets and reps by about a third); pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 17: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1336,6 +1736,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 20: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 21: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 22: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 23: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 24: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1360,6 +1768,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 27: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 28: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 29: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 30: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 31: camp simulation or position skills; film clips
+  - *Day by day:* Sun Aug 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
@@ -1470,6 +1886,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 4: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 5: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 6: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 7: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 8: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1496,6 +1920,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 11: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 12: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 13: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 14: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 15: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1521,6 +1953,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 18: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 19: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 20: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 21: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 22: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1548,6 +1988,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 25: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 26: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Aug 27: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 28: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 29: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1580,6 +2028,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 1: 0.2 tkl (floor 0.2, stretch 0.3)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 31: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 1: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 2: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 3: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 4: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 5: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Aug 31: Last day of the August dead period: coaches cannot meet you in person or take visits (FBS and FCS)
+  - *Day by day:* DATED: Tue Sep 1: Evaluation period begins (FBS and FCS): coaches may watch games and practices but not meet you off campus
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1610,6 +2068,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 2: 0 bad (worst OK 0.2, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 2: 0.4 tkl (floor 0.3, stretch 0.6)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 7: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 8: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 9: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 10: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 11: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 12: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1637,6 +2103,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 3: 0 bad (worst OK 0.2, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 3: 0.7 tkl (floor 0.5, stretch 0.9)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 14: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 15: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 16: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 17: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 18: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 19: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1665,6 +2139,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 4: 0 bad (worst OK 0.3, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 4: 0.9 tkl (floor 0.6, stretch 1.2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 21: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 22: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 23: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Sep 24: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 25: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 26: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1692,6 +2174,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 5: 0 bad (worst OK 0.4, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 5: 1.1 tkl (floor 0.8, stretch 1.5)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 28: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 29: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 30: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 1: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 2: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 3: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1723,6 +2213,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 6: 0 bad (worst OK 0.5, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 6: 1.3 tkl (floor 0.9, stretch 1.8)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 5: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 6: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 7: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 8: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 9: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 10: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1752,6 +2250,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 7: 0 bad (worst OK 0.5, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 7: 1.6 tkl (floor 1.1, stretch 2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 12: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 13: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 14: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 15: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 16: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 17: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1781,6 +2287,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 8: 0 bad (worst OK 0.6, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 8: 1.8 tkl (floor 1.3, stretch 2.3)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 19: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 20: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 21: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 22: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 23: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 24: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1808,6 +2322,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 9: 0 bad (worst OK 0.7, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 9: 2 tkl (floor 1.4, stretch 2.6)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 26: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 27: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 28: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Oct 29: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 30: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 31: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1835,6 +2357,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 10: 0 bad (worst OK 0.8, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.2 (floor 0.2, stretch 0.3); season pace after game 10: 2.3 tkl (floor 1.6, stretch 2.9)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 2: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 3: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 4: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Nov 5: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 6: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Nov 7: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 8: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1861,6 +2391,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 9: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 10: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 11: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Nov 12: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 13: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 14: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 15: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1889,6 +2427,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 16: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 17: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 18: 15-minute block: follow-ups and replies only (no first emails); second lift, lighter
+  - *Day by day:* Thu Nov 19: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 20: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 21: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 22: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1924,6 +2470,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Nov 24: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Nov 25: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Nov 26: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 27: lift C; film clips for the week
+  - *Day by day:* Sat Nov 28: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Nov 29: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Nov 29: Last day of the fall evaluation period (FBS and FCS)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1951,6 +2506,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 1: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 2: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Dec 3: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 4: lift C; film clips for the week
+  - *Day by day:* Sat Dec 5: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Nov 30: Dead period begins (FBS to Dec 31; FCS to Dec 3): no in-person contact or visits
+  - *Day by day:* DATED: Fri Dec 4: FCS contact period begins Dec 4-18: FCS coaches may meet you in person (FBS stays dead until Jan 1)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -1978,6 +2543,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 8: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 9: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Dec 10: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 11: lift C; film clips for the week
+  - *Day by day:* Sat Dec 12: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2010,6 +2583,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 15: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 16: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing: 40, vertical, 5-10-5, weight, height; record every number
+  - *Day by day:* Thu Dec 17: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 18: lift C; film clips for the week
+  - *Day by day:* Sat Dec 19: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Fri Dec 18: FCS contact period ends (the NCAA PDF prints Dec 18 twice; treat Dec 19-20 as quiet and Dec 21 on as dead)
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2038,6 +2620,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 22: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 23: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Dec 24: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 25: lift C; film clips for the week
+  - *Day by day:* Sat Dec 26: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2066,6 +2656,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 29: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 30: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Dec 31: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 1: lift C; film clips for the week
+  - *Day by day:* Sat Jan 2: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 3: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Fri Jan 1: Quiet period (both): coaches may meet you only on their campus
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2093,6 +2692,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 5: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 6: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Jan 7: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 8: lift C; film clips for the week
+  - *Day by day:* Sat Jan 9: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 10: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2120,6 +2727,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 12: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 13: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Jan 14: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 15: lift C; film clips for the week
+  - *Day by day:* Sat Jan 16: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 17: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Jan 14: CONTACT PERIOD begins Jan 14-31 (FBS and FCS): coaches may visit your school and meet you in person
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2147,6 +2763,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
+  - *Day by day:* Tue Jan 19: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 20: 15-minute recruiting block: 3 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jan 21: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 22: lift C (deload: cut sets and reps by about a third); film clips for the week
+  - *Day by day:* Sat Jan 23: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 24: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2173,6 +2797,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 26: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 27: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Jan 28: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 29: lift C; film clips for the week
+  - *Day by day:* Sat Jan 30: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 31: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Jan 31: Contact period ends today
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2206,6 +2839,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 3: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Feb 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 5: lift C
+  - *Day by day:* Sat Feb 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Feb 1: Dead period begins (both): no in-person contact or visits
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2231,6 +2873,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 10: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Feb 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 12: lift C
+  - *Day by day:* Sat Feb 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2257,6 +2907,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 17: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Feb 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 19: lift C
+  - *Day by day:* Sat Feb 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2286,6 +2944,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Feb 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 24: 15-minute recruiting block: 3 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Feb 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 26: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Feb 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2315,6 +2981,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 3: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Mar 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 5: lift C
+  - *Day by day:* Sat Mar 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Mar 1: Quiet period begins (both): coach contact only on campus
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2341,6 +3016,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 10: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 12: lift C
+  - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2366,6 +3049,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 17: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 19: lift C
+  - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2390,6 +3081,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 24: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Mar 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 26: lift C
+  - *Day by day:* Sat Mar 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2417,6 +3116,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Mar 30: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 31: 15-minute recruiting block: 3 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Apr 1: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 2: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Apr 3: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Mar 29: CONTACT PERIOD begins Mar 29-May 23 (both): best spring window for coaches to see you
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2449,6 +3157,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 6: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 7: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing, full battery; record every number
+  - *Day by day:* Thu Apr 8: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 9: lift C
+  - *Day by day:* Sat Apr 10: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2476,6 +3192,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 13: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 14: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 16: lift C
+  - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2504,6 +3228,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 20: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 21: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Apr 22: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 23: lift C
+  - *Day by day:* Sat Apr 24: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2529,6 +3261,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 27: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 28: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Apr 29: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 30: lift C
+  - *Day by day:* Sat May 1: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 2: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2557,6 +3297,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue May 4: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 5: 15-minute recruiting block: 3 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu May 6: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 7: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat May 8: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2585,6 +3333,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 11: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 12: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 14: lift C
+  - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2613,6 +3369,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 18: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 19: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu May 20: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 21: lift C
+  - *Day by day:* Sat May 22: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun May 23: Contact period ends today
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2639,6 +3404,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 25: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 26: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu May 27: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 28: lift C
+  - *Day by day:* Sat May 29: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon May 24: Dead period begins May 24-Jun 2 (both): do not expect coach contact
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2664,6 +3438,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Jun 1: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Jun 2: 15-minute recruiting block: 3 first emails; lift B
+  - *Day by day:* Thu Jun 3: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Jun 4: lift C
+  - *Day by day:* Sat Jun 5: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Jun 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Jun 3: Quiet period begins (both): on-campus visits and camps are possible; no off-campus contact. FBS quiet runs to Jun 27, FCS to Jul 31
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -2695,6 +3478,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jun 8: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 9: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jun 10: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 11: deload: short lift or mobility only; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 12: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jun 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2723,6 +3514,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 15: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 16: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jun 17: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 18: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 19: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Tue Jun 15: Calls and texts may begin for players who finished sophomore year (unconfirmed, verify in 00 and 09): decide with a parent who answers
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2758,6 +3558,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 22: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 23: TEST DAY (assumed Wednesday): pre-camp numbers, same surface, shoes and time of day, laser timing; post verified results
+  - *Day by day:* Thu Jun 24: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 25: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 26: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Jun 27: Last day of the FBS quiet period (camps and campus visits)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2788,6 +3597,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 29: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 30: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 1: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 2: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 3: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Jun 28: FBS dead period begins Jun 28-Aug 31: no in-person FBS contact; FCS stays quiet to Jul 31
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2818,6 +3636,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 6: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 7: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 8: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 9: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 10: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2847,6 +3673,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jul 13: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 14: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jul 15: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 16: short lift (deload: cut sets and reps by about a third); pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 17: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2872,6 +3706,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 20: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 21: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 22: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 23: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 24: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -2897,6 +3739,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 2.8
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 27: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 28: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 29: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 30: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 31: camp simulation or position skills; film clips
+  - *Day by day:* Sun Aug 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sat Jul 31: Last day of the FCS quiet period (camps and campus visits)
+  - *Day by day:* DATED: Sun Aug 1: FCS dead period begins Aug 1-22 (FBS dead until Aug 31)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -3009,6 +3861,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 4: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 5: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 6: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 7: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 8: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3036,6 +3896,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 11: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 12: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 13: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 14: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 15: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3062,6 +3930,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 18: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 19: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 20: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 21: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 22: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3090,6 +3966,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 25: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 26: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 27: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 28: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 29: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3123,6 +4007,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 1: 0.3 tkl (floor 0.2, stretch 0.4)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 31: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 1: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 2: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 3: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 4: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 5: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Aug 31: Last day of the August dead period: coaches cannot meet you in person or take visits (FBS and FCS)
+  - *Day by day:* DATED: Tue Sep 1: Evaluation period begins (FBS and FCS): coaches may watch games and practices but not meet you off campus
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3154,6 +4048,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 2: 0 bad (worst OK 0.2, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 2: 0.6 tkl (floor 0.4, stretch 0.7)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 7: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 8: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 9: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 10: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 11: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 12: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3182,6 +4084,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 3: 0 bad (worst OK 0.3, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 3: 0.9 tkl (floor 0.6, stretch 1.1)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 14: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 15: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 16: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 17: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 18: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 19: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3211,6 +4121,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 4: 0 bad (worst OK 0.4, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 4: 1.1 tkl (floor 0.8, stretch 1.5)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 21: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 22: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 23: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 24: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 25: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 26: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3239,6 +4157,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 5: 0 bad (worst OK 0.5, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 5: 1.4 tkl (floor 1, stretch 1.9)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 28: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 29: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 30: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 1: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 2: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 3: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3271,6 +4197,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 6: 0 bad (worst OK 0.6, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 6: 1.7 tkl (floor 1.2, stretch 2.2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 5: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 6: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 7: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 8: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 9: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 10: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3301,6 +4235,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 7: 0 bad (worst OK 0.7, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 7: 2 tkl (floor 1.4, stretch 2.6)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 12: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 13: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 14: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 15: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 16: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 17: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3331,6 +4273,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 8: 0 bad (worst OK 0.8, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 8: 2.3 tkl (floor 1.6, stretch 3)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 19: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 20: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 21: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 22: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 23: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 24: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3359,6 +4309,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 9: 0 bad (worst OK 0.9, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 9: 2.6 tkl (floor 1.8, stretch 3.3)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 26: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 27: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 28: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 29: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 30: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 31: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3387,6 +4345,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 10: 0 bad (worst OK 0.9, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 10: 2.8 tkl (floor 2, stretch 3.7)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 2: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 3: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 4: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Nov 5: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 6: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Nov 7: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 8: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3414,6 +4380,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 9: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 10: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 11: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Nov 12: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 13: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 14: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 15: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3443,6 +4417,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 16: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 17: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 18: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Nov 19: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 20: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 21: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 22: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3479,6 +4461,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Nov 24: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Nov 25: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Nov 26: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 27: lift C; film clips for the week
+  - *Day by day:* Sat Nov 28: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Nov 29: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Nov 29: Last day of the fall evaluation period (FBS and FCS)
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3507,6 +4498,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 1: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 2: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Dec 3: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 4: lift C; film clips for the week
+  - *Day by day:* Sat Dec 5: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Nov 30: Dead period begins (FBS to Dec 31; FCS to Dec 3): no in-person contact or visits
+  - *Day by day:* DATED: Fri Dec 4: FCS contact period begins Dec 4-18: FCS coaches may meet you in person (FBS stays dead until Jan 1)
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3535,6 +4536,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 8: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 9: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Dec 10: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 11: lift C; film clips for the week
+  - *Day by day:* Sat Dec 12: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3567,6 +4576,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 15: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 16: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing: 40, vertical, 5-10-5, weight, height; record every number
+  - *Day by day:* Thu Dec 17: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 18: lift C; film clips for the week
+  - *Day by day:* Sat Dec 19: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Fri Dec 18: FCS contact period ends (the NCAA PDF prints Dec 18 twice; treat Dec 19-20 as quiet and Dec 21 on as dead)
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3595,6 +4613,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 22: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 23: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Dec 24: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 25: lift C; film clips for the week
+  - *Day by day:* Sat Dec 26: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3624,6 +4650,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 29: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 30: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Dec 31: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 1: lift C; film clips for the week
+  - *Day by day:* Sat Jan 2: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 3: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Fri Jan 1: Quiet period (both): coaches may meet you only on their campus
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3651,6 +4686,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 5: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 6: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Jan 7: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 8: lift C; film clips for the week
+  - *Day by day:* Sat Jan 9: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 10: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3678,6 +4721,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 12: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 13: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Jan 14: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 15: lift C; film clips for the week
+  - *Day by day:* Sat Jan 16: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 17: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Jan 14: CONTACT PERIOD begins Jan 14-31 (FBS and FCS): coaches may visit your school and meet you in person
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3705,6 +4757,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
+  - *Day by day:* Tue Jan 19: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 20: 15-minute recruiting block: 5 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jan 21: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 22: lift C (deload: cut sets and reps by about a third); film clips for the week
+  - *Day by day:* Sat Jan 23: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 24: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3732,6 +4792,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 26: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 27: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Jan 28: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 29: lift C; film clips for the week
+  - *Day by day:* Sat Jan 30: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 31: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Jan 31: Contact period ends today
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3765,6 +4834,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 3: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Feb 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 5: lift C
+  - *Day by day:* Sat Feb 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Feb 1: Dead period begins (both): no in-person contact or visits
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3790,6 +4868,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 10: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Feb 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 12: lift C
+  - *Day by day:* Sat Feb 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3816,6 +4902,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 17: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Feb 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 19: lift C
+  - *Day by day:* Sat Feb 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3846,6 +4940,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Feb 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 24: 15-minute recruiting block: 5 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Feb 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 26: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Feb 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3875,6 +4977,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 3: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Mar 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 5: lift C
+  - *Day by day:* Sat Mar 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Mar 1: Quiet period begins (both): coach contact only on campus
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3901,6 +5012,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 10: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 12: lift C
+  - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3926,6 +5045,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 17: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 19: lift C
+  - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3951,6 +5078,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 24: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Mar 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 26: lift C
+  - *Day by day:* Sat Mar 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -3978,6 +5113,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Mar 30: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 31: 15-minute recruiting block: 5 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Apr 1: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 2: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Apr 3: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Mar 29: CONTACT PERIOD begins Mar 29-May 23 (both): best spring window for coaches to see you
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4011,6 +5155,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Late-bloomer protocol check (147): no offers by junior spring is common; extend the plan to a senior summer and the PWO, FCS or D2 path (06 T4)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 6: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 7: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing, full battery; record every number
+  - *Day by day:* Thu Apr 8: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 9: lift C
+  - *Day by day:* Sat Apr 10: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4039,6 +5191,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 13: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 14: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 16: lift C
+  - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4068,6 +5228,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 20: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 21: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Apr 22: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 23: lift C
+  - *Day by day:* Sat Apr 24: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4093,6 +5261,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 27: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 28: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Apr 29: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 30: lift C
+  - *Day by day:* Sat May 1: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 2: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4121,6 +5297,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue May 4: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 5: 15-minute recruiting block: 5 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu May 6: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 7: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat May 8: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4150,6 +5334,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 11: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 12: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 14: lift C
+  - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4179,6 +5371,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 18: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 19: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu May 20: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 21: lift C
+  - *Day by day:* Sat May 22: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun May 23: Contact period ends today
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4204,6 +5405,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 25: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 26: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu May 27: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 28: lift C
+  - *Day by day:* Sat May 29: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon May 24: Dead period begins May 24-Jun 2 (both): do not expect coach contact
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4229,6 +5439,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Jun 1: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Jun 2: 15-minute recruiting block: 5 first emails; lift B
+  - *Day by day:* Thu Jun 3: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Jun 4: lift C
+  - *Day by day:* Sat Jun 5: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Jun 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Jun 3: Quiet period begins (both): on-campus visits and camps are possible; no off-campus contact. FBS quiet runs to Jun 27, FCS to Jul 31
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4261,6 +5480,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jun 8: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 9: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jun 10: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 11: deload: short lift or mobility only; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 12: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jun 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4290,6 +5517,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 15: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 16: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jun 17: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 18: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 19: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Tue Jun 15: Calls and texts may begin for players who finished sophomore year (unconfirmed, verify in 00 and 09): decide with a parent who answers
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4325,6 +5561,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 22: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 23: TEST DAY (assumed Wednesday): pre-camp numbers, same surface, shoes and time of day, laser timing; post verified results
+  - *Day by day:* Thu Jun 24: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 25: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 26: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Jun 27: Last day of the FBS quiet period (camps and campus visits)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4355,6 +5600,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 29: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 30: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 1: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 2: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 3: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Jun 28: FBS dead period begins Jun 28-Aug 31: no in-person FBS contact; FCS stays quiet to Jul 31
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4385,6 +5639,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 6: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 7: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 8: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 9: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 10: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4414,6 +5676,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jul 13: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 14: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jul 15: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 16: short lift (deload: cut sets and reps by about a third); pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 17: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4439,6 +5709,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 20: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 21: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 22: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 23: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 24: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4464,6 +5742,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Bad snaps 0; Snap accuracy 99%; Coverage tackles 3
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 27: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 28: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 29: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 30: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 31: camp simulation or position skills; film clips
+  - *Day by day:* Sun Aug 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sat Jul 31: Last day of the FCS quiet period (camps and campus visits)
+  - *Day by day:* DATED: Sun Aug 1: FCS dead period begins Aug 1-22 (FBS dead until Aug 31)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -4576,6 +5864,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 4: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 5: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 6: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 7: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 8: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4604,6 +5900,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 11: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 12: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 13: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 14: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 15: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4630,6 +5934,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 18: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 19: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 20: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 21: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 22: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4658,6 +5970,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Aug 25: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Aug 26: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Aug 27: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Aug 28: practice or scrimmage: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Aug 29: record one skills clip; recovery work
+  - *Day by day:* Sun Aug 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4692,6 +6012,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 1: 0.3 tkl (floor 0.2, stretch 0.4)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Aug 31: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 1: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 2: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 3: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 4: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 5: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Aug 31: Last day of the August dead period: coaches cannot meet you in person or take visits (FBS and FCS)
+  - *Day by day:* DATED: Tue Sep 1: Evaluation period begins (FBS and FCS): coaches may watch games and practices but not meet you off campus
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4723,6 +6053,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 2: 0 bad (worst OK 0.2, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 2: 0.6 tkl (floor 0.4, stretch 0.8)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 7: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 8: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 9: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 10: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 11: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 12: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4752,6 +6090,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 3: 0 bad (worst OK 0.3, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 3: 0.9 tkl (floor 0.6, stretch 1.2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 14: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 15: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 16: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 17: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 18: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 19: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4782,6 +6128,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 4: 0 bad (worst OK 0.4, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 4: 1.2 tkl (floor 0.8, stretch 1.6)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 21: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 22: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 23: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Sep 24: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Sep 25: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Sep 26: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Sep 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4811,6 +6165,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 5: 0 bad (worst OK 0.5, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 5: 1.5 tkl (floor 1.1, stretch 2)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Sep 28: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Sep 29: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Sep 30: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 1: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 2: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 3: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Oct 1: FAFSA usually opens around this date (unconfirmed, check studentaid.gov): complete it with a parent as soon as it opens
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4843,6 +6206,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 6: 0 bad (worst OK 0.6, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 6: 1.8 tkl (floor 1.3, stretch 2.3)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 5: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 6: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 7: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 8: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 9: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 10: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4873,6 +6244,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 7: 0 bad (worst OK 0.7, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 7: 2.1 tkl (floor 1.5, stretch 2.7)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 12: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 13: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 14: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 15: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 16: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 17: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4904,6 +6283,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 8: 0 bad (worst OK 0.8, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 8: 2.4 tkl (floor 1.7, stretch 3.1)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 19: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 20: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 21: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 22: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 23: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 24: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Oct 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4933,6 +6320,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 9: 0 bad (worst OK 0.9, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 9: 2.7 tkl (floor 1.9, stretch 3.5)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Oct 26: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Oct 27: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Oct 28: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Oct 29: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Oct 30: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Oct 31: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4961,6 +6356,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Stats & pace:* Bad snaps: this game 0 (worst OK 0.1, stretch 0); season pace after game 10: 0 bad (worst OK 1, stretch 0)
   - *Stats & pace:* Snap accuracy: hold near 99% each game (floor 97, stretch 100); the season average should stay there
   - *Stats & pace:* Coverage tackles: this game 0.3 (floor 0.2, stretch 0.4); season pace after game 10: 3 tkl (floor 2.1, stretch 3.9)
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 2: morning weigh-in; film-grade the last game; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 3: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 4: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Nov 5: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 6: GAME NIGHT (assumed Friday): eat a carb-rich meal early in the day, arrive early, lights out on time
+  - *Day by day:* Sat Nov 7: upload the game to Hudl and tag your plays by tonight (within 24 hours); recovery meal and walk
+  - *Day by day:* Sun Nov 8: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -4988,6 +6391,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 9: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 10: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 11: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Nov 12: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 13: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 14: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 15: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5018,6 +6429,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 16: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
+  - *Day by day:* Tue Nov 17: practice; tutor session after school; mobility 15 minutes
+  - *Day by day:* Wed Nov 18: 15-minute recruiting block: 3 first emails; second lift, lighter
+  - *Day by day:* Thu Nov 19: walk-through practice; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 20: playoff or practice day: no lifting, mobility, early bedtime
+  - *Day by day:* Sat Nov 21: record one skills clip; recovery work
+  - *Day by day:* Sun Nov 22: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5055,6 +6474,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Nov 24: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Nov 25: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Nov 26: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Nov 27: lift C; film clips for the week
+  - *Day by day:* Sat Nov 28: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Nov 29: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Nov 29: Last day of the fall evaluation period (FBS and FCS)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5083,6 +6511,17 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 1: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 2: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Dec 3: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 4: lift C; film clips for the week
+  - *Day by day:* Sat Dec 5: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Nov 30: Dead period begins (FBS to Dec 31; FCS to Dec 3): no in-person contact or visits
+  - *Day by day:* DATED: Wed Dec 2: Early signing window opens Dec 2-4 (unconfirmed): decide with family and coach, signing is paperwork not contact (06 T3)
+  - *Day by day:* DATED: Fri Dec 4: FCS contact period begins Dec 4-18: FCS coaches may meet you in person (FBS stays dead until Jan 1)
   - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5111,6 +6550,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 8: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 9: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Dec 10: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 11: lift C; film clips for the week
+  - *Day by day:* Sat Dec 12: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5142,6 +6589,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 15: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 16: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing: 40, vertical, 5-10-5, weight, height; record every number
+  - *Day by day:* Thu Dec 17: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 18: lift C; film clips for the week
+  - *Day by day:* Sat Dec 19: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Fri Dec 18: FCS contact period ends (the NCAA PDF prints Dec 18 twice; treat Dec 19-20 as quiet and Dec 21 on as dead)
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5170,6 +6626,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 22: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 23: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Dec 24: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Dec 25: lift C; film clips for the week
+  - *Day by day:* Sat Dec 26: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Dec 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5200,6 +6664,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Dec 29: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Dec 30: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Dec 31: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 1: lift C; film clips for the week
+  - *Day by day:* Sat Jan 2: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 3: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Fri Jan 1: Quiet period (both): coaches may meet you only on their campus
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5227,6 +6700,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 5: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 6: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Jan 7: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 8: lift C; film clips for the week
+  - *Day by day:* Sat Jan 9: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 10: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5255,6 +6736,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 12: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 13: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Jan 14: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 15: lift C; film clips for the week
+  - *Day by day:* Sat Jan 16: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 17: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Jan 14: CONTACT PERIOD begins Jan 14-31 (FBS and FCS): coaches may visit your school and meet you in person
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5282,6 +6772,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
+  - *Day by day:* Tue Jan 19: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 20: 15-minute recruiting block: 2 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jan 21: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 22: lift C (deload: cut sets and reps by about a third); film clips for the week
+  - *Day by day:* Sat Jan 23: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 24: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5309,6 +6807,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
+  - *Day by day:* Tue Jan 26: acceleration session (10-20 m starts); tutor session; tempo runs
+  - *Day by day:* Wed Jan 27: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Jan 28: acceleration session; tutor session if any class is red; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jan 29: lift C; film clips for the week
+  - *Day by day:* Sat Jan 30: tempo runs and position technique; upload or cut one clip
+  - *Day by day:* Sun Jan 31: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Jan 31: Contact period ends today
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5342,6 +6849,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 3: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Feb 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 5: lift C
+  - *Day by day:* Sat Feb 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Feb 1: Dead period begins (both): no in-person contact or visits
+  - *Day by day:* DATED: Wed Feb 3: Regular signing period opens (unconfirmed date)
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5367,6 +6884,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 10: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Feb 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 12: lift C
+  - *Day by day:* Sat Feb 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5393,6 +6918,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Feb 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 17: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Feb 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 19: lift C
+  - *Day by day:* Sat Feb 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5423,6 +6956,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Feb 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Feb 24: 15-minute recruiting block: 2 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Feb 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Feb 26: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Feb 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Feb 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5452,6 +6993,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 2: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 3: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Mar 4: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 5: lift C
+  - *Day by day:* Sat Mar 6: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 7: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Mar 1: Quiet period begins (both): coach contact only on campus
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5479,6 +7029,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 9: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 10: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 12: lift C
+  - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5504,6 +7062,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 16: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 17: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 19: lift C
+  - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5529,6 +7095,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Mar 23: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 24: 15-minute recruiting block: 2 first emails; lift B
+  - *Day by day:* Thu Mar 25: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Mar 26: lift C
+  - *Day by day:* Sat Mar 27: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Mar 28: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5557,6 +7131,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Mar 30: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Mar 31: 15-minute recruiting block: 2 first emails; lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Apr 1: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 2: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat Apr 3: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Mar 29: CONTACT PERIOD begins Mar 29-May 23 (both): best spring window for coaches to see you
+  - *Day by day:* DATED: Thu Apr 1: Request your final athletics certification (amateurism) today (09, 98)
   - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
@@ -5590,6 +7174,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 6: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 7: TEST DAY (assumed Wednesday): same surface, shoes and time of day, laser timing, full battery; record every number
+  - *Day by day:* Thu Apr 8: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 9: lift C
+  - *Day by day:* Sat Apr 10: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5616,6 +7208,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 13: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 14: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 16: lift C
+  - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5644,6 +7244,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 20: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 21: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Apr 22: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 23: lift C
+  - *Day by day:* Sat Apr 24: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Apr 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5668,6 +7276,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Apr 27: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Apr 28: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Apr 29: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Apr 30: lift C
+  - *Day by day:* Sat May 1: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 2: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5696,6 +7312,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue May 4: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 5: 15-minute block: follow-ups and replies only (no first emails); lift B (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu May 6: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 7: lift C (deload: cut sets and reps by about a third)
+  - *Day by day:* Sat May 8: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 9: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5723,6 +7347,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 11: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 12: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 14: lift C
+  - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5751,6 +7383,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 18: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 19: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu May 20: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 21: lift C
+  - *Day by day:* Sat May 22: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 23: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun May 23: Contact period ends today
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5776,6 +7417,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue May 25: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed May 26: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu May 27: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri May 28: lift C
+  - *Day by day:* Sat May 29: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun May 30: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon May 24: Dead period begins May 24-Jun 2 (both): do not expect coach contact
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5799,6 +7449,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
+  - *Day by day:* Tue Jun 1: sprints to 30 m; tutor session; mobility
+  - *Day by day:* Wed Jun 2: 15-minute block: follow-ups and replies only (no first emails); lift B
+  - *Day by day:* Thu Jun 3: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
+  - *Day by day:* Fri Jun 4: lift C
+  - *Day by day:* Sat Jun 5: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sun Jun 6: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Thu Jun 3: Quiet period begins (both): on-campus visits and camps are possible; no off-campus contact. FBS quiet runs to Jun 27, FCS to Jul 31
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5830,6 +7489,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jun 8: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 9: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jun 10: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 11: deload: short lift or mobility only; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 12: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jun 13: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5858,6 +7525,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 15: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 16: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jun 17: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 18: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 19: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 20: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Tue Jun 15: Calls and texts may begin for players who finished sophomore year (unconfirmed, verify in 00 and 09): decide with a parent who answers
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5893,6 +7569,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 22: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 23: TEST DAY (assumed Wednesday): pre-camp numbers, same surface, shoes and time of day, laser timing; post verified results
+  - *Day by day:* Thu Jun 24: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jun 25: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jun 26: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jun 27: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sun Jun 27: Last day of the FBS quiet period (camps and campus visits)
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5924,6 +7609,15 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jun 29: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jun 30: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 1: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 2: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 3: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 4: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Mon Jun 28: FBS dead period begins Jun 28-Aug 31: no in-person FBS contact; FCS stays quiet to Jul 31
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5953,6 +7647,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 6: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 7: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 8: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 9: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 10: CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours
+  - *Day by day:* Sun Jul 11: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -5982,6 +7684,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
+  - *Day by day:* Tue Jul 13: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 14: 15-minute block: follow-ups and replies only (no first emails); lift (deload: cut sets and reps by about a third)
+  - *Day by day:* Thu Jul 15: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 16: short lift (deload: cut sets and reps by about a third); pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 17: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -6008,6 +7718,14 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 20: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 21: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 22: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 23: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 24: camp simulation or position skills; film clips
+  - *Day by day:* Sun Jul 25: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
@@ -6033,6 +7751,16 @@ Pace shown on weekly lines: Snap and Acc% (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
+  - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
+  - *Day by day:* Tue Jul 27: flying 20s; tutor session or summer-course homework
+  - *Day by day:* Wed Jul 28: 15-minute block: follow-ups and replies only (no first emails); lift
+  - *Day by day:* Thu Jul 29: 5-10-5 and camp-simulation drills; 10-minute follow-ups from the tracker
+  - *Day by day:* Fri Jul 30: short lift; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)
+  - *Day by day:* Sat Jul 31: camp simulation or position skills; film clips
+  - *Day by day:* Sun Aug 1: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
+  - *Day by day:* DATED: Sat Jul 31: Last day of the FCS quiet period (camps and campus visits)
+  - *Day by day:* DATED: Sun Aug 1: FCS dead period begins Aug 1-22 (FBS dead until Aug 31)
   - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
   - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)

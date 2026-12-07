@@ -68,4 +68,4 @@ function recruit(pos, grade, week) {
   if (week >= 46 && week <= 49) o.push('Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you');
   return o;
 }
-module.exports = { recruit };
+module.exports = { recruit, sends };
