@@ -28,6 +28,7 @@ A complete, position-by-position plan for taking a high school player to college
 | `09-requirements.md` | Every requirement: must-do (with deadlines), just-know, and don't-need; official 2026-27 calendars |
 | `10-calculator-and-honest-odds.md` | The calculator, week-by-week ranges, and why 75-95% comes from offers, not a plan |
 | `11-camps-and-resources.md` | Camp types, whether camps are worth the money, what to spend on instead, exact camp timing |
+| `12-what-makes-a-good-player.md` | Every piece of being a good player at each position, with a 1-5 rating tracker (`trackers/skills.csv`) |
 | `calculator/index.html` | **D1 probability calculator** (open in a browser; works offline) |
 | `ROADMAP.md` + `roadmap/<POS>.md` | **Start here for execution:** week-by-week checklists, test-week scorecards and pace targets for all 11 positions |
 | `site/` | The roadmap as an interactive web page (`index.html` + `roadmap-data.json`; rebuild data with `node tools/build_site_data.js`) |
