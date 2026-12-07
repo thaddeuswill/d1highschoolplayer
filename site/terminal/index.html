@@ -1130,6 +1130,15 @@
                 <div class="field-header"><label class="field-label" for="sl-adh">WEEKLY PLAN ADHERENCE</label><span id="out-adh" class="field-readout">–</span></div>
                 <input id="sl-adh" type="range" min="20" max="100" step="1" />
               </div>
+              <div class="field-group" id="prod-box">
+                <div class="field-header"><span class="field-label">COMPETITION TIER (YOUR SCHOOL'S CLASSIFICATION)</span></div>
+                <div class="seg-row" id="tier-row"><button type="button" class="seg-opt" data-act="tier" data-t="0">1A–2A</button><button type="button" class="seg-opt" data-act="tier" data-t="1">3A–4A</button><button type="button" class="seg-opt" data-act="tier" data-t="2">5A–6A</button><button type="button" class="seg-opt" data-act="tier" data-t="3">7A / NATL</button></div>
+                <div class="field-header" style="margin-top:8px"><label class="field-label" for="sl-prod">VARSITY PRODUCTION (0–100 INDEX)</label><span id="out-prod" class="field-readout">–</span></div>
+                <input id="sl-prod" type="range" min="0" max="100" step="1" />
+                <div id="prod-stats" class="mono" style="font-size:var(--text-meta);margin-top:4px"></div>
+                <div id="prod-w" class="mono" style="font-size:var(--text-meta);color:var(--ink-muted);margin-top:2px"></div>
+                <div class="note" style="margin-top:4px">50 = a typical varsity starter. The football numbers beside the slider are rough equivalents, not your real stats. Enter real ones in the outreach box on the Tools tab. Tier multipliers are plan assumptions (0.78, 1.00, 1.12, 1.24) and the effect on odds is capped and fades above 75.</div>
+              </div>
               <div id="factor-selects"></div>
               <div class="field-group">
                 <div class="field-header"><span class="field-label">WRITTEN OFFERS</span></div>
@@ -1222,7 +1231,7 @@
         <div class="col-7"><div class="panel" style="height:100%">
           <div class="panel-header"><div class="panel-title"><span class="sec-code">OUTREACH</span> COACH EMAIL &amp; X BIO GENERATOR</div><span id="x-len-tag" class="mono" style="font-size:var(--text-meta);font-weight:700"></span></div>
           <div class="panel-body">
-            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px"><input id="out-school" class="text-input" type="text" placeholder="Target university" aria-label="Target university" /><input id="out-coach" class="text-input" type="text" placeholder="Coach last name" aria-label="Position coach" /><input id="out-hudl" class="text-input" type="text" placeholder="Hudl link" aria-label="Hudl link" /></div>
+            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px"><input id="out-stats" class="text-input" style="grid-column:1/-1" type="text" placeholder="Your real varsity stats, e.g. 62 rec, 1,010 yds, 11 TD" aria-label="Varsity stats line" /><input id="out-school" class="text-input" type="text" placeholder="Target university" aria-label="Target university" /><input id="out-coach" class="text-input" type="text" placeholder="Coach last name" aria-label="Position coach" /><input id="out-hudl" class="text-input" type="text" placeholder="Hudl link" aria-label="Hudl link" /></div>
             <div style="margin-bottom:12px"><div class="field-header"><span class="field-label">X (TWITTER) BIO</span><button class="btn btn-sm" data-act="copy" data-el="x-bio-box">COPY BIO</button></div><div id="x-bio-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.45"></div></div>
             <div><div class="field-header"><span class="field-label">COACH OUTREACH EMAIL</span><button class="btn btn-sm" data-act="copy" data-el="email-box">COPY EMAIL</button></div><pre id="email-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.5;white-space:pre-wrap"></pre></div>
           </div></div></div>
@@ -1273,7 +1282,7 @@
         <div class="panel-header"><div class="panel-title"><span class="sec-code">ROSTER</span> TEAM D1 PROJECTION BOARD <span class="mono" style="color:var(--ink-muted)">· SAMPLE ROWS ARE EXAMPLES, REPLACE THEM</span></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input id="roster-search" class="text-input" style="width:190px" type="text" placeholder="FILTER ROSTER [/]…" aria-label="Filter roster" /><button class="btn btn-sm btn-primary" data-act="addroster">+ ADD ACTIVE PROSPECT</button><button class="btn btn-sm" data-act="csv" data-mode="roster">IMPORT / EXPORT ROSTER CSV</button></div></div>
         <div style="overflow-x:auto"><table class="data-table"><thead><tr>
-          <th data-act="sort" data-k="name" style="cursor:pointer">PROSPECT ▲▼</th><th data-act="sort" data-k="pos" style="cursor:pointer">POS ▲▼</th><th class="num" data-act="sort" data-k="grade" style="cursor:pointer">YR ▲▼</th><th class="num">HT / WT</th><th class="num">40-YD</th><th class="num" data-act="sort" data-k="gpa" style="cursor:pointer">GPA ▲▼</th><th class="num" data-act="sort" data-k="adh" style="cursor:pointer">ADH ▲▼</th>
+          <th data-act="sort" data-k="name" style="cursor:pointer">PROSPECT ▲▼</th><th data-act="sort" data-k="pos" style="cursor:pointer">POS ▲▼</th><th class="num" data-act="sort" data-k="grade" style="cursor:pointer">YR ▲▼</th><th class="num">HT / WT</th><th class="num">40-YD</th><th class="num" data-act="sort" data-k="gpa" style="cursor:pointer">GPA ▲▼</th><th class="num" data-act="sort" data-k="adh" style="cursor:pointer">ADH ▲▼</th><th data-act="sort" data-k="tier" style="cursor:pointer">TIER ▲▼</th><th class="num" data-act="sort" data-k="prod" style="cursor:pointer">PROD ▲▼</th>
           <th class="num" data-act="sort" data-k="p4" style="cursor:pointer">P4 ▲▼</th><th class="num" data-act="sort" data-k="g5" style="cursor:pointer">G5 ▲▼</th><th class="num" data-act="sort" data-k="fcs" style="cursor:pointer">FCS ▲▼</th><th class="num" data-act="sort" data-k="d1" style="cursor:pointer">TOTAL D1 ▲▼</th><th>BOTTLENECK</th><th>ACTION</th></tr></thead><tbody id="roster-tbody"></tbody></table></div>
       </div>
     </section>
@@ -1676,7 +1685,7 @@ function fit(p) {
   const clone = (o) => JSON.parse(JSON.stringify(o));
 
   // ----- state
-  function newProspect() { return { name: 'PROSPECT 01', pos: 'WR', grade: 11, week: 36, vals: {}, wing: {}, gpa: 3.2, fac: { honors: 0, verified: 1, camps: 0, outreach: 1, injury: 0 }, offers: { p4: 0, g5: 0, fcs: 0, other: 0 }, adh: 70, timing: 'laser', film: true, school: '', coach: '', hudl: '' }; }
+  function newProspect() { return { name: 'PROSPECT 01', pos: 'WR', grade: 11, week: 36, vals: {}, wing: {}, gpa: 3.2, fac: { honors: 0, verified: 1, camps: 0, outreach: 1, injury: 0 }, offers: { p4: 0, g5: 0, fcs: 0, other: 0 }, adh: 70, comp: 1, prod: 50, stats: '', timing: 'laser', film: true, school: '', coach: '', hudl: '' }; }
   const DEFAULT = () => ({ tab: 'simulator', dark: false, p: newProspect(), baseline: null, chartMetric: null, aud: 'all', ncaa: { eng: 2.0, math: 2.0, sci: 1.0, other: 3.0 }, led: { week: NOW, grade: 11, pos: 'WR' }, checks: {}, results: {}, roster: null, rsort: { k: 'd1', d: -1 }, guide: 'RM' });
   let S = DEFAULT();
   try { const j = JSON.parse(ls.get(KEY)); if (j && j.p) { S = Object.assign(DEFAULT(), j); S.p = Object.assign(newProspect(), j.p); } } catch (e) { /* defaults */ }
@@ -1694,15 +1703,45 @@ function fit(p) {
     const v = valuesOf(p); const raw = Object.assign({}, v);
     if (p.timing === 'hand' && v.forty != null) v.forty += HAND_ADJ;
     const idx = mapIdxFor(p);
-    return Object.assign({ position: p.pos, grade: p.grade, week: p.week, values: v, offers: Object.assign({}, p.offers), _raw: raw }, idx, over || {});
+    const q = (over && over.prod != null) ? Object.assign({}, p, { prod: over.prod }) : p; return Object.assign({ position: p.pos, grade: p.grade, week: p.week, values: v, offers: Object.assign({}, p.offers), _raw: raw, _prodLn: prodLn(q) }, idx, over || {});
   }
   function mapIdxFor(p) { return { gpaIdx: gpaIdx(p.gpa), coresIdx: p.coresPace === false ? 0 : (p === S.p ? (coresOnPace(p.grade) ? 1 : 0) : 1), honorsIdx: p.fac.honors, verifiedIdx: p.timing === 'hand' ? 0 : p.fac.verified, campsIdx: p.fac.camps, outreachIdx: p.fac.outreach, injuryIdx: p.fac.injury }; }
+  // ----- competition tier + varsity production (plan rules; every number here is an assumption, see the note on the page)
+  const TIERS = [{ k: '1A-2A', m: 0.78 }, { k: '3A-4A', m: 1.00 }, { k: '5A-6A', m: 1.12 }, { k: '7A / NATL', m: 1.24 }];
+  const tierOf = (p) => TIERS[p.comp == null ? 1 : p.comp] || TIERS[1];
+  const prodOf = (p) => (p.prod == null ? 50 : p.prod);
+  const PROD_POS = ['QB', 'RB', 'WR', 'TE', 'OL', 'DL', 'LB', 'DB'];
+  // stat anchors per position: [label, value at index 0, value at index 75 (the D1-translatable line), decimals, cap]
+  const PSTAT = {
+    QB: [['COMP %', 44, 62, 0, 80], ['YPA', 5.0, 8.2, 1, 12], ['TD:INT', 0.8, 3.0, 1, 9]], RB: [['RUSH YDS', 400, 1500, 0, 3500], ['YPC', 3.6, 6.2, 1, 10], ['TD', 3, 22, 0, 45]],
+    WR: [['REC YDS', 120, 1050, 0, 2500], ['TD', 0, 10, 0, 28], ['YPR', 9.5, 15.5, 1, 26]], TE: [['REC YDS', 40, 620, 0, 1500], ['TD', 0, 8, 0, 20], ['YPR', 8.0, 13.5, 1, 22]],
+    OL: [['PANCAKES/GM', 0.3, 3.0, 1, 7], ['SACK-FREE %', 80, 96, 0, 100]], DL: [['TFL', 1, 18, 0, 40], ['SACKS', 0, 9, 1, 25]],
+    LB: [['SOLO TKL', 20, 85, 0, 160], ['TFL', 1, 12, 0, 30], ['MISSED TKL %', 20, 8, 0, 0]], DB: [['PBU', 0, 9, 0, 25], ['INT', 0, 3, 0, 12], ['COMP % ALLOWED', 62, 42, 0, 20]]
+  };
+  const pstats = (pos, idx) => (PSTAT[pos] || []).map(([l, a, b, dp, cap]) => { let v = a + (b - a) * (idx / 75); v = b > a ? Math.min(v, cap) : Math.max(v, cap); return `${dp ? v.toFixed(dp) : Math.round(v).toLocaleString('en-US')} ${l}`; });
+  const weightedProd = (p) => Math.min(100, prodOf(p) * tierOf(p).m);
+  const PROD_BETA = 0.7;   // max swing about exp(+-0.7), diminishing above 75 (tanh)
+  function prodLn(p, wOverride) {
+    if (!PROD_POS.includes(p.pos)) return 0;
+    const w = wOverride != null ? wOverride : weightedProd(p); let ln = PROD_BETA * Math.tanh((w - 50) / 32);
+    const blocked = gpaIdx(p.gpa) === 0 || (p.grade >= 10 && !p.film);   // stats never override an academic disqualifier or missing film
+    if (blocked) ln = Math.min(ln, 0);
+    if (p.grade === 9) ln *= 0.5;   // freshman and JV production carries little weight
+    return ln;
+  }
+  const sig = (x) => 1 / (1 + Math.exp(-x)), lgt = (x) => Math.log(x / (1 - x));
+  function PROB(inp) {
+    const r = M.probabilities(inp), ln = inp._prodLn || 0; if (!ln) return r;
+    const sh = (x, f) => sig(lgt(Math.min(0.999999, Math.max(1e-9, x))) + ln * f);
+    const q = Object.assign({}, r.p); q.ncaa = sh(q.ncaa, 0.5); q.d1 = Math.min(q.ncaa, sh(q.d1, 1)); q.fbs = Math.min(q.d1, sh(q.fbs, 1.15)); q.p4 = Math.min(q.fbs, sh(q.p4, 1.3));
+    return Object.assign({}, r, { p: q, prodLn: ln });
+  }
   const tiers = (r) => { const p = r.p; return { p4: p.p4, g5: Math.max(0, p.fbs - p.p4), fcs: Math.max(0, p.d1 - p.fbs), pwo: Math.max(0, p.ncaa - p.d1), none: Math.max(0, 1 - p.ncaa), d1: p.d1, ncaa: p.ncaa, fbs: p.fbs }; };
-  const evalP = (p, over) => { const inp = inputOf(p, over); const r = M.probabilities(inp); return { inp, r, t: tiers(r) }; };
+  const evalP = (p, over) => { const inp = inputOf(p, over); const r = PROB(inp); return { inp, r, t: tiers(r) }; };
   function projected(p, adhOverride) {   // plan projection: remaining training share x adherence x 0.25 sd on every non-height metric, evaluated in the spring of grade 12
     const e = evalP(p); const used = share(p.grade, p.week); const rem = Math.max(0, 1 - used);
     const v = {}; posM(p.pos).forEach((m) => { const x = e.inp.values[m.id]; v[m.id] = m.id === 'height' ? x : x + m.dir * m.sd * E_PHYS * ((adhOverride == null ? p.adh : adhOverride) / 100) * rem; });
-    return M.probabilities(Object.assign({}, e.inp, { grade: 12, week: 47, values: v }));
+    return PROB(Object.assign({}, e.inp, { grade: 12, week: 47, values: v }));
   }
 
   // ----- NCAA core audit
@@ -1724,6 +1763,13 @@ function fit(p) {
       const rg = rangeAt(m, g, w), miss = m.dir * (rg.p25 - v[m.id]) / m.sd;   // sd units below the D1 25th-percentile line
       if (miss > 0.05) issues.push({ sev: Math.min(99, 50 + miss * 55), code: `${m.label.toUpperCase()} −${miss.toFixed(1)} SD`, msg: `${fmtV(m, v[m.id])} ${m.unit.toUpperCase()} TRAILS THE D1 25TH-PERCENTILE LINE ${fmtV(m, rg.p25)} FOR GRADE ${g} WK ${w} · SEE SKILL TRAINING AND LIFT BLOCKS` });
     });
+    if (PROD_POS.includes(p.pos) && g >= 10) {
+      const wp = weightedProd(p), t = tierOf(p);
+      if (wp < 40) issues.push({ sev: 70, code: `LOW VARSITY PRODUCTION ${wp.toFixed(0)}`, msg: `WEIGHTED INDEX ${wp.toFixed(0)} (${prodOf(p)} × ${t.m.toFixed(2)} FOR ${t.k}) · START ON VARSITY, FILM EVERY GAME, LOG STATS WEEKLY` });
+      if (t.m < 1 && prodOf(p) >= 60 && (p.timing === 'hand' || !p.fac.verified)) issues.push({ sev: 84, code: 'SMALL-SCHOOL STATS UNVERIFIED', msg: `${t.k} PRODUCTION NEEDS A LASER 40 AND CAMP 1-ON-1 TAPE BEFORE D1 STAFFS TRUST IT` });
+      const f40 = posM(p.pos).find((m) => m.id === 'forty');
+      if (f40 && prodOf(p) >= 75 && f40.dir * (rangeAt(f40, g, w).p25 - v.forty) / f40.sd > 0.05) issues.push({ sev: 96, code: 'SPEED, NOT STATS, IS THE BLOCKER', msg: `PRODUCTION ${prodOf(p)} IS STRONG BUT THE 40 (${fmtV(f40, v.forty)}S) TRAILS THE D1 25TH-PERCENTILE LINE · TRAIN SPEED AND GET A LASER TIME` });
+    }
     if (g >= 10 && p.fac.outreach === 0) issues.push({ sev: 66, code: 'LOW OUTREACH', msg: 'FEWER THAN 10 SCHOOLS CONTACTED · BUILD A 40-SCHOOL LIST AND SEND PERSONAL EMAILS' });
     if (g >= 11 && p.fac.camps === 0) issues.push({ sev: 64, code: 'NO CAMPS WITH D1 STAFF', msg: 'PICK COLLEGE-HOSTED CAMPS AT TARGET SCHOOLS · USE THE CAMP CHECK ON THE MANUAL TAB' });
     if (p.adh < 60) issues.push({ sev: 62, code: `ADHERENCE ${p.adh}%`, msg: 'THE PLAN ONLY WORKS IF THE WEEKLY LINE IS DONE · RAISE TO 80%+ BEFORE ADDING ANYTHING' });
@@ -1772,10 +1818,18 @@ function fit(p) {
     $('sl-gpa').value = p.gpa; $('out-gpa').innerHTML = `${p.gpa.toFixed(2)}<span class="unit">GPA</span>`;
     $('sl-adh').value = p.adh; $('out-adh').innerHTML = `${p.adh}<span class="unit">%</span>`;
     ['p4', 'g5', 'fcs', 'other'].forEach((k) => { $('o_' + k).value = p.offers[k]; });
+    $('sl-prod').value = prodOf(p); if (document.activeElement !== $('out-stats')) $('out-stats').value = p.stats || ''; [0, 1, 2, 3].forEach((i) => $('tier-row').children[i].classList.toggle('active', (p.comp == null ? 1 : p.comp) === i));
     ['laser', 'hand'].forEach((t) => { $('timing-' + t).classList.toggle('active', p.timing === t); $('timing-' + t).setAttribute('aria-pressed', String(p.timing === t)); });
     $('film-yes').classList.toggle('active', p.film); $('film-no').classList.toggle('active', !p.film);
   }
   function wingOf(p) { if (p.wing[p.pos] != null) return +p.wing[p.pos]; const h = valuesOf(p).height; return h != null ? h + 2 : null; }   // default = neutral (+2 in ape index)
+  function renderProd() {
+    const p = S.p, ok = PROD_POS.includes(p.pos), w = weightedProd(p), t = tierOf(p);
+    $('out-prod').innerHTML = `${prodOf(p)}<span class="unit">/ 100</span>`; $('sl-prod').disabled = !ok;
+    $('prod-stats').textContent = ok ? '≈ ' + pstats(p.pos, prodOf(p)).join(' · ') : `${p.pos}: PRODUCTION INDEX NOT SCORED (PLACED BY SKILL)`;
+    const ln = prodLn(p), blocked = ok && ln === 0 && w > 50;
+    $('prod-w').textContent = ok ? `WEIGHTED ${w.toFixed(0)} = ${prodOf(p)} × ${t.m.toFixed(2)} (${t.k}) · ODDS EFFECT ×${Math.exp(ln).toFixed(2)}${blocked ? ' · CAPPED: NEEDS PASSING GPA AND FILM' : ''}${p.grade === 9 ? ' · GRADE 9 COUNTS HALF' : ''}` : '';
+  }
   function renderEstimator() {
     const p = S.p, e = evalP(p), pr = projected(p), pt = tiers(pr), p0 = tiers(projected(p, 0));
     $('sim-tag').textContent = `${p.pos} · GR ${p.grade} · WK ${p.week} · ${Math.round(M.RELIABILITY[p.grade] * 100)}% RELIABLE`;
@@ -1788,8 +1842,8 @@ function fit(p) {
     // baseline diff
     const bar = $('baseline-diff-bar');
     if (S.baseline) { bar.classList.remove('hidden'); const bs = S.baseline, d = (a, c, dp, u, inv) => { const x = a - c; if (Math.abs(x) < 0.005) return '0'; const good = inv ? x < 0 : x > 0; return `<span style="color:${good ? 'var(--sig-green)' : 'var(--sig-red)'}">${x > 0 ? '+' : '−'}${Math.abs(x).toFixed(dp)}${u}</span>`; };
-      $('baseline-diff-metrics').innerHTML = `<span>DIFF VS BASELINE (${esc(bs.name.toUpperCase())}):</span><span>D1 ${d(e.t.d1 * 100, bs.d1 * 100, 1, ' PTS')}</span><span>P4 ${d(e.t.p4 * 100, bs.p4 * 100, 2, ' PTS')}</span><span>GPA ${d(p.gpa, bs.gpa, 2, '')}</span>`; } else bar.classList.add('hidden');
-    renderMaxCalc(); renderBullets(e); renderTraj(e); renderFit(e); renderDx(e); renderTop();
+      $('baseline-diff-metrics').innerHTML = `<span>DIFF VS BASELINE (${esc(bs.name.toUpperCase())}):</span><span>D1 ${d(e.t.d1 * 100, bs.d1 * 100, 1, ' PTS')}</span><span>P4 ${d(e.t.p4 * 100, bs.p4 * 100, 2, ' PTS')}</span>${bs.forty != null && e.inp.values.forty != null ? `<span>40-YD ${d(e.inp.values.forty, bs.forty, 2, 'S', true)}</span>` : ''}${bs.wt != null && e.inp.values.weight != null ? `<span>WT ${d(e.inp.values.weight, bs.wt, 0, ' LB')}</span>` : ''}<span>GPA ${d(p.gpa, bs.gpa, 2, '')}</span><span>PROD ${d(prodOf(p), bs.prod == null ? 50 : bs.prod, 0, '')}</span>`; } else bar.classList.add('hidden');
+    renderProd(); renderMaxCalc(); renderBullets(e); renderTraj(e); renderFit(e); renderDx(e); renderTop();
   }
   function renderTop() { $('metric-btns').innerHTML = posM(S.p.pos).filter((m) => m.id !== 'height').map((m) => `<button class="seg-opt ${chartMetric() === m.id ? 'active' : ''}" data-act="cm" data-m="${m.id}">${esc((m.id === 'forty' ? '40-YD' : m.label).toUpperCase())}</button>`).join(''); }
   const chartMetric = () => { const ms = posM(S.p.pos).filter((m) => m.id !== 'height'); return ms.some((m) => m.id === S.chartMetric) ? S.chartMetric : (ms.find((m) => m.id === 'forty') || ms[0]).id; };
@@ -1845,6 +1899,10 @@ function fit(p) {
       const gain = base({ values: vals({ [m.id]: tg }) }) - d1;
       rows.push({ grp: 'TRAIN', name: m.label.toUpperCase(), now: `${fmtV(m, v)} ${m.unit}`, goal: `${fmtV(m, tg)} ${m.unit} (D1 target)`, x, gain, how: HOW.metric, tab: 'ledger', order: 1 });
     });
+    if (PROD_POS.includes(p.pos) && weightedProd(p) < 75) {
+      const t = tierOf(p), need = Math.min(100, Math.ceil(75 / t.m)), gain = base({ prod: need }) - d1;
+      rows.push({ grp: 'PRODUCE', name: 'VARSITY PRODUCTION', now: `${prodOf(p)} × ${t.m.toFixed(2)} = ${weightedProd(p).toFixed(0)}`, goal: `weighted 75 (index ${need} at ${t.k}): ${pstats(p.pos, need).join(', ').toLowerCase()}`, x: Math.exp(prodLn(p)), gain, how: 'Win a varsity starting job, play the best schedule you can, film every game and log real stats weekly. Stats cannot lift you past a failing GPA or missing film.', tab: 'ledger', order: 1 });
+    }
     rows.sort((a, b) => b.gain - a.gain);
     return rows;
   }
@@ -1982,9 +2040,9 @@ function fit(p) {
   function renderOutreach() {
     const p = S.p, v = valuesOf(p), cls = 2026 + (13 - p.grade), ht = v.height != null ? M.fmtHt(v.height).replace('"', '') + '"' : '', wt = v.weight != null ? Math.round(v.weight) + ' lb' : '', f = v.forty != null ? v.forty.toFixed(2) + ' laser' : '';
     const school = $('out-school').value || '[School]', coach = $('out-coach').value || '[Last name]', hudl = $('out-hudl').value || '[Hudl link]';
-    let bio = `${p.pos} | Class of ${cls} | ${ht} ${wt}${f ? ' | ' + f : ''} | ${p.gpa.toFixed(2)} GPA | ${hudl}`.replace(/\s+/g, ' ').trim();
+    let bio = `${p.pos} | Class of ${cls} | ${tierOf(p).k} | ${ht} ${wt}${f ? ' | ' + f : ''} | ${p.gpa.toFixed(2)} GPA | ${hudl}`.replace(/\s+/g, ' ').trim();
     if (bio.length > 160) bio = bio.slice(0, 157) + '…'; $('x-bio-box').textContent = bio; $('x-len-tag').textContent = `${bio.length} / 160 CHARS`; $('x-len-tag').style.color = bio.length > 160 ? 'var(--sig-red)' : 'var(--ink-primary)';
-    $('email-box').textContent = `Subject: ${p.name}, ${p.pos}, Class of ${cls}\n\nCoach ${coach},\n\nMy name is ${p.name}, a ${p.pos} in the class of ${cls}. I am ${ht}, ${wt}${f ? ', ' + f : ''}, with a ${p.gpa.toFixed(2)} core GPA. I am interested in ${school} because [one specific reason]. My film is here: ${hudl}.\n\nI will be at [camp or game date]. Could you tell me what you need to see from me to be evaluated?\n\nThank you for your time.\n${p.name}\n[Phone] · [Coach name and phone]`;
+    $('email-box').textContent = `Subject: ${p.name}, ${p.pos}, Class of ${cls}\n\nCoach ${coach},\n\nMy name is ${p.name}, a ${p.pos} in the class of ${cls}. I am ${ht}, ${wt}${f ? ', ' + f : ''}, with a ${p.gpa.toFixed(2)} core GPA. I start on varsity against ${tierOf(p).k} competition: ${$('out-stats').value.trim() || '[your real varsity stats: ' + (PSTAT[p.pos] ? PSTAT[p.pos].map((x) => x[0].toLowerCase()).join(', ') : 'key stats') + ']'}. I am interested in ${school} because [one specific reason]. My film is here: ${hudl}.\n\nI will be at [camp or game date]. Could you tell me what you need to see from me to be evaluated?\n\nThank you for your time.\n${p.name}\n[Phone] · [Coach name and phone]`;
   }
   function renderGuide() { const g = GUIDES.find((x) => x.id === S.guide) || GUIDES[0]; $('guide-sel').value = g.id; $('guide-view').innerHTML = md(g.md); }
   // markdown renderer (headings, lists, tables, code, quotes, bold, italics, inline code)
@@ -2016,19 +2074,19 @@ function fit(p) {
     if (!S.roster) { S.roster = seedRoster(); save(); }
     const q = ($('roster-search').value || '').toLowerCase(), k = S.rsort.k, d = S.rsort.d;
     const rows = S.roster.map((p, i) => Object.assign(rosterRow(p), { i })).filter((r) => !q || (r.p.name + r.p.pos).toLowerCase().includes(q));
-    const val = (r) => ({ name: r.p.name, pos: r.p.pos, grade: r.p.grade, gpa: r.p.gpa, adh: r.p.adh, p4: r.e.t.p4, g5: r.e.t.g5, fcs: r.e.t.fcs, d1: r.e.t.d1 }[k]);
+    const val = (r) => ({ name: r.p.name, pos: r.p.pos, grade: r.p.grade, gpa: r.p.gpa, adh: r.p.adh, tier: r.p.comp == null ? 1 : r.p.comp, prod: prodOf(r.p), p4: r.e.t.p4, g5: r.e.t.g5, fcs: r.e.t.fcs, d1: r.e.t.d1 }[k]);
     rows.sort((a, b) => { const x = val(a), y = val(b); return (typeof x === 'string' ? x.localeCompare(y) : x - y) * d; });
-    $('roster-tbody').innerHTML = rows.map((r) => `<tr><td><strong>${esc(r.p.name.toUpperCase())}</strong></td><td>${r.p.pos}</td><td class="num">${r.p.grade}</td><td class="num">${r.ht} / ${r.wt}</td><td class="num">${r.f40}</td><td class="num" style="color:${r.p.gpa < 2.3 ? 'var(--sig-red)' : 'inherit'}">${r.p.gpa.toFixed(2)}</td><td class="num">${r.p.adh}%</td><td class="num">${pctS(r.e.t.p4)}%</td><td class="num">${pctS(r.e.t.g5)}%</td><td class="num">${pctS(r.e.t.fcs)}%</td><td class="num" style="font-weight:700">${pctS(r.e.t.d1)}%</td><td class="mono" style="font-size:var(--text-meta);color:${r.b.clear ? 'var(--sig-green)' : 'var(--sig-red)'}">${esc(r.b.code)}</td><td><button class="btn btn-sm" data-act="loadr" data-i="${r.i}">LOAD</button> <button class="btn btn-sm" data-act="delr" data-i="${r.i}" aria-label="Remove">×</button></td></tr>`).join('') || '<tr><td colspan="13" class="mono">NO ROWS</td></tr>';
+    $('roster-tbody').innerHTML = rows.map((r) => `<tr><td><strong>${esc(r.p.name.toUpperCase())}</strong></td><td>${r.p.pos}</td><td class="num">${r.p.grade}</td><td class="num">${r.ht} / ${r.wt}</td><td class="num">${r.f40}</td><td class="num" style="color:${r.p.gpa < 2.3 ? 'var(--sig-red)' : 'inherit'}">${r.p.gpa.toFixed(2)}</td><td class="num">${r.p.adh}%</td><td class="mono" style="font-size:var(--text-meta)">${tierOf(r.p).k}</td><td class="num">${PROD_POS.includes(r.p.pos) ? prodOf(r.p) : '–'}</td><td class="num">${pctS(r.e.t.p4)}%</td><td class="num">${pctS(r.e.t.g5)}%</td><td class="num">${pctS(r.e.t.fcs)}%</td><td class="num" style="font-weight:700">${pctS(r.e.t.d1)}%</td><td class="mono" style="font-size:var(--text-meta);color:${r.b.clear ? 'var(--sig-green)' : 'var(--sig-red)'}">${esc(r.b.code)}</td><td><button class="btn btn-sm" data-act="loadr" data-i="${r.i}">LOAD</button> <button class="btn btn-sm" data-act="delr" data-i="${r.i}" aria-label="Remove">×</button></td></tr>`).join('') || '<tr><td colspan="15" class="mono">NO ROWS</td></tr>';
   }
 
   // ----- csv modal
   let csvMode = 'position';
-  const ROSTER_COLS = ['name', 'pos', 'grade', 'week', 'gpa', 'adh', 'timing', 'film', 'honors', 'verified', 'camps', 'outreach', 'injury'];
+  const ROSTER_COLS = ['name', 'pos', 'grade', 'week', 'gpa', 'adh', 'timing', 'film', 'honors', 'verified', 'camps', 'outreach', 'injury', 'prod', 'compTier'];
   function openCsv(mode) {
     csvMode = mode; $('csv-modal').classList.remove('hidden'); $('csv-status').classList.add('hidden'); const ta = $('csv-textarea');
     if (mode === 'roster') {
       const mids = ['height', 'weight', 'forty', 'vertical', 'agility', 'bench', 'throwvel']; $('csv-title').textContent = 'ROSTER CSV'; $('csv-hint').textContent = 'COLUMNS: ' + ROSTER_COLS.concat(mids).join(',') + ' · HEIGHT IN INCHES · OPTIONAL benchmax (LB) CONVERTS TO 225 REPS · PASTE ROWS AND APPLY (REPLACES THE ROSTER)'; $('csv-apply').classList.remove('hidden'); $('csv-add').classList.remove('hidden'); $('csv-drop').classList.remove('hidden'); $('csv-add').classList.remove('hidden');
-      ta.value = [ROSTER_COLS.concat(mids).join(',')].concat(S.roster.map((p) => ROSTER_COLS.map((c) => ({ honors: p.fac.honors, verified: p.fac.verified, camps: p.fac.camps, outreach: p.fac.outreach, injury: p.fac.injury, film: p.film ? 1 : 0 }[c] ?? p[c])).concat(mids.map((id) => (p.vals[p.pos] && p.vals[p.pos][id] != null ? p.vals[p.pos][id] : ''))).map((x) => `"${String(x).replace(/"/g, '""')}"`).join(','))).join('\n');
+      ta.value = [ROSTER_COLS.concat(mids).join(',')].concat(S.roster.map((p) => ROSTER_COLS.map((c) => ({ honors: p.fac.honors, verified: p.fac.verified, camps: p.fac.camps, outreach: p.fac.outreach, injury: p.fac.injury, film: p.film ? 1 : 0, prod: prodOf(p), compTier: p.comp == null ? 1 : p.comp }[c] ?? p[c])).concat(mids.map((id) => (p.vals[p.pos] && p.vals[p.pos][id] != null ? p.vals[p.pos][id] : ''))).map((x) => `"${String(x).replace(/"/g, '""')}"`).join(','))).join('\n');
     } else {
       const pos = S.led.pos, g = S.led.grade; $('csv-title').textContent = `${pos} PLAN · GRADE ${g}`; $('csv-hint').textContent = 'WEEKLY PLAN EXPORT (READ-ONLY): COPY INTO A SPREADSHEET'; $('csv-apply').classList.add('hidden'); $('csv-add').classList.add('hidden'); $('csv-drop').classList.add('hidden');
       const q = (x) => `"${String(x).replace(/"/g, '""')}"`; ta.value = ['week,week_of,phase,test,deload,action,done_items,total_items'].concat(rowsForPos(pos, g).map((r) => { const [d, n] = weekDone(pos, g, r[1]); return [r[1], r[2], r[3], r[4] ? 'TEST' : '', r[5] ? 'deload' : '', r[6], d, n].map(q).join(','); })).join('\n');
@@ -2042,7 +2100,7 @@ function fit(p) {
     if (!rows.length) return { error: 'NO PLAYER ROWS FOUND UNDER THE HEADER' };
     for (let n = 0; n < rows.length; n++) { const r = rows[n], pos = String(r[ix('pos')] || '').trim().toUpperCase(); if (!POS_LIST.includes(pos)) return { error: `ROW ${n + 2}: UNKNOWN POSITION "${pos}" (USE ${POS_LIST.join(', ')})` };
       const g = (c, d) => (ix(c) >= 0 && String(r[ix(c)] || '').trim() !== '' ? String(r[ix(c)]).trim() : d), num = (c, d, lo, hi) => { const v = parseFloat(g(c, d)); return Number.isNaN(v) ? d : Math.max(lo, Math.min(hi, v)); };
-      const p = Object.assign(newProspect(), { name: String(g('name', 'PLAYER')), pos, grade: Math.round(num('grade', 11, 9, 12)), week: [20, 36, 47].includes(+g('week', 36)) ? +g('week', 36) : 36, gpa: num('gpa', 3, 0, 4.5), adh: num('adh', 70, 0, 100), timing: g('timing', 'laser') === 'hand' ? 'hand' : 'laser', film: String(g('film', '1')) !== '0', vals: {}, fac: { honors: Math.round(num('honors', 0, 0, 2)), verified: Math.round(num('verified', 1, 0, 1)), camps: Math.round(num('camps', 0, 0, 2)), outreach: Math.round(num('outreach', 1, 0, 2)), injury: Math.round(num('injury', 0, 0, 1)) } });
+      const p = Object.assign(newProspect(), { name: String(g('name', 'PLAYER')), pos, grade: Math.round(num('grade', 11, 9, 12)), week: [20, 36, 47].includes(+g('week', 36)) ? +g('week', 36) : 36, gpa: num('gpa', 3, 0, 4.5), adh: num('adh', 70, 0, 100), timing: g('timing', 'laser') === 'hand' ? 'hand' : 'laser', film: String(g('film', '1')) !== '0', vals: {}, fac: { honors: Math.round(num('honors', 0, 0, 2)), verified: Math.round(num('verified', 1, 0, 1)), camps: Math.round(num('camps', 0, 0, 2)), outreach: Math.round(num('outreach', 1, 0, 2)), injury: Math.round(num('injury', 0, 0, 1)) }, prod: Math.round(num('prod', 50, 0, 100)), comp: ((v) => { const x = String(v).toUpperCase().replace(/\s|–|—/g, ''); const i = TIERS.findIndex((t) => t.k.replace(/\s|–/g, '') === x || x === String(TIERS.indexOf(t))); return i >= 0 ? i : /^(7|NAT)/.test(x) ? 3 : /^(5|6)/.test(x) ? 2 : /^(1|2)A/.test(x) ? 0 : 1; })(g('comptier', '1')) });
       p.vals[pos] = {}; posM(pos).forEach((m) => { let raw = g(m.id, ''); if (raw === '' && m.id === 'bench') { const bm = benchEst(parseFloat(g('benchmax', ''))); if (bm) raw = String(bm.reps); } if (raw === '') return; const v = m.id === 'height' && /['"′″-]/.test(raw) ? M.parseHt(raw) : parseFloat(raw); if (v != null && !Number.isNaN(v)) p.vals[pos][m.id] = v; }); out.push(p); }
     return { players: out };
   }
@@ -2106,14 +2164,14 @@ function fit(p) {
     else if (a === 'closecmd') closeCmd(); else if (a === 'closecsv') $('csv-modal').classList.add('hidden'); else if (a === 'csvcopy') { try { navigator.clipboard.writeText($('csv-textarea').value); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY TO CLIPBOARD'; }, 1200); } catch (e) { /* refused */ } } else if (a === 'csvapply') applyCsv(false); else if (a === 'csvadd') applyCsv(true); else if (a === 'csvpick') $('csv-file').click();
     else if (a === 'pos') setPos(t.dataset.pos); else if (a === 'arch') archetype(t.dataset.a);
     else if (a === 'timing') { S.p.timing = t.dataset.t; save(); syncInputs(); renderEstimator(); } else if (a === 'film') { S.p.film = t.dataset.v === '1'; save(); syncInputs(); renderEstimator(); }
-    else if (a === 'snap') { const e = evalP(S.p); S.baseline = { name: S.p.name, d1: e.t.d1, p4: e.t.p4, gpa: S.p.gpa }; save(); renderEstimator(); } else if (a === 'clearsnap') { S.baseline = null; save(); renderEstimator(); }
+    else if (a === 'snap') { const e = evalP(S.p); S.baseline = { name: S.p.name, d1: e.t.d1, p4: e.t.p4, gpa: S.p.gpa, prod: prodOf(S.p), forty: e.inp.values.forty != null ? e.inp.values.forty : null, wt: e.inp.values.weight != null ? e.inp.values.weight : null }; save(); renderEstimator(); } else if (a === 'clearsnap') { S.baseline = null; save(); renderEstimator(); }
     else if (a === 'addroster') { if (!S.roster) S.roster = seedRoster(); S.roster.push(clone(S.p)); save(); tab('roster'); } else if (a === 'cm') { S.chartMetric = t.dataset.m; save(); renderEstimator(); }
     else if (a === 'lgrade') { S.led.grade = +t.dataset.g; save(); renderLedger(); } else if (a === 'jump') { S.led.week = +t.dataset.w; save(); renderLedger(); renderTelemetry(evalP(S.p)); }
     else if (a === 'step') { S.led.week = Math.max(1, Math.min(52, S.led.week + +t.dataset.d)); save(); renderLedger(); } else if (a === 'thisweek') { S.led.week = NOW; save(); renderLedger(); }
     else if (a === 'chk') { const k = ck(S.led.pos, S.led.grade, S.led.week, t.dataset.c, t.dataset.i); if (S.checks[k]) delete S.checks[k]; else S.checks[k] = 1; save(); renderLedger(); }
     else if (a === 'complete') { weekItems(S.led.pos, S.led.grade, S.led.week).forEach((c, ci) => c.items.forEach((_, i) => { S.checks[ck(S.led.pos, S.led.grade, S.led.week, ci, i)] = 1; })); save(); renderLedger(); }
     else if (a === 'loadlogged') loadLogged(); else if (a === 'core') { S.ncaa[t.dataset.k] = Math.max(0, S.ncaa[t.dataset.k] + +t.dataset.d); save(); renderAll(); }
-    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'prs') { PR().sheet = t.dataset.v; save(); renderPrint(); } else if (a === 'prc') { PR().scope = t.dataset.v; save(); renderPrint(); } else if (a === 'print') printNow(); else if (a === 'maxuse') { const r = benchEst(parseFloat($('mx-in').value)); if (r) { (S.p.vals[S.p.pos] = S.p.vals[S.p.pos] || {}).bench = r.reps; save(); buildSliders(); syncInputs(); renderAll(); } } else if (a === 'prcopy') { try { navigator.clipboard.writeText($('print-sheet').innerText); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY AS TEXT'; }, 1200); } catch (e2) { /* refused */ } } 
+    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'prs') { PR().sheet = t.dataset.v; save(); renderPrint(); } else if (a === 'prc') { PR().scope = t.dataset.v; save(); renderPrint(); } else if (a === 'print') printNow(); else if (a === 'tier') { S.p.comp = +t.dataset.t; save(); syncInputs(); renderEstimator(); if (S.tab === 'manual') renderOutreach(); } else if (a === 'maxuse') { const r = benchEst(parseFloat($('mx-in').value)); if (r) { (S.p.vals[S.p.pos] = S.p.vals[S.p.pos] || {}).bench = r.reps; save(); buildSliders(); syncInputs(); renderAll(); } } else if (a === 'prcopy') { try { navigator.clipboard.writeText($('print-sheet').innerText); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY AS TEXT'; }, 1200); } catch (e2) { /* refused */ } } 
     else if (a === 'campgo') campGo(); else if (a === 'sort') { S.rsort = { k: t.dataset.k, d: S.rsort.k === t.dataset.k ? -S.rsort.d : -1 }; save(); renderRoster(); }
     else if (a === 'loadr') { S.p = Object.assign(newProspect(), clone(S.roster[+t.dataset.i])); save(); init2(); tab('simulator'); } else if (a === 'delr') { S.roster.splice(+t.dataset.i, 1); save(); renderRoster(); }
     else if (a === 'cmdrun') { const it = cmdItems[+t.dataset.i]; closeCmd(); if (it) it[2](); }
@@ -2195,7 +2253,7 @@ function fit(p) {
       <div class="sh-h">MEASURABLES (TARGETS ARE FOR THE LAST WEEK OF THE QUARTER)</div>
       <table class="sh-t"><thead><tr><th>METRIC</th><th>START OF QUARTER</th><th>END OF QUARTER</th><th>D1 25TH</th><th>D1 TARGET</th><th>STATUS</th></tr></thead><tbody>${trs}</tbody></table>
       <div class="sh-two"><div><div class="sh-h">ACADEMICS AND ELIGIBILITY</div><div class="sh-kv">Core GPA <span class="fill-in s">${p.gpa.toFixed(2)}</span> Cores done <span class="fill-in s"></span> of 16</div><div class="sh-kv">${box} On pace for 10/7 ${box} Tutor needed ${box} Counselor meeting set</div>
-        <div class="sh-h">EXPOSURE</div><div class="sh-kv">Schools emailed <span class="fill-in s"></span> Replies <span class="fill-in s"></span> Camps attended <span class="fill-in s"></span></div><div class="sh-kv">${box} Film updated ${box} Laser 40 on file ${box} Profile current</div></div>
+        <div class="sh-h">EXPOSURE</div><div class="sh-kv">Schools emailed <span class="fill-in s"></span> Replies <span class="fill-in s"></span> Camps attended <span class="fill-in s"></span></div><div class="sh-kv">${box} Film updated ${box} Laser 40 on file ${box} Profile current</div><div class="sh-kv">Competition tier <b>${tierOf(p).k}</b> · production index <b>${PROD_POS.includes(p.pos) ? prodOf(p) : '–'}</b> · real stats <span class="fill-in"></span></div></div>
         <div><div class="sh-h">COACH RATING 1–5</div><div class="sh-kv">Technique <span class="fill-in s"></span> Football IQ <span class="fill-in s"></span></div><div class="sh-kv">Effort <span class="fill-in s"></span> Leadership <span class="fill-in s"></span></div><div class="sh-kv">Durability <span class="fill-in s"></span> Film study <span class="fill-in s"></span></div>
         <div class="sh-h">COACH'S TIER OPINION</div><div class="sh-kv">${box} P4 ${box} G5 ${box} FCS ${box} D2 ${box} D3 ${box} NAIA / JUCO</div><div class="sh-kv">Best position now <span class="fill-in"></span></div></div></div>
       ${miles.length ? `<div class="sh-h">THIS QUARTER'S MILESTONES</div><ul class="sh-ul">${miles.join('')}</ul>` : ''}
@@ -2280,6 +2338,8 @@ function fit(p) {
     ['out-school', 'out-coach', 'out-hudl'].forEach((id) => $(id).addEventListener('input', () => renderOutreach()));
         $('roster-search').addEventListener('input', renderRoster);
     $('mx-in').addEventListener('input', renderMaxCalc);
+    $('sl-prod').addEventListener('input', () => { S.p.prod = +$('sl-prod').value; save(); renderEstimator(); if (S.tab === 'manual') renderOutreach(); });
+    $('out-stats').addEventListener('input', () => { S.p.stats = $('out-stats').value; save(); renderOutreach(); });
     [['pr-pos', 'pos'], ['pr-grade', 'grade'], ['pr-week', 'week'], ['pr-who', 'who']].forEach(([id, k]) => $(id).addEventListener('change', () => { PR()[k] = k === 'grade' || k === 'week' ? +$(id).value : $(id).value; if (k === 'grade') PR().week = Math.min(PR().week, 52); save(); renderPrint(); }));
     $('pr-team').addEventListener('input', () => { PR().team = $('pr-team').value; save(); renderPrint(); }); $('pr-coach').addEventListener('input', () => { PR().coach = $('pr-coach').value; save(); renderPrint(); });
     $('guide-sel').addEventListener('change', () => { S.guide = $('guide-sel').value; save(); renderGuide(); });

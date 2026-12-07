@@ -116,6 +116,15 @@
                 <div class="field-header"><label class="field-label" for="sl-adh">WEEKLY PLAN ADHERENCE</label><span id="out-adh" class="field-readout">–</span></div>
                 <input id="sl-adh" type="range" min="20" max="100" step="1" />
               </div>
+              <div class="field-group" id="prod-box">
+                <div class="field-header"><span class="field-label">COMPETITION TIER (YOUR SCHOOL'S CLASSIFICATION)</span></div>
+                <div class="seg-row" id="tier-row"><button type="button" class="seg-opt" data-act="tier" data-t="0">1A–2A</button><button type="button" class="seg-opt" data-act="tier" data-t="1">3A–4A</button><button type="button" class="seg-opt" data-act="tier" data-t="2">5A–6A</button><button type="button" class="seg-opt" data-act="tier" data-t="3">7A / NATL</button></div>
+                <div class="field-header" style="margin-top:8px"><label class="field-label" for="sl-prod">VARSITY PRODUCTION (0–100 INDEX)</label><span id="out-prod" class="field-readout">–</span></div>
+                <input id="sl-prod" type="range" min="0" max="100" step="1" />
+                <div id="prod-stats" class="mono" style="font-size:var(--text-meta);margin-top:4px"></div>
+                <div id="prod-w" class="mono" style="font-size:var(--text-meta);color:var(--ink-muted);margin-top:2px"></div>
+                <div class="note" style="margin-top:4px">50 = a typical varsity starter. The football numbers beside the slider are rough equivalents, not your real stats. Enter real ones in the outreach box on the Tools tab. Tier multipliers are plan assumptions (0.78, 1.00, 1.12, 1.24) and the effect on odds is capped and fades above 75.</div>
+              </div>
               <div id="factor-selects"></div>
               <div class="field-group">
                 <div class="field-header"><span class="field-label">WRITTEN OFFERS</span></div>
@@ -208,7 +217,7 @@
         <div class="col-7"><div class="panel" style="height:100%">
           <div class="panel-header"><div class="panel-title"><span class="sec-code">OUTREACH</span> COACH EMAIL &amp; X BIO GENERATOR</div><span id="x-len-tag" class="mono" style="font-size:var(--text-meta);font-weight:700"></span></div>
           <div class="panel-body">
-            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px"><input id="out-school" class="text-input" type="text" placeholder="Target university" aria-label="Target university" /><input id="out-coach" class="text-input" type="text" placeholder="Coach last name" aria-label="Position coach" /><input id="out-hudl" class="text-input" type="text" placeholder="Hudl link" aria-label="Hudl link" /></div>
+            <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px"><input id="out-stats" class="text-input" style="grid-column:1/-1" type="text" placeholder="Your real varsity stats, e.g. 62 rec, 1,010 yds, 11 TD" aria-label="Varsity stats line" /><input id="out-school" class="text-input" type="text" placeholder="Target university" aria-label="Target university" /><input id="out-coach" class="text-input" type="text" placeholder="Coach last name" aria-label="Position coach" /><input id="out-hudl" class="text-input" type="text" placeholder="Hudl link" aria-label="Hudl link" /></div>
             <div style="margin-bottom:12px"><div class="field-header"><span class="field-label">X (TWITTER) BIO</span><button class="btn btn-sm" data-act="copy" data-el="x-bio-box">COPY BIO</button></div><div id="x-bio-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.45"></div></div>
             <div><div class="field-header"><span class="field-label">COACH OUTREACH EMAIL</span><button class="btn btn-sm" data-act="copy" data-el="email-box">COPY EMAIL</button></div><pre id="email-box" class="mono" style="padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);font-size:var(--text-sm);line-height:1.5;white-space:pre-wrap"></pre></div>
           </div></div></div>
@@ -259,7 +268,7 @@
         <div class="panel-header"><div class="panel-title"><span class="sec-code">ROSTER</span> TEAM D1 PROJECTION BOARD <span class="mono" style="color:var(--ink-muted)">· SAMPLE ROWS ARE EXAMPLES, REPLACE THEM</span></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input id="roster-search" class="text-input" style="width:190px" type="text" placeholder="FILTER ROSTER [/]…" aria-label="Filter roster" /><button class="btn btn-sm btn-primary" data-act="addroster">+ ADD ACTIVE PROSPECT</button><button class="btn btn-sm" data-act="csv" data-mode="roster">IMPORT / EXPORT ROSTER CSV</button></div></div>
         <div style="overflow-x:auto"><table class="data-table"><thead><tr>
-          <th data-act="sort" data-k="name" style="cursor:pointer">PROSPECT ▲▼</th><th data-act="sort" data-k="pos" style="cursor:pointer">POS ▲▼</th><th class="num" data-act="sort" data-k="grade" style="cursor:pointer">YR ▲▼</th><th class="num">HT / WT</th><th class="num">40-YD</th><th class="num" data-act="sort" data-k="gpa" style="cursor:pointer">GPA ▲▼</th><th class="num" data-act="sort" data-k="adh" style="cursor:pointer">ADH ▲▼</th>
+          <th data-act="sort" data-k="name" style="cursor:pointer">PROSPECT ▲▼</th><th data-act="sort" data-k="pos" style="cursor:pointer">POS ▲▼</th><th class="num" data-act="sort" data-k="grade" style="cursor:pointer">YR ▲▼</th><th class="num">HT / WT</th><th class="num">40-YD</th><th class="num" data-act="sort" data-k="gpa" style="cursor:pointer">GPA ▲▼</th><th class="num" data-act="sort" data-k="adh" style="cursor:pointer">ADH ▲▼</th><th data-act="sort" data-k="tier" style="cursor:pointer">TIER ▲▼</th><th class="num" data-act="sort" data-k="prod" style="cursor:pointer">PROD ▲▼</th>
           <th class="num" data-act="sort" data-k="p4" style="cursor:pointer">P4 ▲▼</th><th class="num" data-act="sort" data-k="g5" style="cursor:pointer">G5 ▲▼</th><th class="num" data-act="sort" data-k="fcs" style="cursor:pointer">FCS ▲▼</th><th class="num" data-act="sort" data-k="d1" style="cursor:pointer">TOTAL D1 ▲▼</th><th>BOTTLENECK</th><th>ACTION</th></tr></thead><tbody id="roster-tbody"></tbody></table></div>
       </div>
     </section>
