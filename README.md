@@ -30,6 +30,7 @@ A complete, position-by-position plan for taking a high school player to college
 | `calculator/index.html` | **D1 probability calculator** (open in a browser; works offline) |
 | `ROADMAP.md` + `roadmap/<POS>.md` | **Start here for execution:** week-by-week checklists, test-week scorecards and pace targets for all 11 positions |
 | `site/` | The roadmap as an interactive web page (`index.html` + `roadmap-data.json`; rebuild data with `node tools/build_site_data.js`) |
+| `site/combined/` | **Calculator + roadmap on one page** (source `site/combined.src.html`; rebuild with `node tools/build_site_data.js && node tools/build_combined.js`) |
 | `weekly/` | Week-by-week metric ranges, 208 weeks per position (CSV) |
 | `tools/` | `funnel.py` (outreach calibrator), `gen_weekly.js`, `build_calculator.js`, `gate_table.js` |
 | `positions/` | QB, RB, WR, TE, OL, DL, LB, DB, K-P-LS |
