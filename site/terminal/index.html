@@ -1108,6 +1108,12 @@
                   <select id="in-week" class="select-input"><option value="20">20 · DEC/JAN</option><option value="36">36 · APRIL</option><option value="47">47 · JUNE</option></select></div>
               </div>
               <div id="metric-sliders"></div>
+              <div class="field-group" id="max-calc" style="border:1px dashed var(--ink-muted);padding:10px;margin-top:6px">
+                <div class="field-header"><label class="field-label" for="mx-in">ONLY KNOW YOUR BENCH MAX? (LB, ONE REP)</label></div>
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><input id="mx-in" class="text-input" style="width:110px" type="number" min="0" max="800" step="5" placeholder="e.g. 275" inputmode="numeric" /><button id="mx-use" class="btn btn-sm" data-act="maxuse">USE AS MY BENCH</button></div>
+                <div id="mx-out" class="mono" style="font-size:var(--text-meta);margin-top:6px"></div>
+                <div class="note" style="margin-top:4px">Converts a max to the 225 lb rep count the model scores, using the Epley and Brzycki formulas averaged. It is an estimate and drifts above about 10 reps. A real 225 test or a fresh max beats an old one.</div>
+              </div>
               <div class="field-group">
                 <div class="field-header"><label class="field-label" for="sl-wing">WINGSPAN</label><span id="out-wing" class="field-readout">–</span></div>
                 <input id="sl-wing" type="range" min="60" max="90" step="0.5" />
@@ -1783,7 +1789,7 @@ function fit(p) {
     const bar = $('baseline-diff-bar');
     if (S.baseline) { bar.classList.remove('hidden'); const bs = S.baseline, d = (a, c, dp, u, inv) => { const x = a - c; if (Math.abs(x) < 0.005) return '0'; const good = inv ? x < 0 : x > 0; return `<span style="color:${good ? 'var(--sig-green)' : 'var(--sig-red)'}">${x > 0 ? '+' : '−'}${Math.abs(x).toFixed(dp)}${u}</span>`; };
       $('baseline-diff-metrics').innerHTML = `<span>DIFF VS BASELINE (${esc(bs.name.toUpperCase())}):</span><span>D1 ${d(e.t.d1 * 100, bs.d1 * 100, 1, ' PTS')}</span><span>P4 ${d(e.t.p4 * 100, bs.p4 * 100, 2, ' PTS')}</span><span>GPA ${d(p.gpa, bs.gpa, 2, '')}</span>`; } else bar.classList.add('hidden');
-    renderBullets(e); renderTraj(e); renderFit(e); renderDx(e); renderTop();
+    renderMaxCalc(); renderBullets(e); renderTraj(e); renderFit(e); renderDx(e); renderTop();
   }
   function renderTop() { $('metric-btns').innerHTML = posM(S.p.pos).filter((m) => m.id !== 'height').map((m) => `<button class="seg-opt ${chartMetric() === m.id ? 'active' : ''}" data-act="cm" data-m="${m.id}">${esc((m.id === 'forty' ? '40-YD' : m.label).toUpperCase())}</button>`).join(''); }
   const chartMetric = () => { const ms = posM(S.p.pos).filter((m) => m.id !== 'height'); return ms.some((m) => m.id === S.chartMetric) ? S.chartMetric : (ms.find((m) => m.id === 'forty') || ms[0]).id; };
@@ -2021,7 +2027,7 @@ function fit(p) {
   function openCsv(mode) {
     csvMode = mode; $('csv-modal').classList.remove('hidden'); $('csv-status').classList.add('hidden'); const ta = $('csv-textarea');
     if (mode === 'roster') {
-      const mids = ['height', 'weight', 'forty', 'vertical', 'agility', 'bench', 'throwvel']; $('csv-title').textContent = 'ROSTER CSV'; $('csv-hint').textContent = 'COLUMNS: ' + ROSTER_COLS.concat(mids).join(',') + ' · HEIGHT IN INCHES · PASTE ROWS AND APPLY (REPLACES THE ROSTER)'; $('csv-apply').classList.remove('hidden'); $('csv-add').classList.remove('hidden'); $('csv-drop').classList.remove('hidden'); $('csv-add').classList.remove('hidden');
+      const mids = ['height', 'weight', 'forty', 'vertical', 'agility', 'bench', 'throwvel']; $('csv-title').textContent = 'ROSTER CSV'; $('csv-hint').textContent = 'COLUMNS: ' + ROSTER_COLS.concat(mids).join(',') + ' · HEIGHT IN INCHES · OPTIONAL benchmax (LB) CONVERTS TO 225 REPS · PASTE ROWS AND APPLY (REPLACES THE ROSTER)'; $('csv-apply').classList.remove('hidden'); $('csv-add').classList.remove('hidden'); $('csv-drop').classList.remove('hidden'); $('csv-add').classList.remove('hidden');
       ta.value = [ROSTER_COLS.concat(mids).join(',')].concat(S.roster.map((p) => ROSTER_COLS.map((c) => ({ honors: p.fac.honors, verified: p.fac.verified, camps: p.fac.camps, outreach: p.fac.outreach, injury: p.fac.injury, film: p.film ? 1 : 0 }[c] ?? p[c])).concat(mids.map((id) => (p.vals[p.pos] && p.vals[p.pos][id] != null ? p.vals[p.pos][id] : ''))).map((x) => `"${String(x).replace(/"/g, '""')}"`).join(','))).join('\n');
     } else {
       const pos = S.led.pos, g = S.led.grade; $('csv-title').textContent = `${pos} PLAN · GRADE ${g}`; $('csv-hint').textContent = 'WEEKLY PLAN EXPORT (READ-ONLY): COPY INTO A SPREADSHEET'; $('csv-apply').classList.add('hidden'); $('csv-add').classList.add('hidden'); $('csv-drop').classList.add('hidden');
@@ -2037,7 +2043,7 @@ function fit(p) {
     for (let n = 0; n < rows.length; n++) { const r = rows[n], pos = String(r[ix('pos')] || '').trim().toUpperCase(); if (!POS_LIST.includes(pos)) return { error: `ROW ${n + 2}: UNKNOWN POSITION "${pos}" (USE ${POS_LIST.join(', ')})` };
       const g = (c, d) => (ix(c) >= 0 && String(r[ix(c)] || '').trim() !== '' ? String(r[ix(c)]).trim() : d), num = (c, d, lo, hi) => { const v = parseFloat(g(c, d)); return Number.isNaN(v) ? d : Math.max(lo, Math.min(hi, v)); };
       const p = Object.assign(newProspect(), { name: String(g('name', 'PLAYER')), pos, grade: Math.round(num('grade', 11, 9, 12)), week: [20, 36, 47].includes(+g('week', 36)) ? +g('week', 36) : 36, gpa: num('gpa', 3, 0, 4.5), adh: num('adh', 70, 0, 100), timing: g('timing', 'laser') === 'hand' ? 'hand' : 'laser', film: String(g('film', '1')) !== '0', vals: {}, fac: { honors: Math.round(num('honors', 0, 0, 2)), verified: Math.round(num('verified', 1, 0, 1)), camps: Math.round(num('camps', 0, 0, 2)), outreach: Math.round(num('outreach', 1, 0, 2)), injury: Math.round(num('injury', 0, 0, 1)) } });
-      p.vals[pos] = {}; posM(pos).forEach((m) => { const raw = g(m.id, ''); if (raw === '') return; const v = m.id === 'height' && /['"′″-]/.test(raw) ? M.parseHt(raw) : parseFloat(raw); if (v != null && !Number.isNaN(v)) p.vals[pos][m.id] = v; }); out.push(p); }
+      p.vals[pos] = {}; posM(pos).forEach((m) => { let raw = g(m.id, ''); if (raw === '' && m.id === 'bench') { const bm = benchEst(parseFloat(g('benchmax', ''))); if (bm) raw = String(bm.reps); } if (raw === '') return; const v = m.id === 'height' && /['"′″-]/.test(raw) ? M.parseHt(raw) : parseFloat(raw); if (v != null && !Number.isNaN(v)) p.vals[pos][m.id] = v; }); out.push(p); }
     return { players: out };
   }
   function csvStatus(msg, ok) { const el = $('csv-status'); el.textContent = msg; el.classList.remove('hidden'); el.style.borderColor = ok ? 'var(--sig-green)' : 'var(--sig-red)'; el.style.background = ok ? 'var(--sig-green-bg)' : 'var(--sig-red-bg)'; el.style.color = ok ? 'var(--sig-green)' : 'var(--sig-red)'; }
@@ -2107,7 +2113,7 @@ function fit(p) {
     else if (a === 'chk') { const k = ck(S.led.pos, S.led.grade, S.led.week, t.dataset.c, t.dataset.i); if (S.checks[k]) delete S.checks[k]; else S.checks[k] = 1; save(); renderLedger(); }
     else if (a === 'complete') { weekItems(S.led.pos, S.led.grade, S.led.week).forEach((c, ci) => c.items.forEach((_, i) => { S.checks[ck(S.led.pos, S.led.grade, S.led.week, ci, i)] = 1; })); save(); renderLedger(); }
     else if (a === 'loadlogged') loadLogged(); else if (a === 'core') { S.ncaa[t.dataset.k] = Math.max(0, S.ncaa[t.dataset.k] + +t.dataset.d); save(); renderAll(); }
-    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'prs') { PR().sheet = t.dataset.v; save(); renderPrint(); } else if (a === 'prc') { PR().scope = t.dataset.v; save(); renderPrint(); } else if (a === 'print') printNow(); else if (a === 'prcopy') { try { navigator.clipboard.writeText($('print-sheet').innerText); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY AS TEXT'; }, 1200); } catch (e2) { /* refused */ } } 
+    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'prs') { PR().sheet = t.dataset.v; save(); renderPrint(); } else if (a === 'prc') { PR().scope = t.dataset.v; save(); renderPrint(); } else if (a === 'print') printNow(); else if (a === 'maxuse') { const r = benchEst(parseFloat($('mx-in').value)); if (r) { (S.p.vals[S.p.pos] = S.p.vals[S.p.pos] || {}).bench = r.reps; save(); buildSliders(); syncInputs(); renderAll(); } } else if (a === 'prcopy') { try { navigator.clipboard.writeText($('print-sheet').innerText); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY AS TEXT'; }, 1200); } catch (e2) { /* refused */ } } 
     else if (a === 'campgo') campGo(); else if (a === 'sort') { S.rsort = { k: t.dataset.k, d: S.rsort.k === t.dataset.k ? -S.rsort.d : -1 }; save(); renderRoster(); }
     else if (a === 'loadr') { S.p = Object.assign(newProspect(), clone(S.roster[+t.dataset.i])); save(); init2(); tab('simulator'); } else if (a === 'delr') { S.roster.splice(+t.dataset.i, 1); save(); renderRoster(); }
     else if (a === 'cmdrun') { const it = cmdItems[+t.dataset.i]; closeCmd(); if (it) it[2](); }
@@ -2252,6 +2258,14 @@ function fit(p) {
   }
   function printNow() { try { window.print(); } catch (e) { /* blocked */ } $('pr-hint').classList.remove('hidden'); }
 
+  // ----- max bench -> estimated reps of 225 (most players know a max, not a 225 rep test)
+  const benchEst = (max) => { if (!(max > 0)) return null; const ep = Math.max(0, 30 * (max / 225 - 1)), br = max <= 225 ? 0 : Math.max(0, 37 - 36 * 225 / max), lo = Math.min(ep, br), hi = Math.max(ep, br); return { reps: Math.round((ep + br) / 2), lo: Math.floor(lo), hi: Math.ceil(hi) }; };
+  function renderMaxCalc() {
+    const v = parseFloat($('mx-in').value), r = benchEst(v), has = posM(S.p.pos).some((m) => m.id === 'bench');
+    $('mx-out').innerHTML = r ? (r.reps === 0 ? 'ABOUT <b>0</b> REPS AT 225 LB (MAX IS AT OR UNDER 225)' : `ABOUT <b>${r.reps}</b> REPS AT 225 LB <span style="color:var(--ink-muted)">(RANGE ${r.lo}–${r.hi})</span>`) : 'ENTER YOUR ONE-REP MAX IN POUNDS';
+    $('mx-use').disabled = !r || !has; $('mx-use').textContent = has ? 'USE AS MY BENCH' : `${S.p.pos} HAS NO BENCH TEST`;
+  }
+
   // ----- input wiring
   function wire() {
     $('in-name').addEventListener('input', () => { S.p.name = $('in-name').value; save(); renderEstimator(); if (S.tab === 'manual') renderOutreach(); });
@@ -2265,6 +2279,7 @@ function fit(p) {
     $('ledger-wk-slider').addEventListener('input', () => { S.led.week = +$('ledger-wk-slider').value; save(); renderLedger(); });
     ['out-school', 'out-coach', 'out-hudl'].forEach((id) => $(id).addEventListener('input', () => renderOutreach()));
         $('roster-search').addEventListener('input', renderRoster);
+    $('mx-in').addEventListener('input', renderMaxCalc);
     [['pr-pos', 'pos'], ['pr-grade', 'grade'], ['pr-week', 'week'], ['pr-who', 'who']].forEach(([id, k]) => $(id).addEventListener('change', () => { PR()[k] = k === 'grade' || k === 'week' ? +$(id).value : $(id).value; if (k === 'grade') PR().week = Math.min(PR().week, 52); save(); renderPrint(); }));
     $('pr-team').addEventListener('input', () => { PR().team = $('pr-team').value; save(); renderPrint(); }); $('pr-coach').addEventListener('input', () => { PR().coach = $('pr-coach').value; save(); renderPrint(); });
     $('guide-sel').addEventListener('change', () => { S.guide = $('guide-sel').value; save(); renderGuide(); });
