@@ -1276,12 +1276,14 @@
   <div id="cmd-modal" class="modal-backdrop hidden" data-act="backdrop"><div class="modal-box" style="max-width:560px">
     <div class="panel-header"><div class="panel-title"><span class="sec-code">⌘K</span> COMMAND PALETTE</div><button class="btn btn-sm" data-act="closecmd">ESC</button></div>
     <div style="padding:12px"><input id="cmd-input" class="text-input" type="text" placeholder="TYPE POSITION, TAB, GUIDE OR ACTION…" aria-label="Command search" /></div><div id="cmd-list" class="cmd-list"></div></div></div>
+  <input id="csv-file" type="file" accept=".csv,text/csv,text/plain" class="hidden" aria-label="Choose a CSV file" />
+  <div id="drop-overlay" class="hidden" style="position:fixed;inset:0;z-index:200;background:rgba(17,19,22,.78);display:flex;align-items:center;justify-content:center;pointer-events:none"><div class="mono" style="padding:40px 56px;border:3px dashed #fff;color:#fff;font-size:20px;font-weight:700;letter-spacing:.06em;text-align:center">DROP CSV TO IMPORT ROSTER<div style="font-size:12px;margin-top:8px;font-weight:500">header row needs name and pos · you confirm before anything changes</div></div></div>
   <div id="csv-modal" class="modal-backdrop hidden" data-act="backdrop"><div class="modal-box">
     <div class="panel-header"><div class="panel-title"><span class="sec-code">CSV</span> <span id="csv-title"></span></div><button class="btn btn-sm" data-act="closecsv">ESC</button></div>
-    <div class="panel-body" style="display:flex;flex-direction:column;gap:12px"><div id="csv-hint" class="mono" style="font-size:var(--text-meta);padding:8px 10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle)"></div>
+    <div class="panel-body" style="display:flex;flex-direction:column;gap:12px"><div id="csv-drop" class="mono" style="padding:14px;border:2px dashed var(--ink-muted);text-align:center;font-size:var(--text-meta);font-weight:700;cursor:pointer" data-act="csvpick">DROP A .CSV FILE ANYWHERE ON THE PAGE, OR CLICK HERE TO CHOOSE ONE</div><div id="csv-hint" class="mono" style="font-size:var(--text-meta);padding:8px 10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle)"></div>
       <div id="csv-status" class="mono hidden" style="font-size:var(--text-meta);font-weight:700;padding:6px 10px;border:1px solid var(--sig-red);background:var(--sig-red-bg);color:var(--sig-red)"></div>
       <textarea id="csv-textarea" rows="10" class="mono" style="width:100%;padding:10px;background:var(--bg-recessed);border:1px solid var(--rule-subtle);color:var(--ink-primary);font-size:var(--text-meta)"></textarea>
-      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><button class="btn" data-act="csvcopy">COPY TO CLIPBOARD</button><div style="display:flex;gap:8px"><button class="btn" data-act="closecsv">CLOSE</button><button id="csv-apply" class="btn btn-primary" data-act="csvapply">APPLY CSV</button></div></div></div></div></div>
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><button class="btn" data-act="csvcopy">COPY TO CLIPBOARD</button><div style="display:flex;gap:8px"><button class="btn" data-act="closecsv">CLOSE</button><button id="csv-add" class="btn" data-act="csvadd">ADD TO ROSTER</button><button id="csv-apply" class="btn btn-primary" data-act="csvapply">REPLACE ROSTER</button></div></div></div></div></div>
 
 <script>
 /* D1 probability model + weekly development ranges.
@@ -2019,23 +2021,46 @@ function fit(p) {
   function openCsv(mode) {
     csvMode = mode; $('csv-modal').classList.remove('hidden'); $('csv-status').classList.add('hidden'); const ta = $('csv-textarea');
     if (mode === 'roster') {
-      const mids = ['height', 'weight', 'forty', 'vertical', 'agility', 'bench', 'throwvel']; $('csv-title').textContent = 'ROSTER CSV'; $('csv-hint').textContent = 'COLUMNS: ' + ROSTER_COLS.concat(mids).join(',') + ' · HEIGHT IN INCHES · PASTE ROWS AND APPLY (REPLACES THE ROSTER)'; $('csv-apply').classList.remove('hidden');
+      const mids = ['height', 'weight', 'forty', 'vertical', 'agility', 'bench', 'throwvel']; $('csv-title').textContent = 'ROSTER CSV'; $('csv-hint').textContent = 'COLUMNS: ' + ROSTER_COLS.concat(mids).join(',') + ' · HEIGHT IN INCHES · PASTE ROWS AND APPLY (REPLACES THE ROSTER)'; $('csv-apply').classList.remove('hidden'); $('csv-add').classList.remove('hidden'); $('csv-drop').classList.remove('hidden'); $('csv-add').classList.remove('hidden');
       ta.value = [ROSTER_COLS.concat(mids).join(',')].concat(S.roster.map((p) => ROSTER_COLS.map((c) => ({ honors: p.fac.honors, verified: p.fac.verified, camps: p.fac.camps, outreach: p.fac.outreach, injury: p.fac.injury, film: p.film ? 1 : 0 }[c] ?? p[c])).concat(mids.map((id) => (p.vals[p.pos] && p.vals[p.pos][id] != null ? p.vals[p.pos][id] : ''))).map((x) => `"${String(x).replace(/"/g, '""')}"`).join(','))).join('\n');
     } else {
-      const pos = S.led.pos, g = S.led.grade; $('csv-title').textContent = `${pos} PLAN · GRADE ${g}`; $('csv-hint').textContent = 'WEEKLY PLAN EXPORT (READ-ONLY): COPY INTO A SPREADSHEET'; $('csv-apply').classList.add('hidden');
+      const pos = S.led.pos, g = S.led.grade; $('csv-title').textContent = `${pos} PLAN · GRADE ${g}`; $('csv-hint').textContent = 'WEEKLY PLAN EXPORT (READ-ONLY): COPY INTO A SPREADSHEET'; $('csv-apply').classList.add('hidden'); $('csv-add').classList.add('hidden'); $('csv-drop').classList.add('hidden');
       const q = (x) => `"${String(x).replace(/"/g, '""')}"`; ta.value = ['week,week_of,phase,test,deload,action,done_items,total_items'].concat(rowsForPos(pos, g).map((r) => { const [d, n] = weekDone(pos, g, r[1]); return [r[1], r[2], r[3], r[4] ? 'TEST' : '', r[5] ? 'deload' : '', r[6], d, n].map(q).join(','); })).join('\n');
     }
   }
   const rowsForPos = (pos, g) => D.pos[pos].rows.filter((r) => r[0] === g);
   function parseCsv(t) { const rows = []; let cur = [], f = '', q = false; for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; } else if (c === '"') q = true; else if (c === ',') { cur.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; cur.push(f); rows.push(cur); cur = []; f = ''; } else f += c; } if (f !== '' || cur.length) { cur.push(f); rows.push(cur); } return rows.filter((r) => r.some((x) => x !== '')); }
-  function applyCsv() {
-    const rows = parseCsv($('csv-textarea').value), hd = rows.shift() || [], ix = (c) => hd.indexOf(c), out = [];
-    const bad = (m) => { $('csv-status').textContent = m; $('csv-status').classList.remove('hidden'); };
-    if (ix('name') < 0 || ix('pos') < 0) return bad('HEADER MUST INCLUDE name AND pos');
-    for (const r of rows) { const pos = (r[ix('pos')] || '').toUpperCase(); if (!POS_LIST.includes(pos)) return bad('UNKNOWN POSITION: ' + pos); const g = (c, d) => (ix(c) >= 0 && r[ix(c)] !== '' ? r[ix(c)] : d);
-      const p = Object.assign(newProspect(), { name: String(g('name', 'PLAYER')), pos, grade: Math.max(9, Math.min(12, +g('grade', 11))), week: [20, 36, 47].includes(+g('week', 36)) ? +g('week', 36) : 36, gpa: +g('gpa', 3), adh: +g('adh', 70), timing: g('timing', 'laser') === 'hand' ? 'hand' : 'laser', film: String(g('film', '1')) !== '0', vals: {}, fac: { honors: +g('honors', 0), verified: +g('verified', 1), camps: +g('camps', 0), outreach: +g('outreach', 1), injury: +g('injury', 0) } });
-      p.vals[pos] = {}; posM(pos).forEach((m) => { const v = parseFloat(g(m.id, '')); if (!Number.isNaN(v)) p.vals[pos][m.id] = v; }); out.push(p); }
-    S.roster = out; save(); renderRoster(); $('csv-modal').classList.add('hidden');
+  function csvCheck(text) {   // parse and validate roster CSV text; returns {players} or {error}
+    const rows = parseCsv(String(text).replace(/^﻿/, '')), hd = (rows.shift() || []).map((x) => String(x).trim().toLowerCase()), ix = (c) => hd.indexOf(c), out = [];
+    if (ix('name') < 0 || ix('pos') < 0) return { error: 'HEADER ROW MUST INCLUDE name AND pos (FIRST LINE OF THE FILE)' };
+    if (!rows.length) return { error: 'NO PLAYER ROWS FOUND UNDER THE HEADER' };
+    for (let n = 0; n < rows.length; n++) { const r = rows[n], pos = String(r[ix('pos')] || '').trim().toUpperCase(); if (!POS_LIST.includes(pos)) return { error: `ROW ${n + 2}: UNKNOWN POSITION "${pos}" (USE ${POS_LIST.join(', ')})` };
+      const g = (c, d) => (ix(c) >= 0 && String(r[ix(c)] || '').trim() !== '' ? String(r[ix(c)]).trim() : d), num = (c, d, lo, hi) => { const v = parseFloat(g(c, d)); return Number.isNaN(v) ? d : Math.max(lo, Math.min(hi, v)); };
+      const p = Object.assign(newProspect(), { name: String(g('name', 'PLAYER')), pos, grade: Math.round(num('grade', 11, 9, 12)), week: [20, 36, 47].includes(+g('week', 36)) ? +g('week', 36) : 36, gpa: num('gpa', 3, 0, 4.5), adh: num('adh', 70, 0, 100), timing: g('timing', 'laser') === 'hand' ? 'hand' : 'laser', film: String(g('film', '1')) !== '0', vals: {}, fac: { honors: Math.round(num('honors', 0, 0, 2)), verified: Math.round(num('verified', 1, 0, 1)), camps: Math.round(num('camps', 0, 0, 2)), outreach: Math.round(num('outreach', 1, 0, 2)), injury: Math.round(num('injury', 0, 0, 1)) } });
+      p.vals[pos] = {}; posM(pos).forEach((m) => { const raw = g(m.id, ''); if (raw === '') return; const v = m.id === 'height' && /['"′″-]/.test(raw) ? M.parseHt(raw) : parseFloat(raw); if (v != null && !Number.isNaN(v)) p.vals[pos][m.id] = v; }); out.push(p); }
+    return { players: out };
+  }
+  function csvStatus(msg, ok) { const el = $('csv-status'); el.textContent = msg; el.classList.remove('hidden'); el.style.borderColor = ok ? 'var(--sig-green)' : 'var(--sig-red)'; el.style.background = ok ? 'var(--sig-green-bg)' : 'var(--sig-red-bg)'; el.style.color = ok ? 'var(--sig-green)' : 'var(--sig-red)'; }
+  function applyCsv(add) {
+    const r = csvCheck($('csv-textarea').value); if (r.error) return csvStatus(r.error, false);
+    S.roster = add ? (S.roster || []).concat(r.players) : r.players; save(); renderRoster(); $('csv-modal').classList.add('hidden');
+  }
+  function loadCsvFile(file) {   // from a drop or the file picker: read it, open the import window, validate, wait for the user to confirm
+    if (!file) return;
+    if (file.size > 2e6) { openCsv('roster'); return csvStatus('FILE IS OVER 2 MB, NOT A ROSTER CSV', false); }
+    const fr = new FileReader();
+    fr.onload = () => { openCsv('roster'); $('csv-textarea').value = String(fr.result); const r = csvCheck(fr.result);
+      if (r.error) csvStatus(`${file.name.toUpperCase()}: ${r.error}`, false); else csvStatus(`${file.name.toUpperCase()}: ${r.players.length} PLAYER${r.players.length === 1 ? '' : 'S'} READY · CHOOSE REPLACE ROSTER OR ADD TO ROSTER`, true); };
+    fr.onerror = () => { openCsv('roster'); csvStatus('COULD NOT READ THAT FILE', false); }; fr.readAsText(file);
+  }
+  let dragN = 0;
+  function wireDrop() {
+    const ov = $('drop-overlay'), hasFiles = (e) => e.dataTransfer && Array.from(e.dataTransfer.types || []).includes('Files');
+    window.addEventListener('dragenter', (e) => { if (!hasFiles(e)) return; e.preventDefault(); dragN++; ov.classList.remove('hidden'); });
+    window.addEventListener('dragover', (e) => { if (hasFiles(e)) e.preventDefault(); });
+    window.addEventListener('dragleave', (e) => { if (!hasFiles(e)) return; dragN = Math.max(0, dragN - 1); if (!dragN) ov.classList.add('hidden'); });
+    window.addEventListener('drop', (e) => { if (!hasFiles(e)) return; e.preventDefault(); dragN = 0; ov.classList.add('hidden'); loadCsvFile(e.dataTransfer.files[0]); });
+    $('csv-file').addEventListener('change', () => { loadCsvFile($('csv-file').files[0]); $('csv-file').value = ''; });
   }
 
   // ----- command palette
@@ -2072,7 +2097,7 @@ function fit(p) {
     const t = ev.target.closest('[data-act]'); if (!t) return; const a = t.dataset.act;
     if (a === 'backdrop') { if (ev.target === t) { closeCmd(); $('csv-modal').classList.add('hidden'); } return; }
     if (a === 'tab') tab(t.dataset.tab); else if (a === 'cmd') openCmd(); else if (a === 'theme') theme(); else if (a === 'reset') reset(); else if (a === 'csv') openCsv(t.dataset.mode);
-    else if (a === 'closecmd') closeCmd(); else if (a === 'closecsv') $('csv-modal').classList.add('hidden'); else if (a === 'csvcopy') { try { navigator.clipboard.writeText($('csv-textarea').value); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY TO CLIPBOARD'; }, 1200); } catch (e) { /* refused */ } } else if (a === 'csvapply') applyCsv();
+    else if (a === 'closecmd') closeCmd(); else if (a === 'closecsv') $('csv-modal').classList.add('hidden'); else if (a === 'csvcopy') { try { navigator.clipboard.writeText($('csv-textarea').value); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY TO CLIPBOARD'; }, 1200); } catch (e) { /* refused */ } } else if (a === 'csvapply') applyCsv(false); else if (a === 'csvadd') applyCsv(true); else if (a === 'csvpick') $('csv-file').click();
     else if (a === 'pos') setPos(t.dataset.pos); else if (a === 'arch') archetype(t.dataset.a);
     else if (a === 'timing') { S.p.timing = t.dataset.t; save(); syncInputs(); renderEstimator(); } else if (a === 'film') { S.p.film = t.dataset.v === '1'; save(); syncInputs(); renderEstimator(); }
     else if (a === 'snap') { const e = evalP(S.p); S.baseline = { name: S.p.name, d1: e.t.d1, p4: e.t.p4, gpa: S.p.gpa }; save(); renderEstimator(); } else if (a === 'clearsnap') { S.baseline = null; save(); renderEstimator(); }
@@ -2259,7 +2284,7 @@ function fit(p) {
     document.documentElement.classList.toggle('dark', S.dark); $('theme-label').textContent = S.dark ? 'DAY FILM' : 'NIGHT FILM';
     $('ledger-pos').innerHTML = POS_LIST.map((k) => `<option value="${k}">${k} · ${esc(M.POSITIONS[k].name.toUpperCase())}</option>`).join(''); $('ledger-pos').value = S.led.pos;
     $('guide-sel').innerHTML = GUIDES.map((g) => `<option value="${g.id}">${esc(g.id + ' · ' + g.title.replace(/^#\s*/, '').slice(0, 80))}</option>`).join('');
-    buildPosStrip(); buildSliders(); syncInputs(); tab(S.tab);
+    wireDrop(); buildPosStrip(); buildSliders(); syncInputs(); tab(S.tab);
   }
   function decodeRoadmap(d) { if (!d.enc) return d; const Sx = d.S, f = (a) => a.map((i) => Sx[i]); Object.keys(d.pos).forEach((k) => { const P = d.pos[k]; P.rows.forEach((r) => { for (let n = 1; n <= 4; n++) r[r.length - n] = f(r[r.length - n]); }); ['stat', 'recruit', 'train', 'fit', 'extra', 'lower'].forEach((m) => Object.keys(P[m]).forEach((x) => { P[m][x] = f(P[m][x]); })); }); Object.keys(d.days).forEach((x) => { d.days[x] = f(d.days[x]); }); d.enc = 0; d.S = null; return d; }
   Promise.all([fetch('roadmap-data.json').then((r) => r.json()), fetch('guides.json').then((r) => r.json())]).then(([d, g]) => {
