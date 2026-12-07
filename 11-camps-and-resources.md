@@ -27,6 +27,17 @@ Sources: [NCSA: are ID camps worth it](https://www.ncsasports.org/recruiting/are
 
 The [combined page](https://claude.ai/artifact/UnRh56vdeSS9nxM5M7n7dn) has an "Is this camp worth the money?" card (source `calculator/camps.js`). It scores: type, school tier, invitation, staff on the field, readiness (verified numbers and film), grade, and total cost. **7 or more = go, 4-6 = maybe (ask first), under 4 = skip and spend on the alternatives.** Before paying, always ask: which position-group coaches will be there (in writing), how many reps per athlete, is testing laser-timed with results in writing, refund policy.
 
+## Skill and mechanics camps (passing, WR, blocking footwork, tackling)
+
+A second kind of camp is for **getting better**, not for being seen: QB and passing camps, WR route-running and release camps, OL and TE blocking-footwork camps, DL hand-use camps, LB and DB tackling and coverage clinics, specialist kicking, punting and snapping clinics. They are built into the weekly timing as a separate track.
+
+- **Why:** film and verified numbers decide most evaluations, and mechanics (footwork, hand placement, tackling form, throwing base) are the part a good coach can change in weeks. They fit grades 9-11 best; grade 9 exposure camps are mostly wasted, skill camps are not.
+- **Timing (2026-27 weeks):** week 21 (Dec 28) pick the 1-2 weakest mechanics from film and testing; week 27 (Feb 1) find candidates; week 30 (Feb 22) run the camp check (type: skill camp); week 32 (Mar 8) register and record a "before" video; weekends in weeks 33, 37 and 41 attend (one a month at most, never a test, deload or track-meet weekend); weeks 37, 41 and 44 compare "before" and "after" video; no change in 6 weeks means stop paying and drill it with your trainer or coach.
+- **Vet before paying:** who coaches each group and their background, athlete-to-coach ratio and reps per player, take-home video or written feedback, and whether it fixes a weakness you can name. **A camp that promises offers or exposure is a red flag** (115): skill camps sell coaching, not recruiting.
+- **Tackling and blocking safety:** choose clinics that teach rugby-style, head-out-of-the-play tackling and limit full-speed live contact (36, 56), and ask about the injury policy.
+- **Each week** (weeks 17-44) the plan names one mechanic to drill 15 minutes three times and film from the same angle, rotating through the position's list.
+- **Scoring (plan rule, assumption D):** coaches +2/-1, reps per athlete +2/-1, feedback +1, fixes a named weakness +2/-1, promises offers -5, cost 0 to -3, grade 12 -1; 5+ go, 2-4 maybe, under 2 skip. The cheaper alternative is your trainer or school coach running the same drills with before and after film.
+
 ## What to spend on instead (in order; plan rule)
 
 1. **Film**: a second camera angle, a cut-up, two full games (04). Every coach sees it; $0-$200.

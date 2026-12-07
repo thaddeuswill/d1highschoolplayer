@@ -70,6 +70,10 @@ function daily(grade, week, phase, test, deload) {
     o.push(`${d(4)}: ${week === 45 ? 'deload: short lift or mobility only' : 'short lift' + lite}; pack the camp bag (cleats for turf and grass, clean gear, water, snacks)`);
     o.push(`${d(5)}: ${week >= 46 && week <= 49 ? 'CAMP DAY WINDOW: attend only camps that passed the worth-it check (11); arrive early, front of the line, thank-you email with film within 24 hours' : 'camp simulation or position skills; film clips'}`);
   }
+  if (grade <= 11) {
+    if (week === 32) o.push(`${d(0)}: SKILL CAMPS: register for the skill or mechanics camps that passed the check, and record a before video of the mechanic (same angle you will use after)`);
+    if ([33, 37, 41].includes(week)) o.push(`${d(5)}: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills`);
+  }
   if (grade >= 10 && grade <= 11) {
     if (week === 30) o.push(`${d(2)}: CAMPS: send the camp-info emails to every shortlisted position coach today (dates, fee, staff list, reps per player)`);
     if (week === 38) o.push(`${d(0)}: CAMPS: register for every camp that passed the worth-it check, and record it in trackers/camps.csv`);

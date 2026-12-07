@@ -124,6 +124,14 @@
         <label>Total cost ($: camp + travel + lodging) <input id="cc_cost" type="number" min="0" value="300"></label>
         <label><input id="cc_ready" type="checkbox" checked> Verified numbers and film are ready</label>
       </div>
+      <div id="cc_skill" class="grid2" style="gap:6px;margin-top:8px;display:none">
+        <b style="grid-column:1/-1">Skill camp questions</b>
+        <label><input id="cs_coaches" type="checkbox"> Coaches have a real track record</label>
+        <label><input id="cs_ratio" type="checkbox"> Small groups, many reps each</label>
+        <label><input id="cs_feedback" type="checkbox"> Video or written feedback to take home</label>
+        <label><input id="cs_fixes" type="checkbox"> Fixes a weakness I found in film or testing</label>
+        <label><input id="cs_promises" type="checkbox"> Promises offers or exposure (red flag)</label>
+      </div>
       <button id="cc_go" class="btn" style="margin-top:8px">Check this camp</button>
       <div id="cc_out" style="margin-top:10px"></div>
     </section>
@@ -399,9 +407,29 @@
     multi: { label: 'Multi-school regional camp or combine with college staffs present', pts: 2 },
     team: { label: 'High-school team camp at a college (your team attends)', pts: 1 },
     showcase: { label: 'Third-party showcase or "elite" camp', pts: 0 },
+    skill: { label: 'Skill / mechanics camp or clinic (passing, WR, blocking footwork, tackling): for improving, not for exposure', pts: 0 },
     seven: { label: '7-on-7 tournament', pts: -1 },
   };
+  function evaluateSkill(i) {
+    const R = [], ask = [], inst = []; let s = 0;
+    const add = (pts, txt) => { s += pts; R.push(txt + ' (' + (pts >= 0 ? '+' : '') + pts + ')'); };
+    add(i.coaches ? 2 : -1, i.coaches ? 'Coaches have a real track record (college, pro or proven high-school/position coaches)' : 'Coach credentials are unclear');
+    add(i.ratio ? 2 : -1, i.ratio ? 'Small groups with many reps per athlete' : 'Large groups, few reps each');
+    add(i.feedback ? 1 : 0, i.feedback ? 'You get video or written feedback to take home' : 'No take-home feedback');
+    add(i.fixes ? 2 : -1, i.fixes ? 'It fixes a specific weakness you found in film or testing' : 'No named weakness: you would be paying for generic reps');
+    if (i.promises) add(-5, 'Promises offers or recruiting exposure: a red flag (115)');
+    const c = +i.cost || 0; add(c <= 200 ? 0 : c <= 400 ? -1 : c <= 800 ? -2 : -3, 'Total cost $' + c);
+    add(i.grade === 12 ? -1 : 0, 'Grade ' + i.grade + (i.grade === 12 ? ': little time left to use the changes' : ': time to turn the changes into habits'));
+    const verdict = s >= 5 ? 'GO' : s >= 2 ? 'MAYBE' : 'SKIP';
+    ask.push('Who coaches each group, what is their background, and what is the athlete-to-coach ratio?');
+    ask.push('Can I see sample video or written feedback from a past camper at my position?');
+    ask.push('For tackling or blocking: how much live contact, and what is the injury policy? Look for head-out-of-the-play tackling and limited full-speed contact (36, 56)');
+    ask.push('What is the refund policy, and does anything depend on a recruiting promise? (it should not)');
+    if (verdict !== 'GO') { inst.push('Ask your trainer or school position coach to run the same drills for free and film your reps before and after'); inst.push('Watch college and high-school film of the technique, then drill it 15 minutes three times a week'); inst.push('Book one session with a position coach instead of a full camp'); }
+    return { score: s, verdict, reasons: R, ask, instead: inst, thresholds: 'Skill camp: 5+ go, 2-4 maybe, under 2 skip' };
+  }
   function evaluate(i) {
+    if (i.type === 'skill') return evaluateSkill(i);
     const R = [], ask = [], inst = []; let s = 0;
     const T = TYPES[i.type] || TYPES.showcase; s += T.pts; R.push(`Type: ${T.label} (${T.pts >= 0 ? '+' : ''}${T.pts})`);
     const tier = { target: 2, foundation: 2, reach: 0, none: -2 }[i.tier]; s += tier;
@@ -436,11 +464,13 @@
 (function(){
   const $=id=>document.getElementById(id),esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
   $('cc_type').innerHTML=Object.keys(CampCheck.TYPES).map(k=>`<option value="${k}">${esc(CampCheck.TYPES[k].label)}</option>`).join('');
+  const cs=()=>{const sk=$('cc_type').value==='skill';$('cc_skill').style.display=sk?'grid':'none';};
+  $('cc_type').addEventListener('change',cs);cs();
   $('cc_go').addEventListener('click',()=>{
     let grade=9;try{grade=JSON.parse(localStorage.getItem('cm_state')||'{}').grade||11;}catch(e){grade=11;}
-    const r=CampCheck.evaluate({type:$('cc_type').value,tier:$('cc_tier').value,invite:$('cc_invite').value,staff:$('cc_staff').value,cost:$('cc_cost').value,ready:$('cc_ready').checked,grade});
+    const r=CampCheck.evaluate({type:$('cc_type').value,tier:$('cc_tier').value,invite:$('cc_invite').value,staff:$('cc_staff').value,cost:$('cc_cost').value,ready:$('cc_ready').checked,grade,coaches:$('cs_coaches').checked,ratio:$('cs_ratio').checked,feedback:$('cs_feedback').checked,fixes:$('cs_fixes').checked,promises:$('cs_promises').checked});
     const cls=r.verdict==='GO'?'c-good':r.verdict==='MAYBE'?'c-warn':'c-bad';
-    $('cc_out').innerHTML=`<div class="big2"><span class="chip ${cls}">${r.verdict}</span> score ${r.score} (7+ go, 4-6 maybe, under 4 skip; grade ${grade} from the page)</div><ul>${r.reasons.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><b>Ask before paying</b><ul>${r.ask.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`+(r.instead.length?`<b>Spend on this instead</b><ul>${r.instead.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`:'');
+    $('cc_out').innerHTML=`<div class="big2"><span class="chip ${cls}">${r.verdict}</span> score ${r.score} (${r.thresholds||'7+ go, 4-6 maybe, under 4 skip'}; grade ${grade} from the page)</div><ul>${r.reasons.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><b>Ask before paying</b><ul>${r.ask.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`+(r.instead.length?`<b>Spend on this instead</b><ul>${r.instead.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`:'');
   });
 })();
 </script>

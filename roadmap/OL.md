@@ -648,6 +648,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -680,6 +681,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -712,6 +714,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -748,6 +751,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -783,6 +787,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camps: from the test results and your film pick the 1-2 weakest mechanics to fix. For a OL the usual list is: blocking footwork: get-off, kick slide, vertical set, anchor; hand placement and punch, reset after contact; run-block drive steps, pulls and climbs
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -814,6 +820,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -844,6 +851,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -875,6 +883,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -908,6 +917,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -940,6 +950,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -977,6 +988,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camps: look for OL technique camps (get-off, kick slide and vertical sets, hand placement, drive steps). Ask your trainer and school coach for referrals and vet each against the skill-camp questions in 11.
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1007,6 +1020,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1037,6 +1051,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1069,6 +1084,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camps: run each candidate through the camp check on the combined page (type: skill / mechanics camp); GO only if the coaches, reps, feedback and the weakness it fixes all check out
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1103,6 +1120,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1127,12 +1145,15 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Mar 12: lift C
   - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Mon Mar 8: SKILL CAMPS: register for the skill or mechanics camps that passed the check, and record a before video of the mechanic (same angle you will use after)
   - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camps: register for 1-2 that passed, on weekends that are not test weeks, deload weeks or track meets; record a "before" video of the mechanic today
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1157,12 +1178,15 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Mar 19: lift C
   - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat Mar 20: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1193,6 +1217,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1225,6 +1250,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1263,6 +1289,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1289,6 +1316,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Apr 16: lift C
   - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat Apr 17: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
@@ -1296,6 +1324,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1328,7 +1359,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
-  - *Contacts & film:* Camps: grade 9 is for learning only. Coaches rarely evaluate freshmen at camps, so go to a camp only if it is cheap, local and your coach recommends it; spend first on film, a trainer and grades (11)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Camps: grade 9 exposure camps are for learning only. Coaches rarely evaluate freshmen at camps, so skill and mechanics camps (below) are the better spend; first spend on film, a trainer and grades (11)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1359,6 +1391,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1393,6 +1426,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1420,6 +1454,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri May 14: lift C
   - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat May 15: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
   - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
@@ -1427,6 +1462,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1459,6 +1497,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1491,6 +1530,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1522,6 +1562,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2522,6 +2564,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2559,6 +2602,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2595,6 +2639,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2636,6 +2681,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2674,6 +2720,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camps: from the test results and your film pick the 1-2 weakest mechanics to fix. For a OL the usual list is: blocking footwork: get-off, kick slide, vertical set, anchor; hand placement and punch, reset after contact; run-block drive steps, pulls and climbs
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2710,6 +2758,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2743,6 +2792,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2779,6 +2829,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2814,6 +2865,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2850,6 +2902,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Contacts & film:* Camps: start the camp shortlist now (week of Jan 25): rank the target and foundation schools that have replied; the types that fit a OL are OL/DL position camps with college line coaches; single-school prospect days
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -2893,6 +2946,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camps: look for OL technique camps (get-off, kick slide and vertical sets, hand placement, drive steps). Ask your trainer and school coach for referrals and vet each against the skill-camp questions in 11.
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2927,6 +2982,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2960,6 +3016,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2998,6 +3055,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camps: run each candidate through the camp check on the combined page (type: skill / mechanics camp); GO only if the coaches, reps, feedback and the weakness it fixes all check out
   - *Contacts & film:* Camps: week of Feb 22: email each shortlisted position coach: ask for 2027 camp dates, fee, the position-group coaches on the field and the reps per player, in writing
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
@@ -3038,6 +3097,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3063,6 +3123,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Mar 12: lift C
   - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Mon Mar 8: SKILL CAMPS: register for the skill or mechanics camps that passed the check, and record a before video of the mechanic (same angle you will use after)
   - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -3071,6 +3132,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camps: register for 1-2 that passed, on weekends that are not test weeks, deload weeks or track meets; record a "before" video of the mechanic today
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -3096,6 +3159,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Mar 19: lift C
   - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat Mar 20: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -3103,6 +3167,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3136,6 +3202,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -3172,6 +3239,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
@@ -3214,6 +3282,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -3242,6 +3311,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Apr 16: lift C
   - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat Apr 17: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -3250,6 +3320,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
@@ -3287,6 +3360,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Contacts & film:* Camps: week of Apr 19: register for every camp that passed the check, pay deposits only after the staff list is confirmed in writing, and log it in trackers/camps.csv; ask each camp whether spots are limited
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -3321,6 +3395,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -3359,6 +3434,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
@@ -3388,6 +3464,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri May 14: lift C
   - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat May 15: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -3396,6 +3473,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -3433,6 +3513,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
@@ -3469,6 +3550,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -3504,6 +3586,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (week of May 31: final readiness check).
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -4565,6 +4649,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -4603,6 +4688,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4639,6 +4725,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -4680,6 +4767,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4719,6 +4807,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camps: from the test results and your film pick the 1-2 weakest mechanics to fix. For a OL the usual list is: blocking footwork: get-off, kick slide, vertical set, anchor; hand placement and punch, reset after contact; run-block drive steps, pulls and climbs
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -4755,6 +4845,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4788,6 +4879,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -4824,6 +4916,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4860,6 +4953,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -4896,6 +4990,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Contacts & film:* Camps: start the camp shortlist now (week of Jan 25): rank the target and foundation schools that have replied; the types that fit a OL are OL/DL position camps with college line coaches; single-school prospect days
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
@@ -4939,6 +5034,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camps: look for OL technique camps (get-off, kick slide and vertical sets, hand placement, drive steps). Ask your trainer and school coach for referrals and vet each against the skill-camp questions in 11.
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -4973,6 +5070,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -5007,6 +5105,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -5045,6 +5144,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camps: run each candidate through the camp check on the combined page (type: skill / mechanics camp); GO only if the coaches, reps, feedback and the weakness it fixes all check out
   - *Contacts & film:* Camps: week of Feb 22: email each shortlisted position coach: ask for 2027 camp dates, fee, the position-group coaches on the field and the reps per player, in writing
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -5085,6 +5186,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -5110,6 +5212,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Mar 11: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Mar 12: lift C
   - *Day by day:* Sat Mar 13: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Mon Mar 8: SKILL CAMPS: register for the skill or mechanics camps that passed the check, and record a before video of the mechanic (same angle you will use after)
   - *Day by day:* Sun Mar 14: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -5118,6 +5221,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camps: register for 1-2 that passed, on weekends that are not test weeks, deload weeks or track meets; record a "before" video of the mechanic today
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -5143,6 +5248,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Mar 18: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Mar 19: lift C
   - *Day by day:* Sat Mar 20: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat Mar 20: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun Mar 21: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -5151,6 +5257,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -5184,6 +5292,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
@@ -5220,6 +5329,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -5263,6 +5373,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
@@ -5292,6 +5403,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu Apr 15: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri Apr 16: lift C
   - *Day by day:* Sat Apr 17: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat Apr 17: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun Apr 18: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -5301,6 +5413,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Contacts & film:* Camps: run the worth-it check (combined page) on each shortlisted camp; keep only GO scores, ask the coach first on MAYBE, drop SKIP. Set one total budget for the summer (3-5 camps at most, 05)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -5338,6 +5453,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
   - *Contacts & film:* Camps: week of Apr 19: register for every camp that passed the check, pay deposits only after the staff list is confirmed in writing, and log it in trackers/camps.csv; ask each camp whether spots are limited
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -5372,6 +5488,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
@@ -5410,6 +5527,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -5440,6 +5558,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Day by day:* Thu May 13: position intervals and change-of-direction work; tutor session if any class is red; 10-minute follow-ups
   - *Day by day:* Fri May 14: lift C
   - *Day by day:* Sat May 15: position skills (route running, kicking, throwing, tackling form); collect film clips; track meet if in season
+  - *Day by day:* Sat May 15: SKILL CAMP DAY (if registered this weekend): film permitting, record the drills; Sunday write 3 takeaways and schedule them as 15-minute drills
   - *Day by day:* Sun May 16: grade check (10 minutes), controllables list, plan the week, weekly tracker update, full rest day when it is the planned one
   - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
   - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
@@ -5449,6 +5568,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill.
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
@@ -5486,6 +5608,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: finish and communication (OL must-show list in 04)
   - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): run-block drive steps, pulls and climbs (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -5521,6 +5644,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: pass sets and anchor (OL must-show list in 04)
   - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): blocking footwork: get-off, kick slide, vertical set, anchor (34-37)
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (ongoing).
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -5556,6 +5680,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
   - *Contacts & film:* Film clips to collect this week: run drive and pulls or climbs (OL must-show list in 04)
   - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): hand placement and punch, reset after contact (34-37)
+  - *Contacts & film:* Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach
   - *Contacts & film:* Camps: confirm travel, lodging and a parent for each registered camp; confirm with the coach by email that you are coming; make sure verified numbers and film are current and the one-page sheet is ready (week of May 31: final readiness check).
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)

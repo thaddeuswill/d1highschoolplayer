@@ -14,10 +14,52 @@ const POSCAMP = {
   P: 'specialist-specific camps and rankings (verify the current ones with each program); on-campus special-teams days',
   LS: 'specialist-specific camps (verify the current ones with each program); on-campus special-teams days',
 };
+const SKILLCAMP = {
+  QB: 'passing and QB-mechanics camps (throwing base, hip rotation, release, drop footwork)',
+  RB: 'RB skills clinics (cuts, ball security, pass protection, receiving)',
+  WR: 'WR route-running and release camps (press release, stems, breaks, high-point catches), ideally with DBs to work against',
+  TE: 'TE and OL blocking-footwork camps plus receiving clinics',
+  OL: 'OL technique camps (get-off, kick slide and vertical sets, hand placement, drive steps)',
+  DL: 'DL technique camps (get-off, hand use, pass-rush moves and counters)',
+  LB: 'LB and tackling clinics (rugby-style tackling, key reads, coverage drops)',
+  DB: 'DB technique camps (backpedal, transitions, press, ball skills, tackling in space)',
+  K: 'specialist kicking clinics (approach steps, plant foot, contact, follow-through)',
+  P: 'specialist punting clinics (drop, foot contact, hang time and direction)',
+  LS: 'long-snapper clinics (grip, hip drive, accuracy and time, blocking after the snap)',
+};
+const MECH = {
+  QB: ['throwing base, hip rotation, release point and follow-through (film from behind and from the side)', 'drop footwork and weight transfer to the target', 'throws on the move and off-platform', 'pocket movement and where the eyes go'],
+  RB: ['ball security and one-cut footwork', 'pass-protection footwork and hand placement', 'route and catching mechanics out of the backfield'],
+  WR: ['release footwork against press', 'route stems and breaks: sink the hips, plant, accelerate', 'catching mechanics: hands, high point, tuck', 'stalk-block footwork and hand placement'],
+  TE: ['blocking footwork: first step, base, hands inside, drive', 'release and route breaks', 'catching mechanics and yards after the catch'],
+  OL: ['blocking footwork: get-off, kick slide, vertical set, anchor', 'hand placement and punch, reset after contact', 'run-block drive steps, pulls and climbs'],
+  DL: ['get-off and first step', 'hand use: strike, extend, shed, counter', 'tackling form and finish'],
+  LB: ['tackling form: rugby-style, head out of the play, drive through', 'key reads and fits', 'backpedal and coverage drops', 'shedding blocks with the hands'],
+  DB: ['backpedal and transition footwork, no false steps', 'press technique and hand placement', 'tackling in space', 'ball skills: high-point and catch with the hands'],
+  K: ['approach steps and plant foot, the same every kick', 'contact point and follow-through', 'operation time with holder and snapper'],
+  P: ['drop and foot contact', 'hang time and direction', 'operation time from snap to kick'],
+  LS: ['snap mechanics: grip and hip drive', 'snap accuracy and time on punts and field goals', 'blocking after the snap'],
+};
+const MECHCAMP = (pos) => (['LB', 'DL', 'DB', 'RB'].includes(pos) ? ' For tackling work pick clinics that teach head-out-of-the-play tackling and limit full-speed live contact (36, 56).' : '');
+function skillLines(pos, grade, week) {
+  const o = [];
+  if (grade === 12 && week > 16) return o;
+  if (week >= 17 && week <= 44) o.push(`Mechanics focus this week (work it 15 minutes, three times, and film it from the same angle): ${MECH[pos][(week + grade) % MECH[pos].length]} (34-37)`);
+  if (week === 21) o.push(`Skill camps: from the test results and your film pick the 1-2 weakest mechanics to fix. For a ${pos} the usual list is: ${MECH[pos].join('; ')}`);
+  if (week === 27) o.push(`Skill camps: look for ${SKILLCAMP[pos]}. Ask your trainer and school coach for referrals and vet each against the skill-camp questions in 11.${MECHCAMP(pos)}`);
+  if (week === 30) o.push('Skill camps: run each candidate through the camp check on the combined page (type: skill / mechanics camp); GO only if the coaches, reps, feedback and the weakness it fixes all check out');
+  if (week === 32) o.push('Skill camps: register for 1-2 that passed, on weekends that are not test weeks, deload weeks or track meets; record a "before" video of the mechanic today');
+  if (week >= 33 && week <= 44 && ![35, 36, 40].includes(week) && week % 4 === 1) o.push(`Skill camp window: attend a registered skill camp or clinic this weekend (one a month at most). After: within 48 hours write 3 takeaways and turn each into a 15-minute drill. ${MECHCAMP(pos).trim()}`.trim());
+  if ([37, 41, 44].includes(week)) o.push('Skill camps: compare your new video of the mechanic with the "before" clip from the same angle; if the film shows no change in 6 weeks, stop paying for that camp and drill it with your trainer or school coach');
+  return o;
+}
 function campLines(pos, grade, week) {
+  return skillLines(pos, grade, week).concat(exposureLines(pos, grade, week));
+}
+function exposureLines(pos, grade, week) {
   const o = [], pc = POSCAMP[pos];
   if (grade === 9) {
-    if (week === 38) o.push('Camps: grade 9 is for learning only. Coaches rarely evaluate freshmen at camps, so go to a camp only if it is cheap, local and your coach recommends it; spend first on film, a trainer and grades (11)');
+    if (week === 38) o.push('Camps: grade 9 exposure camps are for learning only. Coaches rarely evaluate freshmen at camps, so skill and mechanics camps (below) are the better spend; first spend on film, a trainer and grades (11)');
     return o;
   }
   if (grade === 12) {
