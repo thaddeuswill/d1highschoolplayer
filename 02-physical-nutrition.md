@@ -113,3 +113,11 @@ Every week in `roadmap/<POS>.md`, the roadmap page and the combined page has a *
 Every week has a **Sleep & mind** block (source: `tools/mind.js`): the sleep target and a rotating sleep habit (136), the Sunday controllables list, a rotating mental skill (reset ritual, process goal, visualization, short memory, gratitude, patience, circle; tips 144-150), plus extras for exam weeks, test weeks, deload weeks, post-game resets, camp nerves, recruiting patience, the junior-spring late-bloomer check (147), senior decision stress, a planned rest day, and a wellbeing check in weeks 1, 17 and 27.
 
 Cadences (reset after a loss, rest-day timing, follow-up timing) are plan rules (assumption D). The wellbeing check is not a substitute for professional care: persistent low mood, worry or sleep trouble goes to a parent, the school counselor or a doctor.
+
+## Gym guardrails: the weight room serves the position (built into every weekly line)
+
+- **Only OL and DL have a gym metric** (bench press at 225 lb for reps) in the calculator and the weekly ranges. No other position is scored on bench, squat or any max lift. Nothing in the model rewards a QB for pressing more.
+- **Rep tests, not one-rep maxes**, and only in test weeks, after the speed tests (19).
+- **QB (and every thrower, kicker, punter and snapper):** protect the throwing arm or kicking leg first. Neutral-grip dumbbell, landmine and push-up pressing at moderate reps; pull at least as much as you press; rotator-cuff and scapular work; no heavy upper-body lift in the 24 hours before a throwing session or game; legs and hips drive velocity (10, 20). Kickers and punters: no heavy leg work in the 48 hours before a kicking session or game.
+- **WR/DB/RB/LB:** hamstrings, hips, hands and neck come before pressing numbers (28, 56).
+- The weekly **Trainer & food** block repeats the rule for the position and rotates a gym focus; test weeks say exactly what strength test, if any, to run. Time windows and the pull-to-press ratio are plan rules (assumption D): the trainer and school coach set the final schedule. Source: `tools/gym.js`.

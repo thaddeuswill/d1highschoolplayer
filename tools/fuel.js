@@ -33,6 +33,7 @@ const FOOD = [
   'Water through the school day, and electrolytes in hot practice (139)',
   'Four to five protein feedings spread over the day (137)',
 ];
+const { gym } = require('./gym.js');
 const r1 = (x) => Math.round(x);
 function fuel(pos, grade, week, phase, test, deload, wt) {
   const k = phaseKey(phase), o = [];
@@ -47,6 +48,7 @@ function fuel(pos, grade, week, phase, test, deload, wt) {
   if (deload) o.push('Deload week: keep calories up; do not cut food because training is lighter');
   if (k === 'peak' && week >= 46) o.push('Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)');
   if (week <= 6 || week >= 46) o.push('Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)');
+  gym(pos, week, test).forEach((t) => o.push(t));
   return o;
 }
 module.exports = { fuel };

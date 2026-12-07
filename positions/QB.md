@@ -79,3 +79,7 @@ Shoulder, elbow, and ankle sprains. Arm-care protocol, no throwing through pain,
 ## Tips most relevant
 
 1, 2, 3, 5, 6, 10, 16, 35, 41, 44, 49, 54, 55, 62, 66, 114 (QB camps), 130
+
+## Gym guardrails for a QB
+
+No bench or max-lift number is tracked or scored for a QB. Press with neutral-grip dumbbells, landmine press and push-ups at moderate reps; pull at least as much as you press; add rotator-cuff and scapular work; no heavy upper-body lift in the 24 hours before throwing or a game. The weight room exists to protect the arm and add leg and hip drive (see `02`, "Gym guardrails").

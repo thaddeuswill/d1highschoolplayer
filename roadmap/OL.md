@@ -60,6 +60,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -78,6 +80,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -93,6 +97,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -110,6 +116,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -126,6 +134,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -142,6 +152,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -156,6 +168,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -170,6 +184,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -185,6 +201,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -200,6 +218,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -215,6 +235,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -229,6 +251,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -244,6 +268,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -258,6 +284,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -273,6 +301,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -288,6 +318,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -310,6 +342,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -327,6 +361,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -343,6 +379,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -362,6 +400,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -380,6 +421,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -395,6 +438,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -409,6 +454,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -423,6 +470,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -440,6 +489,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -456,6 +507,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -476,6 +529,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -491,6 +546,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (266 lb; use the player's own weight): protein 213-266 g a day, water about 133 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -505,6 +562,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (267 lb; use the player's own weight): protein 214-267 g a day, water about 134 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -520,6 +579,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -537,6 +598,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (268 lb; use the player's own weight): protein 214-268 g a day, water about 134 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -552,6 +615,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (268 lb; use the player's own weight): protein 214-268 g a day, water about 134 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -566,6 +631,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (269 lb; use the player's own weight): protein 215-269 g a day, water about 135 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -580,6 +647,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (269 lb; use the player's own weight): protein 215-269 g a day, water about 135 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -595,6 +664,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -615,6 +686,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -632,6 +706,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (271 lb; use the player's own weight): protein 217-271 g a day, water about 136 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -647,6 +723,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (271 lb; use the player's own weight): protein 217-271 g a day, water about 136 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -662,6 +740,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (272 lb; use the player's own weight): protein 218-272 g a day, water about 136 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -678,6 +758,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -696,6 +778,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (273 lb; use the player's own weight): protein 218-273 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -712,6 +796,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (273 lb; use the player's own weight): protein 218-273 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -729,6 +815,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (274 lb; use the player's own weight): protein 219-274 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -744,6 +832,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (274 lb; use the player's own weight): protein 219-274 g a day, water about 137 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -763,6 +853,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -782,6 +874,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -801,6 +895,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -820,6 +917,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -838,6 +937,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -856,6 +957,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -873,6 +976,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -888,6 +993,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -996,6 +1103,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1015,6 +1124,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1031,6 +1142,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1050,6 +1163,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1068,6 +1183,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1085,6 +1202,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1101,6 +1220,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1116,6 +1237,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1132,6 +1255,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1149,6 +1274,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1166,6 +1293,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1181,6 +1310,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1198,6 +1329,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1213,6 +1346,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1229,6 +1364,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1245,6 +1382,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1268,6 +1407,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1286,6 +1427,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1305,6 +1448,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1326,6 +1471,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1345,6 +1493,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1361,6 +1511,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1377,6 +1529,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1393,6 +1547,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1412,6 +1568,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1430,6 +1588,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (282 lb; use the player's own weight): protein 226-282 g a day, water about 141 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1452,6 +1612,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1468,6 +1630,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (283 lb; use the player's own weight): protein 226-283 g a day, water about 142 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1483,6 +1647,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (283 lb; use the player's own weight): protein 226-283 g a day, water about 142 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1500,6 +1666,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1520,6 +1688,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (284 lb; use the player's own weight): protein 227-284 g a day, water about 142 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1536,6 +1706,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (285 lb; use the player's own weight): protein 228-285 g a day, water about 143 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1551,6 +1723,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (285 lb; use the player's own weight): protein 228-285 g a day, water about 143 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1566,6 +1740,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (286 lb; use the player's own weight): protein 229-286 g a day, water about 143 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1582,6 +1758,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1603,6 +1781,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1622,6 +1803,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (287 lb; use the player's own weight): protein 230-287 g a day, water about 144 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1639,6 +1822,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (288 lb; use the player's own weight): protein 230-288 g a day, water about 144 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1656,6 +1841,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (288 lb; use the player's own weight): protein 230-288 g a day, water about 144 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1673,6 +1860,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1692,6 +1881,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (289 lb; use the player's own weight): protein 231-289 g a day, water about 145 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1709,6 +1900,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (290 lb; use the player's own weight): protein 232-290 g a day, water about 145 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1728,6 +1921,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (290 lb; use the player's own weight): protein 232-290 g a day, water about 145 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1744,6 +1939,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (291 lb; use the player's own weight): protein 233-291 g a day, water about 146 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1764,6 +1961,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -1785,6 +1984,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -1806,6 +2007,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -1826,6 +2030,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -1846,6 +2052,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -1865,6 +2073,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -1883,6 +2093,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -1899,6 +2111,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2008,6 +2222,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2027,6 +2243,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2043,6 +2261,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2062,6 +2282,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2080,6 +2302,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2097,6 +2321,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2113,6 +2339,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2128,6 +2356,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2144,6 +2374,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2161,6 +2393,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2178,6 +2412,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2193,6 +2429,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2210,6 +2448,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2225,6 +2465,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2241,6 +2483,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2257,6 +2501,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2280,6 +2526,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2298,6 +2546,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2317,6 +2567,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2338,6 +2590,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2357,6 +2612,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2373,6 +2630,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2389,6 +2648,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2405,6 +2666,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2424,6 +2687,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2442,6 +2707,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2464,6 +2731,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2480,6 +2749,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2495,6 +2766,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2512,6 +2785,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2532,6 +2807,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (299 lb; use the player's own weight): protein 239-299 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2548,6 +2825,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (299 lb; use the player's own weight): protein 239-299 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2563,6 +2842,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2578,6 +2859,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2594,6 +2877,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2615,6 +2900,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2636,6 +2924,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2653,6 +2943,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2670,6 +2962,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (302 lb; use the player's own weight): protein 242-302 g a day, water about 151 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2687,6 +2981,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2707,6 +3003,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2724,6 +3022,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2742,6 +3042,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2758,6 +3060,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (304 lb; use the player's own weight): protein 243-304 g a day, water about 152 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2779,6 +3083,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -2801,6 +3107,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -2822,6 +3130,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -2842,6 +3153,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -2862,6 +3175,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -2881,6 +3196,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -2899,6 +3216,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -2915,6 +3234,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3024,6 +3345,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3044,6 +3367,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3060,6 +3385,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3079,6 +3406,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3097,6 +3426,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3114,6 +3445,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3131,6 +3464,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3146,6 +3481,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3163,6 +3500,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3180,6 +3519,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3197,6 +3538,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3213,6 +3556,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3230,6 +3575,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3245,6 +3592,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3261,6 +3610,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3277,6 +3628,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3301,6 +3654,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3320,6 +3675,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3339,6 +3696,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3359,6 +3718,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3378,6 +3740,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3395,6 +3759,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3411,6 +3777,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3427,6 +3795,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3447,6 +3817,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3465,6 +3837,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3487,6 +3861,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3503,6 +3879,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3518,6 +3896,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3535,6 +3915,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3555,6 +3937,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3571,6 +3955,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3587,6 +3973,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3602,6 +3990,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3619,6 +4009,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3641,6 +4033,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3660,6 +4055,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3677,6 +4074,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3694,6 +4093,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3711,6 +4112,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3731,6 +4134,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Four to five protein feedings spread over the day (137)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3748,6 +4153,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3767,6 +4174,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3782,6 +4191,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
   - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3803,6 +4214,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
@@ -3824,6 +4237,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
@@ -3845,6 +4260,9 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
+  - *Trainer & food:* Strength test this week: bench press at 225 lb for reps (a sub-max rep test, never a one-rep max), after the speed tests, with a spotter and stopping when form breaks
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
@@ -3865,6 +4283,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
@@ -3885,6 +4305,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Squat and trap-bar deadlift carry the base; hips and legs decide pass sets (5, 46)
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
@@ -3904,6 +4326,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: No bench test inside 48 hours of a game; do not chase bench reps at the cost of hand speed or hip mobility
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
@@ -3923,6 +4347,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Low back and knees: stop a set when form breaks (19)
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
@@ -3939,6 +4365,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
   - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
+  - *Trainer & food:* Gym rule for OL: OL is one of two positions with a gym metric: bench press at 225 lb for reps, tested only in the test weeks, as a sub-max rep test, never a one-rep max (19)
+  - *Trainer & food:* Gym this week: Bench only 1-2 times a week in the build block; keep pull volume at least equal to press volume so the shoulders stay healthy (10)
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
