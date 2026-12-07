@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Verify every row/value of weekly/<POS>.csv is accounted for in roadmap/<POS>.md.
+
+Checks per position:
+  1. Full-data tables: all 208 rows x all columns match the CSV exactly (string equality).
+  2. Checklist coverage: every week 1-52 of every grade appears exactly once as 'Wk N' or 'Wks a-b'.
+  3. Flags: each TEST / DELOAD week is tagged on exactly the right checklist line.
+  4. Actions: every action piece from the CSV appears as a checkbox under the right week.
+  5. Scorecard: every test-week metric row carries the CSV floor/p25/target/p75/stretch/p4/peer values.
+Exit code 1 on any failure.
+"""
+import csv, glob, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+fails = []
+def fail(msg): fails.append(msg)
+
+def split_row(line):
+    # split a markdown table row on unescaped pipes
+    cells, cur, i = [], '', 0
+    line = line.strip()
+    assert line.startswith('|') and line.endswith('|'), line[:60]
+    body = line[1:-1]
+    while i < len(body):
+        if body[i] == '\\' and i + 1 < len(body) and body[i + 1] == '|':
+            cur += '|'; i += 2; continue
+        if body[i] == '|':
+            cells.append(cur.strip()); cur = ''; i += 1; continue
+        cur += body[i]; i += 1
+    cells.append(cur.strip())
+    return cells
+
+total_rows = total_cells = 0
+for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
+    pos = os.path.basename(f)[:-4]
+    rows = list(csv.DictReader(open(f)))
+    header = list(rows[0].keys())
+    md_path = os.path.join(ROOT, 'roadmap', pos + '.md')
+    if not os.path.exists(md_path):
+        fail(f'{pos}: roadmap/{pos}.md missing'); continue
+    md = open(md_path).read()
+
+    # 1. full-data tables
+    detail_rows = []
+    for block in re.findall(r'<details>.*?</details>', md, flags=re.S):
+        lines = [l for l in block.split('\n') if l.startswith('|')]
+        if not lines: continue
+        hdr = split_row(lines[0])
+        if hdr != header: fail(f'{pos}: detail header differs'); continue
+        for l in lines[2:]: detail_rows.append(split_row(l))
+    if len(detail_rows) != len(rows): fail(f'{pos}: detail rows {len(detail_rows)} != csv rows {len(rows)}')
+    for r, d in zip(rows, detail_rows):
+        for k, c in zip(header, d):
+            total_cells += 1
+            if r[k] != c: fail(f'{pos}: grade {r["grade"]} wk {r["week"]} col {k}: csv {r[k]!r} != md {c!r}')
+    total_rows += len(rows)
+
+    # split md into grade sections
+    secs = {int(m.group(1)): m.group(2) for m in re.finditer(r'^## Grade (\d+)\n(.*?)(?=^## Grade \d+\n|\Z)', md, flags=re.S | re.M)}
+    for grade in range(9, 13):
+        sec = secs.get(grade)
+        if sec is None: fail(f'{pos}: grade {grade} section missing'); continue
+        grows = [r for r in rows if int(r['grade']) == grade]
+        check = re.sub(r'<details>.*?</details>', '', sec, flags=re.S)
+        # 2. coverage
+        seen = []
+        items = {}  # week -> list of following sub-lines text
+        lines = check.split('\n')
+        for idx, line in enumerate(lines):
+            m = re.match(r'- \[ \] \*\*Wks? (\d+)(?:-(\d+))? ', line)
+            if not m: continue
+            a, b = int(m.group(1)), int(m.group(2) or m.group(1))
+            seen.extend(range(a, b + 1))
+            subs = []
+            j = idx + 1
+            while j < len(lines) and lines[j].startswith('  - [ ] '):
+                subs.append(lines[j][len('  - [ ] '):]); j += 1
+            items[a] = (line, subs, b)
+        if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
+        # 3/4. flags + actions
+        for r in grows:
+            w = int(r['week'])
+            if r['test_week'] or r['deload'] or r['action']:
+                if w not in items or items[w][2] != w: fail(f'{pos} g{grade} wk{w}: flagged week not on its own line'); continue
+                line, subs, _ = items[w]
+                if bool(r['test_week']) != ('TEST' in line): fail(f'{pos} g{grade} wk{w}: TEST flag mismatch')
+                if bool(r['deload']) != ('DELOAD' in line): fail(f'{pos} g{grade} wk{w}: DELOAD flag mismatch')
+                want = r['action'].split(' | ') if r['action'] else []
+                if subs != want: fail(f'{pos} g{grade} wk{w}: actions {subs} != {want}')
+            else:
+                if any(a <= w <= v[2] and (v[2] > a) for a, v in items.items()) is False and w not in items:
+                    fail(f'{pos} g{grade} wk{w}: plain week not in a run')
+        # 5. scorecard
+        for r in [x for x in grows if x['test_week']]:
+            metric_ids = sorted({c.split('_')[0] for c in header if c.endswith('_age_peer_avg')})
+            for mid in metric_ids:
+                vals = [r[f'{mid}_age_peer_avg'], r[f'{mid}_d1_floor_p10'], r[f'{mid}_d1_p25'], r[f'{mid}_d1_target_p50'], r[f'{mid}_d1_p75'], r[f'{mid}_d1_stretch_p90'], r[f'{mid}_p4_target']]
+                found = False
+                for l in check.split('\n'):
+                    if l.startswith(f'| {r["week"]} |'):
+                        cells = split_row(l)
+                        if [c.strip('*') for c in cells[3:10]] == vals: found = True; break
+                if not found: fail(f'{pos} g{grade} wk{r["week"]} {mid}: scorecard values not found')
+
+if fails:
+    print(f'FAILED: {len(fails)} problem(s)')
+    for m in fails[:40]: print(' -', m)
+    sys.exit(1)
+print(f'OK: {len(glob.glob(os.path.join(ROOT, "weekly", "*.csv")))} positions, {total_rows} rows, {total_cells} cells matched exactly; '
+      'every week 1-52 of every grade is on a checklist line; all TEST/DELOAD flags and actions match; all scorecard values match.')

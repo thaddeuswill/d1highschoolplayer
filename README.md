@@ -28,6 +28,7 @@ A complete, position-by-position plan for taking a high school player to college
 | `09-requirements.md` | Every requirement: must-do (with deadlines), just-know, and don't-need; official 2026-27 calendars |
 | `10-calculator-and-honest-odds.md` | The calculator, week-by-week ranges, and why 75-95% comes from offers, not a plan |
 | `calculator/index.html` | **D1 probability calculator** (open in a browser; works offline) |
+| `ROADMAP.md` + `roadmap/<POS>.md` | **Start here for execution:** week-by-week checklists, test-week scorecards and pace targets for all 11 positions |
 | `weekly/` | Week-by-week metric ranges, 208 weeks per position (CSV) |
 | `tools/` | `funnel.py` (outreach calibrator), `gen_weekly.js`, `build_calculator.js`, `gate_table.js` |
 | `positions/` | QB, RB, WR, TE, OL, DL, LB, DB, K-P-LS |
