@@ -121,3 +121,7 @@ Cadences (reset after a loss, rest-day timing, follow-up timing) are plan rules 
 - **QB (and every thrower, kicker, punter and snapper):** protect the throwing arm or kicking leg first. Neutral-grip dumbbell, landmine and push-up pressing at moderate reps; pull at least as much as you press; rotator-cuff and scapular work; no heavy upper-body lift in the 24 hours before a throwing session or game; legs and hips drive velocity (10, 20). Kickers and punters: no heavy leg work in the 48 hours before a kicking session or game.
 - **WR/DB/RB/LB:** hamstrings, hips, hands and neck come before pressing numbers (28, 56).
 - The weekly **Trainer & food** block repeats the rule for the position and rotates a gym focus; test weeks say exactly what strength test, if any, to run. Time windows and the pull-to-press ratio are plan rules (assumption D): the trainer and school coach set the final schedule. Source: `tools/gym.js`.
+
+## Position-specific phase lifting (built into every phase)
+
+The "Focus" line for each training block now differs by position (source: `tools/phaseguide.js`). Rep ranges per block stay as above (in-season 2-4, base 8-12, build 4-6, peak 2-5), but pressing for QB, K, P, LS and the skill positions stays at moderate reps and never to failure, throwers and kickers lead with legs and hips, and bench is a scheduled sub-max lift only for OL and DL. These are plan rules (assumption D): the trainer and school coach set the final schedule.

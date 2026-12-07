@@ -208,7 +208,7 @@
   function renderWeek(inp){
     const r=cur();const w=r[1];const ph=PHK(r[3]);
     let h=`<h2>3 · ${w===NOW?'This week':'Week '+w}: what to do and where you stand</h2><div class="big2">Grade ${state.grade} · Week ${w} · ${dl(r[2])}</div><div style="margin:6px 0">${tags(r)}<span class="chip" style="color:var(--mute)">${r[3]}</span></div>`;
-    h+=`<p class="focus"><b>Focus:</b> ${D.phaseGuide[ph]}</p>`;
+    h+=`<p class="focus"><b>Focus:</b> ${(P().phaseGuide||D.phaseGuide)[ph]}</p>`;
     h+=`<label class="cb"><input type="checkbox" data-w="${w}" data-k="wk" ${checks[ckey(w,'wk')]?'checked':''}> <span><b>Week done</b>${r[5]?' (deload: keep volume low)':''}</span></label>`;
     actions(r).forEach((a,j)=>{h+=`<label class="cb"><input type="checkbox" data-w="${w}" data-k="a${j}" ${checks[ckey(w,'a'+j)]?'checked':''}> <span>${esc(a)}</span></label>`;});
     h+=`<div class="scroll"><table><tr><th>Metric</th><th>You</th><th>Same-grade avg</th><th>Floor</th><th>Target</th><th>Stretch</th><th>Power-4</th><th>Status</th></tr>`;

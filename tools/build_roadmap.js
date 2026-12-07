@@ -7,6 +7,7 @@ const { lookFor } = require('./lookfor.js');
 const { acad } = require('./academics.js');
 const { fuel } = require('./fuel.js');
 const { mind } = require('./mind.js');
+const PG = require('./phaseguide.js');
 const root = path.join(__dirname, '..');
 fs.mkdirSync(path.join(root, 'roadmap'), { recursive: true });
 
@@ -60,7 +61,7 @@ POS.forEach((pos) => {
     const phases = []; gr.forEach((r) => { const p = g(r, 'phase'); if (!phases.length || phases[phases.length - 1].name !== p) phases.push({ name: p, rows: [] }); phases[phases.length - 1].rows.push(r); });
     phases.forEach((ph) => {
       const w0 = g(ph.rows[0], 'week'), w1 = g(ph.rows[ph.rows.length - 1], 'week');
-      md += `### Grade ${grade} · ${ph.name} · weeks ${w0}-${w1}\n\n**Focus:** ${guideFor(ph.name)}\n\n`;
+      md += `### Grade ${grade} · ${ph.name} · weeks ${w0}-${w1}\n\n**Focus:** ${PG.guide(pos, PG.phaseKeyOf(ph.name))} *(position lifting is a plan rule, see 02)*\n\n`;
       ph.rows.forEach((r) => {
         const tags = [g(r, 'test_week') ? 'TEST' : '', g(r, 'deload') ? 'DELOAD' : ''].filter(Boolean);
         md += `- [ ] **Wk ${g(r, 'week')} · ${dlabel(g(r, 'week_of'))}**${tags.length ? ' · [' + tags.join(' + ') + ']' : ''} · pace: ${pace(r)}\n`;

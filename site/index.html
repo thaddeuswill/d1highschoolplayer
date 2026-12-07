@@ -166,7 +166,7 @@
     $('thisWeek').innerHTML=`<h2>${isNow?'This week':'Week '+w}</h2>
       <div class="big">Grade ${state.grade} · Week ${w} · ${dl(r[2])}</div>
       <div style="margin:6px 0">${tagChips(r)}<span class="chip" style="color:var(--mute)">${r[3]}</span></div>
-      <p class="focus"><b>Focus:</b> ${D.phaseGuide[ph]}</p>
+      <p class="focus"><b>Focus:</b> ${(P().phaseGuide||D.phaseGuide)[ph]}</p>
       <div class="grid2"><div>${renderWeekBody(r)}</div></div>
       <div class="note">${isNow?'':'<i>You are viewing another week. </i>'}Pace line: ${paceText(r)}</div>`;
     wire($('thisWeek'));

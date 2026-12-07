@@ -43,7 +43,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 9 · In-season (maintain, film, outreach) · weeks 1-16
 
-**Focus:** Lift heavy 2x/week with low reps (2-4); practice is your speed work; film grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 min on Wednesdays. *(from `02` block D and `04`)*
+**Focus:** Lift 2 times a week at 2-4 reps: squat or trap-bar deadlift, bench 1 time, rows; hamstring and groin eccentrics. Practice is the speed work. Film-grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 minutes on Wednesdays. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 1 · Aug 3** · pace: Wt 223 · 40 4.96
   - [ ] Map 4-yr NCAA core courses with counselor
@@ -331,7 +331,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 9 · Base block (mobility, tempo, technique) · weeks 17-26
 
-**Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
+**Focus:** Lift 3-4 times a week at 8-12 reps with tempo eccentrics: squat, RDL, single-leg work, bench 1-2 times, rows and face pulls, hip mobility. Mobility 15 minutes a day, tempo runs, technique; 2 acceleration sessions a week at 10-20 m. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Wt 225 · 40 4.94
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -518,7 +518,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 9 · Build block (strength + speed) · weeks 27-44
 
-**Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
+**Focus:** Lift 3 times a week at 4-6 reps: hang clean, trap-bar deadlift, squat, hip thrust, bench 1-2 times as a sub-max lift, pulls equal to presses. Sprints to 30 m twice a week; track season if the player runs. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Wt 227 · 40 4.93
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -843,7 +843,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 9 · Peak block (camps, testing) · weeks 45-52
 
-**Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
+**Focus:** Lift 3 times a week at 2-5 reps with jumps and contrast sets; the bench rep test comes only in the test week, after the speed tests; sled and hand-strike work. Flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Wt 235 · 40 4.87
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -1086,7 +1086,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 10 · In-season (maintain, film, outreach) · weeks 1-16
 
-**Focus:** Lift heavy 2x/week with low reps (2-4); practice is your speed work; film grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 min on Wednesdays. *(from `02` block D and `04`)*
+**Focus:** Lift 2 times a week at 2-4 reps: squat or trap-bar deadlift, bench 1 time, rows; hamstring and groin eccentrics. Practice is the speed work. Film-grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 minutes on Wednesdays. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 1 · Aug 3** · pace: Wt 238 · 40 4.85
   - [ ] Update Hudl bio + title card; confirm cores on pace
@@ -1396,7 +1396,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 10 · Base block (mobility, tempo, technique) · weeks 17-26
 
-**Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
+**Focus:** Lift 3-4 times a week at 8-12 reps with tempo eccentrics: squat, RDL, single-leg work, bench 1-2 times, rows and face pulls, hip mobility. Mobility 15 minutes a day, tempo runs, technique; 2 acceleration sessions a week at 10-20 m. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Wt 240 · 40 4.83
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -1601,7 +1601,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 10 · Build block (strength + speed) · weeks 27-44
 
-**Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
+**Focus:** Lift 3 times a week at 4-6 reps: hang clean, trap-bar deadlift, squat, hip thrust, bench 1-2 times as a sub-max lift, pulls equal to presses. Sprints to 30 m twice a week; track season if the player runs. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Wt 242 · 40 4.82
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -1951,7 +1951,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 10 · Peak block (camps, testing) · weeks 45-52
 
-**Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
+**Focus:** Lift 3 times a week at 2-5 reps with jumps and contrast sets; the bench rep test comes only in the test week, after the speed tests; sled and hand-strike work. Flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Wt 250 · 40 4.76
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -2205,7 +2205,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 11 · In-season (maintain, film, outreach) · weeks 1-16
 
-**Focus:** Lift heavy 2x/week with low reps (2-4); practice is your speed work; film grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 min on Wednesdays. *(from `02` block D and `04`)*
+**Focus:** Lift 2 times a week at 2-4 reps: squat or trap-bar deadlift, bench 1 time, rows; hamstring and groin eccentrics. Practice is the speed work. Film-grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 minutes on Wednesdays. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 1 · Aug 3** · pace: Wt 252 · 40 4.74
   - [ ] Update Hudl bio + title card; confirm cores on pace
@@ -2515,7 +2515,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 11 · Base block (mobility, tempo, technique) · weeks 17-26
 
-**Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
+**Focus:** Lift 3-4 times a week at 8-12 reps with tempo eccentrics: squat, RDL, single-leg work, bench 1-2 times, rows and face pulls, hip mobility. Mobility 15 minutes a day, tempo runs, technique; 2 acceleration sessions a week at 10-20 m. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Wt 254 · 40 4.73
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -2720,7 +2720,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 11 · Build block (strength + speed) · weeks 27-44
 
-**Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
+**Focus:** Lift 3 times a week at 4-6 reps: hang clean, trap-bar deadlift, squat, hip thrust, bench 1-2 times as a sub-max lift, pulls equal to presses. Sprints to 30 m twice a week; track season if the player runs. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Wt 255 · 40 4.72
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -3072,7 +3072,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 11 · Peak block (camps, testing) · weeks 45-52
 
-**Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
+**Focus:** Lift 3 times a week at 2-5 reps with jumps and contrast sets; the bench rep test comes only in the test week, after the speed tests; sled and hand-strike work. Flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Wt 261 · 40 4.67
   - [ ] Deload week before camp run
@@ -3328,7 +3328,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 12 · In-season (maintain, film, outreach) · weeks 1-16
 
-**Focus:** Lift heavy 2x/week with low reps (2-4); practice is your speed work; film grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 min on Wednesdays. *(from `02` block D and `04`)*
+**Focus:** Lift 2 times a week at 2-4 reps: squat or trap-bar deadlift, bench 1 time, rows; hamstring and groin eccentrics. Practice is the speed work. Film-grade each game on Monday; send a mid-season cutup after game 3-4; recruiting emails 15 minutes on Wednesdays. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 1 · Aug 3** · pace: Wt 263 · 40 4.66
   - [ ] Update Hudl bio + title card; confirm cores on pace
@@ -3643,7 +3643,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 12 · Base block (mobility, tempo, technique) · weeks 17-26
 
-**Focus:** Mobility 15 min/day, tempo runs, technique, 3-4 lifts/week at 8-12 reps with tempo eccentrics and single-leg work; 2 acceleration sessions/week at 10-20 m. *(from `02` block A)*
+**Focus:** Lift 3-4 times a week at 8-12 reps with tempo eccentrics: squat, RDL, single-leg work, bench 1-2 times, rows and face pulls, hip mobility. Mobility 15 minutes a day, tempo runs, technique; 2 acceleration sessions a week at 10-20 m. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 17 · Nov 23** · pace: Wt 264 · 40 4.66
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -3850,7 +3850,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 12 · Build block (strength + speed) · weeks 27-44
 
-**Focus:** Strength and power: 3 lifts/week at 4-6 reps (hang cleans, trap-bar deadlift, RDL, hip thrust); sprints to 30 m twice a week; position-specific intervals; track season. *(from `02` block B)*
+**Focus:** Lift 3 times a week at 4-6 reps: hang clean, trap-bar deadlift, squat, hip thrust, bench 1-2 times as a sub-max lift, pulls equal to presses. Sprints to 30 m twice a week; track season if the player runs. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 27 · Feb 1** · pace: Wt 264 · 40 4.65
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
@@ -4203,7 +4203,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 
 ### Grade 12 · Peak block (camps, testing) · weeks 45-52
 
-**Focus:** Max power and camp readiness: 3 lifts/week at 2-5 reps with jumps and contrast sets; flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(from `02` block C)*
+**Focus:** Lift 3 times a week at 2-5 reps with jumps and contrast sets; the bench rep test comes only in the test week, after the speed tests; sled and hand-strike work. Flying 20s and 5-10-5 work; camp simulation days; deload the week before camps. *(position lifting is a plan rule, see 02)*
 
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Wt 266 · 40 4.64
   - [ ] Deload week before camp run
