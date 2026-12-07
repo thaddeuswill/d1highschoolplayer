@@ -74,6 +74,16 @@ The calculator under-predicts the simulated players in the middle bands (e.g. 4-
 
 Brier score 0.0285 against 0.0328 for always predicting the base rate (lower is better; smaller than the baseline means it ranks players usefully).
 
+## Why most players still do not sign D1 (playbook arm)
+
+91% of players do not sign D1 even with the playbook. Of those misses:
+
+- **99.7%** simply fall short of the score cut-off, which is set so only the top ~3% sign without the playbook. A 0.25 sd assumed gain does not move a typical player into that group.
+- **0.3%** had the score but were blocked by GPA or core courses. The playbook raises eligibility, but eligibility is rarely what decides who misses.
+- **10%** of all players finish within 0.5 sd of the cut-off, so luck, one more factor or one fewer injury would flip them.
+- Half of the score is film, skill and football IQ, which the playbook only nudges (0.2 sd at full adherence); at 55% adherence only about 56% of the training effect is realised.
+- These causes come from the model structure and my assumptions, not from real players.
+
 ## Limits
 
 - The cohort has the position mix of a typical roster, not a recruited group; real players self-select, coaches change, injuries and transfers are richer than modelled, and recruiting depends on the school and the year.

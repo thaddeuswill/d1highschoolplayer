@@ -229,6 +229,19 @@ def calibrate(calib):
     return pred, y_d1, y_n
 
 
+def why_not(seed, reps=300):
+    """Why do playbook-arm players NOT sign D1? Uses the same build() as the main run."""
+    rng = np.random.default_rng(seed + 5); th = thresholds(np.random.default_rng(seed + 6))
+    tot = sign = below = inel = near = lowgpa = 0
+    for pos, n in POS_COUNTS.items():
+        N = n * reps; d = draw_group(pos, N, rng); b = build(pos, d, True)
+        t = th[pos]['d1']; sc = b['score']; el = b['eligible']
+        tot += N; sign += int(((sc >= t) & el).sum()); below += int((sc < t).sum()); inel += int(((sc >= t) & ~el).sum())
+        near += int(((sc < t) & (sc >= t - 0.5)).sum())
+    miss = tot - sign
+    return dict(non_signees=miss / tot, below_cutoff=below / miss, ineligible=inel / miss, near_miss=near / tot)
+
+
 def pct(x, d=1): return f'{100 * x:.{d}f}%'
 
 
@@ -270,6 +283,8 @@ def main():
     out = dict(params={k: (v if not isinstance(v, dict) else {str(kk): vv for kk, vv in v.items()}) for k, v in PARAMS.items()}, reps=R, seed=a.seed, summary=summ, lift=lift, lift_ci=lift_ci,
                pace=pace_tab, eligible=elig, gpa_ge_3=gpa, mean_training_share=adh_eff, calibration=cal, brier=brier, brier_baseline=brier0,
                share_model_p75_without_offers=float(top.mean()), max_model_p_d1=float(pred[:, 1].max()), grid=grid)
+    json.dump(out, open(os.path.join(OUT, 'results.json'), 'w'), indent=1)
+    out['why_not'] = why_not(a.seed)
     json.dump(out, open(os.path.join(OUT, 'results.json'), 'w'), indent=1)
     write_report(out)
     print('D1 signees per 100 (mean, 90% range): control', f"{summ['control']['d1']['mean']:.2f}", f"[{summ['control']['d1']['p05']:.0f}-{summ['control']['d1']['p95']:.0f}]",
@@ -319,6 +334,14 @@ def write_report(o):
     for c in o['calibration']:
         L.append(f"| {pct(c['lo'], 0)} to {pct(min(c['hi'], 1), 0)} | {c['n']} | {pct(c['mean_pred'], 1)} | {pct(c['observed'], 1)} |")
     L.append(f"\nThe calculator under-predicts the simulated players in the middle bands (e.g. 4-8% predicted vs 14.5% observed). That mismatch reflects the simulation's different generating process, so it is a reason to recalibrate against real recruit data, not proof the calculator is wrong or right.\n\nBrier score {o['brier']:.4f} against {o['brier_baseline']:.4f} for always predicting the base rate (lower is better; smaller than the baseline means it ranks players usefully).\n")
+    w = o['why_not']
+    L.append('## Why most players still do not sign D1 (playbook arm)\n')
+    L.append(f"{pct(w['non_signees'], 0)} of players do not sign D1 even with the playbook. Of those misses:\n")
+    L.append(f"- **{pct(w['below_cutoff'], 1)}** simply fall short of the score cut-off, which is set so only the top ~3% sign without the playbook. A 0.25 sd assumed gain does not move a typical player into that group.")
+    L.append(f"- **{pct(w['ineligible'], 1)}** had the score but were blocked by GPA or core courses. The playbook raises eligibility, but eligibility is rarely what decides who misses.")
+    L.append(f"- **{pct(w['near_miss'], 0)}** of all players finish within 0.5 sd of the cut-off, so luck, one more factor or one fewer injury would flip them.")
+    L.append('- Half of the score is film, skill and football IQ, which the playbook only nudges (0.2 sd at full adherence); at 55% adherence only about 56% of the training effect is realised.')
+    L.append('- These causes come from the model structure and my assumptions, not from real players.\n')
     L.append('## Limits\n')
     L.append('- The cohort has the position mix of a typical roster, not a recruited group; real players self-select, coaches change, injuries and transfers are richer than modelled, and recruiting depends on the school and the year.')
     L.append('- No claim here is evidence about real players. To test the playbook you need real athletes logging real results in `trackers/`; `tools/funnel.py` and `tools/test_against_recruits.js` are the places to compare.')
