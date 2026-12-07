@@ -67,6 +67,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         # 2. coverage
         seen = []
         ACS = {}
+        FUS = {}
         items = {}  # week -> list of following sub-lines text
         lines = check.split('\n')
         for idx, line in enumerate(lines):
@@ -87,6 +88,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             while k2 < len(lines) and lines[k2].startswith('  - '):
                 if lines[k2].startswith('  - *Grades & tutor:* '): acs.append(lines[k2][len('  - *Grades & tutor:* '):])
                 k2 += 1
+            fus = []
+            k3 = idx + 1
+            while k3 < len(lines) and lines[k3].startswith('  - '):
+                if lines[k3].startswith('  - *Trainer & food:* '): fus.append(lines[k3][len('  - *Trainer & food:* '):])
+                k3 += 1
+            FUS[(grade, a)] = fus
             ACS[(grade, a)] = acs
             items[a] = (line, subs, b, looks)
         if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
@@ -108,7 +115,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         for x in site_rows:
             w = x[1]
             if w not in items or items[w][2] != w: fail(f'{pos} g{grade} wk{w}: week not on its own line'); continue
-            if ACS.get((grade, w)) != x[-2] or len(x[-2]) < 2: fail(f'{pos} g{grade} wk{w}: grades-and-tutor bullets differ from site data')
+            if ACS.get((grade, w)) != x[-3] or len(x[-3]) < 2: fail(f'{pos} g{grade} wk{w}: grades-and-tutor bullets differ from site data')
+            if FUS.get((grade, w)) != x[-2] or len(x[-2]) < 4: fail(f'{pos} g{grade} wk{w}: trainer-and-food bullets differ from site data')
             if items[w][3] != x[-1] or not x[-1]: fail(f'{pos} g{grade} wk{w}: look-for bullets differ from site data')
         # 5. scorecard
         for r in [x for x in grows if x['test_week']]:

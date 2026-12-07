@@ -99,3 +99,11 @@ Sample day for a 200-lb player (about 3,200 kcal, 180 g protein), as a starting 
 - 10-second reset ritual after each play: breathe out, one cue word, next play.
 - Weekly "controllables" list: sleep hours, lifts completed, film grades, emails sent.
 - Late bloomer protocol (147): if no offers by junior spring, extend the plan to a senior summer and a PWO/FCS/D2 path; see `06` T4.
+
+## Weekly trainer and food plan (built into every weekly line)
+
+Every week in `roadmap/<POS>.md`, the roadmap page and the combined page has a **Trainer & food** block (source: `tools/fuel.js`): that week's trainer focus, protein and water amounts, a rotating food habit, the weekly weigh-in, and extras for test, deload, camp and hot-weather weeks. Week 1, 17 and 27 add a trainer and dietitian check.
+
+- Protein, water, breakfast, and post-training timing come from the Nutrition table above. Amounts are computed from that week's **D1 target weight** (model estimate): use the player's own weight instead.
+- **Trainer session caps are plan rules (assumption D):** in-season at most 1 light session, base/build/peak up to 2, always counted on top of team practice (24). Check the trainer is qualified (for example CSCS), shares the plan with the school coach, and sends injuries to the athletic trainer (58).
+- Not medical or dietitian advice: have a registered dietitian and the family doctor review the plan, especially for weight change and any supplement (143).

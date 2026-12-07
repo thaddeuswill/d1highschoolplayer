@@ -54,6 +54,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
   - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
   - *Grades & tutor:* Register the free NCAA Profile Page if not done (90)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (261 lb; use the player's own weight): protein 209-261 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -63,6 +69,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (261 lb; use the player's own weight): protein 209-261 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -70,6 +81,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -78,6 +94,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -85,6 +106,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -93,6 +119,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -100,6 +131,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -107,6 +142,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -114,6 +153,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (262 lb; use the player's own weight): protein 210-262 g a day, water about 131 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -122,6 +165,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -129,6 +176,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -136,6 +187,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -143,6 +198,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -150,6 +209,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -158,6 +221,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (263 lb; use the player's own weight): protein 210-263 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -166,6 +233,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -179,6 +250,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -187,6 +263,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -195,6 +275,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -205,6 +289,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -215,6 +304,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (264 lb; use the player's own weight): protein 211-264 g a day, water about 132 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -223,6 +316,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -230,6 +327,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -237,6 +338,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -245,6 +350,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -253,6 +363,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (265 lb; use the player's own weight): protein 212-265 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -265,6 +379,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (266 lb; use the player's own weight): protein 213-266 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -272,6 +391,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (266 lb; use the player's own weight): protein 213-266 g a day, water about 133 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -279,6 +402,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (267 lb; use the player's own weight): protein 214-267 g a day, water about 134 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -286,6 +413,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (267 lb; use the player's own weight): protein 214-267 g a day, water about 134 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -295,6 +427,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (268 lb; use the player's own weight): protein 214-268 g a day, water about 134 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -302,6 +438,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (268 lb; use the player's own weight): protein 214-268 g a day, water about 134 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -309,6 +449,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (269 lb; use the player's own weight): protein 215-269 g a day, water about 135 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -316,6 +460,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (269 lb; use the player's own weight): protein 215-269 g a day, water about 135 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -323,6 +471,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (270 lb; use the player's own weight): protein 216-270 g a day, water about 135 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -334,6 +487,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (270 lb; use the player's own weight): protein 216-270 g a day, water about 135 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -343,6 +501,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (271 lb; use the player's own weight): protein 217-271 g a day, water about 136 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -351,6 +513,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (271 lb; use the player's own weight): protein 217-271 g a day, water about 136 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -358,6 +524,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (272 lb; use the player's own weight): protein 218-272 g a day, water about 136 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -366,6 +536,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (272 lb; use the player's own weight): protein 218-272 g a day, water about 136 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -375,6 +550,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (273 lb; use the player's own weight): protein 218-273 g a day, water about 137 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -383,6 +562,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (273 lb; use the player's own weight): protein 218-273 g a day, water about 137 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -392,6 +575,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Grades & tutor:* Count core credits earned this year against the four-year map (88)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (274 lb; use the player's own weight): protein 219-274 g a day, water about 137 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -400,6 +587,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Ask the counselor to upload the official transcript to the Eligibility Center account (94)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (274 lb; use the player's own weight): protein 219-274 g a day, water about 137 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -411,6 +602,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Wt 275 · 40 5.36
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (275 lb; use the player's own weight): protein 220-275 g a day, water about 138 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -419,6 +615,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (275 lb; use the player's own weight): protein 220-275 g a day, water about 138 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -427,6 +629,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] TEST: pre-camp numbers, post verified results
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (275 lb; use the player's own weight): protein 220-275 g a day, water about 138 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -435,6 +644,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 48 · Jun 28** · pace: Wt 276 · 40 5.35
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (276 lb; use the player's own weight): protein 221-276 g a day, water about 138 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -443,6 +658,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (276 lb; use the player's own weight): protein 221-276 g a day, water about 138 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -450,6 +671,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Confirm next year's schedule still has every core course on the NCAA list
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (277 lb; use the player's own weight): protein 222-277 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -457,12 +685,24 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 51 · Jul 19** · pace: Wt 277 · 40 5.34
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (277 lb; use the player's own weight): protein 222-277 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
 - [ ] **Wk 52 · Jul 26** · pace: Wt 277 · 40 5.34
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (277 lb; use the player's own weight): protein 222-277 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -561,6 +801,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
   - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
   - *Grades & tutor:* If D1 or D2 programs are recruiting: upgrade to the Academic and Athletics Certification account (90)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (277 lb; use the player's own weight): protein 222-277 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Get-off with no false step (34)
@@ -571,6 +817,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -579,6 +830,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -589,6 +845,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -598,6 +859,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -607,6 +873,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -615,6 +886,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (278 lb; use the player's own weight): protein 222-278 g a day, water about 139 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -623,6 +898,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -631,6 +910,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -641,6 +924,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -650,6 +937,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -658,6 +949,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -666,6 +961,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -674,6 +973,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (279 lb; use the player's own weight): protein 223-279 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -683,6 +986,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -692,6 +999,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -706,6 +1017,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -715,6 +1031,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -725,6 +1045,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -737,6 +1061,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (280 lb; use the player's own weight): protein 224-280 g a day, water about 140 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -748,6 +1077,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -757,6 +1090,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -766,6 +1103,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -775,6 +1116,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -784,6 +1129,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (281 lb; use the player's own weight): protein 225-281 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -794,6 +1144,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (282 lb; use the player's own weight): protein 226-282 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -808,6 +1162,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (282 lb; use the player's own weight): protein 226-282 g a day, water about 141 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -816,6 +1175,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (283 lb; use the player's own weight): protein 226-283 g a day, water about 142 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -824,6 +1187,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (283 lb; use the player's own weight): protein 226-283 g a day, water about 142 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -833,6 +1200,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (284 lb; use the player's own weight): protein 227-284 g a day, water about 142 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -844,6 +1216,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (284 lb; use the player's own weight): protein 227-284 g a day, water about 142 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -852,6 +1228,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (285 lb; use the player's own weight): protein 228-285 g a day, water about 143 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -860,6 +1240,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (285 lb; use the player's own weight): protein 228-285 g a day, water about 143 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -868,6 +1252,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (286 lb; use the player's own weight): protein 229-286 g a day, water about 143 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -876,6 +1264,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (286 lb; use the player's own weight): protein 229-286 g a day, water about 143 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -888,6 +1281,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (287 lb; use the player's own weight): protein 230-287 g a day, water about 144 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -898,6 +1296,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (287 lb; use the player's own weight): protein 230-287 g a day, water about 144 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -908,6 +1310,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (288 lb; use the player's own weight): protein 230-288 g a day, water about 144 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -917,6 +1323,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (288 lb; use the player's own weight): protein 230-288 g a day, water about 144 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -926,6 +1336,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (289 lb; use the player's own weight): protein 231-289 g a day, water about 145 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -936,6 +1351,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (289 lb; use the player's own weight): protein 231-289 g a day, water about 145 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -945,6 +1364,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (290 lb; use the player's own weight): protein 232-290 g a day, water about 145 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -955,6 +1378,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Grades & tutor:* Core credits count: you should be on pace for 10 of 16 before the start of the 7th semester
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (290 lb; use the player's own weight): protein 232-290 g a day, water about 145 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -964,6 +1391,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Ask the counselor to upload the official transcript to the Eligibility Center account (94)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (291 lb; use the player's own weight): protein 233-291 g a day, water about 146 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -976,6 +1407,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 45 · Jun 7** · [DELOAD] · pace: Wt 291 · 40 5.25
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (291 lb; use the player's own weight): protein 233-291 g a day, water about 146 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -986,6 +1422,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (291 lb; use the player's own weight): protein 233-291 g a day, water about 146 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -996,6 +1438,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] TEST: pre-camp numbers, post verified results
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (292 lb; use the player's own weight): protein 234-292 g a day, water about 146 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1005,6 +1454,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 48 · Jun 28** · pace: Wt 292 · 40 5.24
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (292 lb; use the player's own weight): protein 234-292 g a day, water about 146 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1014,6 +1469,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (292 lb; use the player's own weight): protein 234-292 g a day, water about 146 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1022,6 +1483,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Confirm next year's schedule still has every core course on the NCAA list
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (293 lb; use the player's own weight): protein 234-293 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1030,6 +1498,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 51 · Jul 19** · pace: Wt 293 · 40 5.23
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (293 lb; use the player's own weight): protein 234-293 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1037,6 +1511,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 52 · Jul 26** · pace: Wt 293 · 40 5.23
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (293 lb; use the player's own weight): protein 234-293 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1136,6 +1616,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
   - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
   - *Grades & tutor:* Four-year core plan check: how many of the 16 cores are done; what is left for senior year
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -1146,6 +1632,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1154,6 +1645,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1164,6 +1660,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1173,6 +1674,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1182,6 +1688,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1190,6 +1701,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1198,6 +1713,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (294 lb; use the player's own weight): protein 235-294 g a day, water about 147 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -1206,6 +1725,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -1216,6 +1739,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -1225,6 +1752,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1233,6 +1764,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1241,6 +1776,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1249,6 +1788,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1258,6 +1801,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1267,6 +1814,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (295 lb; use the player's own weight): protein 236-295 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1281,6 +1832,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1290,6 +1846,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1300,6 +1860,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1312,6 +1876,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1323,6 +1892,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1332,6 +1905,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1341,6 +1918,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (296 lb; use the player's own weight): protein 237-296 g a day, water about 148 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1350,6 +1931,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1359,6 +1944,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1369,6 +1959,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1383,6 +1977,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (297 lb; use the player's own weight): protein 238-297 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1391,6 +1990,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1399,6 +2002,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1408,6 +2015,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (298 lb; use the player's own weight): protein 238-298 g a day, water about 149 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1419,6 +2031,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (299 lb; use the player's own weight): protein 239-299 g a day, water about 150 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1427,6 +2043,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (299 lb; use the player's own weight): protein 239-299 g a day, water about 150 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1435,6 +2055,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1443,6 +2067,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1451,6 +2079,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (300 lb; use the player's own weight): protein 240-300 g a day, water about 150 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1463,6 +2096,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1474,6 +2112,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Test decision (92, 93): only if a target school needs SAT/ACT, book one in spring and one retake in summer or fall; otherwise skip
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1484,6 +2126,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (301 lb; use the player's own weight): protein 241-301 g a day, water about 151 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1493,6 +2139,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (302 lb; use the player's own weight): protein 242-302 g a day, water about 151 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1502,6 +2152,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (302 lb; use the player's own weight): protein 242-302 g a day, water about 151 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1513,6 +2168,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
   - *Grades & tutor:* Count cores: 10 of 16 must be done before the 7th semester (fall of senior year), 7 of them in English, math or science (88). Behind: counselor and summer-course plan this week
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1522,6 +2181,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1531,6 +2194,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (303 lb; use the player's own weight): protein 242-303 g a day, water about 152 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1540,6 +2207,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Ask the counselor to upload the official transcript to the Eligibility Center account (94)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (304 lb; use the player's own weight): protein 243-304 g a day, water about 152 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1553,6 +2224,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] Deload week before camp run
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (304 lb; use the player's own weight): protein 243-304 g a day, water about 152 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1564,6 +2240,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (304 lb; use the player's own weight): protein 243-304 g a day, water about 152 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1574,6 +2256,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] TEST: pre-camp numbers, post verified results
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (305 lb; use the player's own weight): protein 244-305 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1583,6 +2272,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 48 · Jun 28** · pace: Wt 305 · 40 5.15
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (305 lb; use the player's own weight): protein 244-305 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1592,6 +2287,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Summer academics: preview next year's hardest core class with the tutor, or take only a counselor-approved summer course (91)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (305 lb; use the player's own weight): protein 244-305 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1600,6 +2301,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Confirm next year's schedule still has every core course on the NCAA list
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (305 lb; use the player's own weight): protein 244-305 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1608,6 +2316,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 51 · Jul 19** · pace: Wt 306 · 40 5.15
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1615,6 +2329,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 52 · Jul 26** · pace: Wt 306 · 40 5.15
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -1714,6 +2434,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Choose the tutor now for the hardest core class (usually math or science); do not wait for a bad grade
   - *Grades & tutor:* Tutor rule: any core class under 3.0 gets 2 sessions a week plus teacher office hours; 3.0 to 3.29 gets 1 session a week; 3.3 or above needs none except in the 2 weeks before an exam. Core GPA under 2.3 is below the D1 minimum: counselor meeting this week and the decision tree (06 T8)
   - *Grades & tutor:* Confirm the 10-of-16 rule was met (7 in English, math, science) (88); if not, counselor this week and a retake or approved course plan (104)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -1725,6 +2451,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Send transcripts the day a coach or school asks; keep PDFs on the phone (99); FAFSA as soon as it opens (104)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1733,6 +2464,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1743,6 +2479,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Confirm the tutor schedule is running and the teacher knows the player is on a tutor plan
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1752,6 +2493,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1761,6 +2507,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1770,6 +2521,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Send transcripts the day a coach or school asks; keep PDFs on the phone (99); FAFSA as soon as it opens (104)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -1778,6 +2533,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -1786,6 +2545,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -1796,6 +2559,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1805,6 +2572,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1814,6 +2585,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Send transcripts the day a coach or school asks; keep PDFs on the phone (99); FAFSA as soon as it opens (104)
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (306 lb; use the player's own weight): protein 245-306 g a day, water about 153 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1822,6 +2597,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1830,6 +2609,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: use the session for a movement-screen retest or the weak side found last week (22)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1839,6 +2622,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: at most 1 session this week, mobility or technique only; the team practice and games are the volume (24)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1848,6 +2635,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: ask them to check lifting form from phone video, no new max attempts in game weeks (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1862,6 +2653,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1872,6 +2668,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1882,6 +2682,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1893,6 +2697,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1904,6 +2713,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Semester grades done: send the updated GPA to coaches in the next outreach email and the one-pager (99)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1914,6 +2727,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Senior-slide guard: every class graded in the second semester counts; offers can be pulled for slipping grades (101)
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1923,6 +2740,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1932,6 +2753,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: mobility, tempo runs, clean technique (8)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1941,6 +2766,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: coach the lifts at 8-12 reps with tempo eccentrics and single-leg work; film one set per lift (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1951,6 +2781,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
+  - *Trainer & food:* Trainer: acceleration mechanics for 10-20 m starts, shin angle and arm drive (3)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1965,6 +2799,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Trainer check: qualified (for example CSCS), shares the plan with the school coach so volume is not doubled, and knows the soreness-versus-injury rule (24, 58). Ask the school athletic trainer or a registered dietitian to review the eating plan; creatine only with parent and doctor or dietitian sign-off (143)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1973,6 +2812,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1981,6 +2824,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1990,6 +2837,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (307 lb; use the player's own weight): protein 246-307 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2001,6 +2853,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2009,6 +2865,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2017,6 +2877,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2025,6 +2889,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2034,6 +2902,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2047,6 +2920,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Progress report week: compare with last report; any class that dropped a letter gets a tutor session added and a teacher email
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2057,6 +2935,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2067,6 +2949,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2076,6 +2962,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (308 lb; use the player's own weight): protein 246-308 g a day, water about 154 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2085,6 +2975,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Check the online gradebook for missing work and fix it this week (96)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2095,6 +2990,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Sleep and breakfast protect grades too: no all-nighters (136, 138)
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2104,6 +3003,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Do homework before film study or lifting on heavy days; school comes first
   - *Grades & tutor:* Exam prep: tutor sessions up to 2 a week in the classes with an exam; no new film or lift max attempts the night before an exam
+  - *Trainer & food:* Trainer: up to 2 sessions this week: heavy 4-6 rep lifts and sprints to 30 m (5, 6)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2114,6 +3017,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Study block: 90 minutes a day at a fixed time, phone away (102)
   - *Grades & tutor:* Grades are in: update running core GPA in trackers/academics.csv; against the 2.3 D1 minimum, the 3.0 floor and the 3.3 target (86, 97, 103); re-sort tutor tiers from the new numbers
   - *Grades & tutor:* Final grades in: request the final transcript with graduation date for the NCAA after graduation (98)
+  - *Trainer & food:* Trainer: coach hang cleans and trap-bar deadlifts; bar speed over load if form slips (19)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2122,6 +3029,10 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
   - *Grades & tutor:* Front row, assignments in on time, ask the teacher one question a week (95, 96)
+  - *Trainer & food:* Trainer: position-specific intervals and change of direction (7, 20)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2135,6 +3046,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] Deload week before camp run
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -2145,6 +3061,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] CAMP WINDOW: on-campus camps; thank-you within 24 h
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2155,6 +3077,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] TEST: pre-camp numbers, post verified results
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Four to five protein feedings spread over the day (137)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Test week: trainer runs timing and form checks; eat the usual breakfast and drink water, and no new food or supplement on test day
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2164,6 +3093,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 48 · Jun 28** · pace: Wt 309 · 40 5.12
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Breakfast every day with 30-40 g protein (138)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2172,6 +3107,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 49 · Jul 5** · pace: Wt 309 · 40 5.12
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (309 lb; use the player's own weight): protein 247-309 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Pack the school bag: sandwich, trail mix, bars, fruit (142)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2180,6 +3121,13 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - [ ] Final transcript; arrive early; strength block
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: check recovery, not just output: sleep, soreness and speed holding
+  - *Trainer & food:* Fuel at the D1 target weight for this week (310 lb; use the player's own weight): protein 248-310 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Carbs and protein within about 45 minutes after practice or lifting, such as chocolate milk and a protein (140)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Deload week: keep calories up; do not cut food because training is lighter
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -2189,6 +3137,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 51 · Jul 19** · pace: Wt 310 · 40 5.12
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: up to 2 sessions this week: power, jumps, flying 20s and 5-10-5 work
+  - *Trainer & food:* Fuel at the D1 target weight for this week (310 lb; use the player's own weight): protein 248-310 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Whole foods first; limit fast food, soda and late-night junk (141)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -2196,6 +3150,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
 - [ ] **Wk 52 · Jul 26** · pace: Wt 310 · 40 5.12
   - *Grades & tutor:* Weekly grade check (10 minutes, Sunday): log each core class grade and any missing assignment in trackers/academics.csv; mark each class under 3.3 yellow and under 3.0 red
   - *Grades & tutor:* Tutor: one session this week for each class that is under 3.3 (tier rule: week 1 and `03`). Book the whole season in advance, same day and time each week
+  - *Trainer & food:* Trainer: run a camp-simulation session: cold start, timed reps, sit-and-wait between reps (118)
+  - *Trainer & food:* Fuel at the D1 target weight for this week (310 lb; use the player's own weight): protein 248-310 g a day, water about 155 oz a day (137, 139)
+  - *Trainer & food:* Water through the school day, and electrolytes in hot practice (139)
+  - *Trainer & food:* Weigh in once this week, same scale, same time of day, and log it: underweight means +1-2 lb a month lean and 300-500 kcal over maintenance; overweight means reduce through training, never crash diets or cutting water (9)
+  - *Trainer & food:* Camp days: breakfast, a packed bag, electrolytes, a real recovery meal after, and thank-you notes to coaches the same night (120)
+  - *Trainer & food:* Heat: hot practice and camps need extra water and electrolytes; weigh before and after if possible (139)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
