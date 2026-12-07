@@ -35,7 +35,7 @@ Run through the calculator at the start of senior year with **no written offers*
 | 0.3 | 2.73 to 5.76 | 3.11 to 9.24 | 3.35 to 14.70 |
 | 0.5 | 2.73 to 6.86 | 3.11 to 12.38 | 3.35 to 19.98 |
 
-With zero athletic effect the playbook still helps through academics, health and exposure; with realistic adherence the lift is modest. Treat the whole table as a range of what the assumptions imply, not a forecast.
+Even with zero athletic effect the simulated playbook roughly doubles D1 signing at 55% adherence. That comes entirely from the assumed academic, injury and exposure effects, which use the calculator's own likelihood-ratio tables (themselves assumption D, not measured causal effects) and are likely the most generous part of this model. Treat the table as what the assumptions imply, not a forecast; a skeptical reader should discount the lift heavily.
 
 ## Does the player stay on the playbook's pace chart?
 
@@ -69,6 +69,8 @@ The calculator was run on the simulated no-playbook players at the start of grad
 | 8% to 15% | 119 | 10.8% | 21.0% |
 | 15% to 30% | 52 | 20.3% | 42.3% |
 | 30% to 100% | 20 | 44.2% | 55.0% |
+
+The calculator under-predicts the simulated players in the middle bands (e.g. 4-8% predicted vs 14.5% observed). That mismatch reflects the simulation's different generating process, so it is a reason to recalibrate against real recruit data, not proof the calculator is wrong or right.
 
 Brier score 0.0285 against 0.0328 for always predicting the base rate (lower is better; smaller than the baseline means it ranks players usefully).
 
