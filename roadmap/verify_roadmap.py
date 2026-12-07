@@ -70,6 +70,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         FUS = {}
         MIS = {}
         STS = {}
+        RCS = {}
         items = {}  # week -> list of following sub-lines text
         lines = check.split('\n')
         for idx, line in enumerate(lines):
@@ -108,6 +109,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
                 if lines[k5].startswith('  - *Stats & pace:* '): sts.append(lines[k5][len('  - *Stats & pace:* '):])
                 k5 += 1
             STS[(grade, a)] = sts
+            rcs = []
+            k6 = idx + 1
+            while k6 < len(lines) and lines[k6].startswith('  - '):
+                if lines[k6].startswith('  - *Contacts & film:* '): rcs.append(lines[k6][len('  - *Contacts & film:* '):])
+                k6 += 1
+            RCS[(grade, a)] = rcs
             ACS[(grade, a)] = acs
             items[a] = (line, subs, b, looks)
         if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
@@ -133,6 +140,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             if FUS.get((grade, w)) != x[-3] or len(x[-3]) < 4: fail(f'{pos} g{grade} wk{w}: trainer-and-food bullets differ from site data')
             if MIS.get((grade, w)) != x[-2] or len(x[-2]) < 3: fail(f'{pos} g{grade} wk{w}: sleep-and-mind bullets differ from site data')
             if STS.get((grade, w)) != SITE['pos'][pos]['stat'][f'{grade}|{w}'] or not STS.get((grade, w)): fail(f'{pos} g{grade} wk{w}: stats bullets differ from site data')
+            if RCS.get((grade, w)) != SITE['pos'][pos]['recruit'][f'{grade}|{w}'] or len(RCS.get((grade, w), [])) < 3: fail(f'{pos} g{grade} wk{w}: contacts-and-film bullets differ from site data')
             if items[w][3] != x[-1] or not x[-1]: fail(f'{pos} g{grade} wk{w}: look-for bullets differ from site data')
         # 5. scorecard
         for r in [x for x in grows if x['test_week']]:

@@ -141,3 +141,9 @@ Reality of the portal era: roster spots are tighter; programs sign transfers ove
 - Voicemail: clear, professional, empty (122).
 - Never ignore a call; call back within an hour.
 - Do not post "committed" before you sign and the school confirms.
+
+## Weekly contacts and film plan (built into every weekly line)
+
+Every week in `roadmap/<POS>.md` and on both pages has a **Contacts & film** block (source: `tools/recruit.js`): how many first emails to send that week and to which tier, the email rules, who to follow up with and when, reply speed, funnel checks, staff-availability notes by season, camp-week and visit prompts, plus the week's film tasks (upload and tag after each game, the position clips to collect, mid-season cutup, season highlight and two full games, post-test bio updates, link checks, backups, and social audits).
+
+Send counts are **plan rules (assumption D)**, sized so a 40-60 school list gets a first email within about two months and then follow-ups every 4-6 weeks: grade 9 none (list building only), grade 10 three a week from week 19 to 44, grade 11 three a week in season and five a week from week 17 to 44, grade 12 three a week in season and two a week from week 19 to 35. They are not NCAA requirements. The reply and offer priors in section 3 are still unmeasured: log real results in `trackers/contacts.csv` and run `python3 tools/funnel.py`. Call and text timing (June 15 after sophomore year) is unconfirmed; see `00` and `09`.

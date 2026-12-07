@@ -67,6 +67,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Routes and hands out of the backfield (39)
@@ -87,6 +92,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -106,6 +116,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -126,6 +141,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film: confirm someone films every game from a high, steady angle: press box or tripod (73)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -149,6 +171,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 1: 10 yd (floor 7, stretch 13)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -172,6 +200,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 2: 1.2 TD (floor 0.8, stretch 1.6)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 2: 20 yd (floor 14, stretch 26)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -193,6 +227,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 3: 1.8 TD (floor 1.3, stretch 2.3)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 3: 30 yd (floor 21, stretch 39)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -215,6 +255,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 4: 2.4 TD (floor 1.7, stretch 3.1)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 4: 40 yd (floor 28, stretch 52)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -236,6 +282,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 5: 3 TD (floor 2.1, stretch 3.9)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 5: 50 yd (floor 35, stretch 65)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Film: cut the mid-season cutup now (after game 3-4) so it goes out next week (71)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -259,6 +312,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 6: 3.6 TD (floor 2.5, stretch 4.7)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 6: 60 yd (floor 42, stretch 78)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Vision and patience at the line
@@ -280,6 +339,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 7: 4.2 TD (floor 2.9, stretch 5.5)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 7: 70 yd (floor 49, stretch 91)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Forward lean and leg drive at the finish
@@ -302,6 +367,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 8: 4.8 TD (floor 3.4, stretch 6.2)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 8: 80 yd (floor 56, stretch 104)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -323,6 +394,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 9: 5.4 TD (floor 3.8, stretch 7)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 9: 90 yd (floor 63, stretch 117)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -344,6 +421,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.6 (floor 0.4, stretch 0.8); season pace after game 10: 6 TD (floor 4.2, stretch 7.8)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 10 (floor 7, stretch 13); season pace after game 10: 100 yd (floor 70, stretch 130)
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -363,6 +446,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: start the season highlight: 3-4 minutes, 25-35 clips, best 5-8 in the first 30 seconds, start on play 1, no music intro or slow motion (61, 62, 64)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -383,6 +473,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: no coach outreach yet. Get film and a verified measurables baseline first; the coach list comes from your school's own staff
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film: finish the season highlight and have two full games ready from the toughest opponents; post a YouTube copy titled [Name] | [Grad Year] [Position] | [School, State] | [Season] Highlights (67, 82)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -409,6 +506,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -428,6 +530,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -447,6 +554,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -470,6 +582,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -490,6 +607,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -508,6 +632,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -525,6 +654,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -543,6 +677,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -563,6 +702,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -581,6 +725,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -605,6 +755,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -622,6 +777,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -639,6 +799,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -658,6 +823,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -678,6 +848,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -695,6 +871,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -712,6 +893,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -729,6 +915,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -748,6 +939,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -772,6 +968,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -791,6 +993,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -810,6 +1018,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -827,6 +1040,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -848,6 +1066,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -868,6 +1091,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -887,6 +1116,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -906,6 +1140,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -924,6 +1163,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -948,6 +1192,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Forward lean and leg drive at the finish
@@ -969,6 +1218,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -993,6 +1248,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1014,6 +1275,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -1035,6 +1303,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1056,6 +1330,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -1075,6 +1354,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1094,6 +1378,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Rushing yards 825; Rushing TD 9; Yards per carry 6.5 yd; Receiving yards 150
+  - *Contacts & film:* Contacts: no outreach emails yet. Add 2 schools to the list this week (aim for 40-60 by the end of grade 10) with conference, depth chart at your position, academic fit and region (106, 130)
+  - *Contacts & film:* Contacts: if a coach writes or hands you a questionnaire, answer in 24 hours and tell your head coach (127). Rules on what coaches may send this early are in 09
+  - *Contacts & film:* Film: use the best JV or freshman tape and label it JV; add one skills or training clip; update when you first play varsity (04 troubleshooting)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -1205,6 +1494,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Cuts once, decisively, without dancing (34)
@@ -1226,6 +1520,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1246,6 +1545,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -1268,6 +1572,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film: confirm someone films every game from a high, steady angle: press box or tripod (73)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1293,6 +1605,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 1: 15 yd (floor 11, stretch 20)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -1318,6 +1636,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 2: 1.8 TD (floor 1.3, stretch 2.3)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 2: 30 yd (floor 21, stretch 39)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1340,6 +1664,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 3: 2.7 TD (floor 1.9, stretch 3.5)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 3: 45 yd (floor 32, stretch 59)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -1363,6 +1693,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 4: 3.6 TD (floor 2.5, stretch 4.7)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 4: 60 yd (floor 42, stretch 78)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1385,6 +1721,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 5: 4.5 TD (floor 3.1, stretch 5.8)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 5: 75 yd (floor 53, stretch 98)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Film: cut the mid-season cutup now (after game 3-4) so it goes out next week (71)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Vision and patience at the line
@@ -1410,6 +1753,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 6: 5.4 TD (floor 3.8, stretch 7)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 6: 90 yd (floor 63, stretch 117)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1433,6 +1783,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 7: 6.3 TD (floor 4.4, stretch 8.2)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 7: 105 yd (floor 74, stretch 137)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -1457,6 +1813,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 8: 7.2 TD (floor 5, stretch 9.4)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 8: 120 yd (floor 84, stretch 156)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1479,6 +1841,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 9: 8.1 TD (floor 5.7, stretch 10.5)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 9: 135 yd (floor 95, stretch 176)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -1501,6 +1869,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 0.9 (floor 0.6, stretch 1.2); season pace after game 10: 9 TD (floor 6.3, stretch 11.7)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 15 (floor 11, stretch 20); season pace after game 10: 150 yd (floor 105, stretch 195)
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1521,6 +1895,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: start the season highlight: 3-4 minutes, 25-35 clips, best 5-8 in the first 30 seconds, start on play 1, no music intro or slow motion (61, 62, 64)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -1542,6 +1923,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: updates only this week, to coaches already talking to you
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Film: finish the season highlight and have two full games ready from the toughest opponents; post a YouTube copy titled [Name] | [Grad Year] [Position] | [School, State] | [Season] Highlights (67, 82)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -1569,6 +1958,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1590,6 +1985,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1611,6 +2012,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1636,6 +2044,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1657,6 +2072,15 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1676,6 +2100,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1695,6 +2127,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1716,6 +2154,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1737,6 +2181,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1757,6 +2207,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1783,6 +2240,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1801,6 +2265,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1819,6 +2291,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1841,6 +2320,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1863,6 +2349,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1881,6 +2375,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1899,6 +2400,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1917,6 +2424,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1937,6 +2451,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -1963,6 +2483,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -1983,6 +2510,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2004,6 +2538,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2023,6 +2563,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2045,6 +2591,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2066,6 +2619,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2087,6 +2647,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2107,6 +2673,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2126,6 +2698,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2151,6 +2729,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -2174,6 +2757,15 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2200,6 +2792,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -2223,6 +2822,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2245,6 +2852,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -2267,6 +2881,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2287,6 +2906,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -2307,6 +2931,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Rushing yards 1045; Rushing TD 11.4; Yards per carry 6.5 yd; Receiving yards 190
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2419,6 +3049,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level through contact (27)
@@ -2440,6 +3076,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -2460,6 +3102,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2482,6 +3130,15 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film: confirm someone films every game from a high, steady angle: press box or tripod (73)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -2507,6 +3164,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 1: 19 yd (floor 13, stretch 25)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2532,6 +3196,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 2: 2.3 TD (floor 1.6, stretch 3)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 2: 38 yd (floor 27, stretch 49)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -2554,6 +3225,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 3: 3.4 TD (floor 2.4, stretch 4.4)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 3: 57 yd (floor 40, stretch 74)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2577,6 +3255,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 4: 4.6 TD (floor 3.2, stretch 5.9)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 4: 76 yd (floor 53, stretch 99)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Vision and patience at the line
@@ -2599,6 +3284,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 5: 5.7 TD (floor 4, stretch 7.4)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 5: 95 yd (floor 67, stretch 124)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: cut the mid-season cutup now (after game 3-4) so it goes out next week (71)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2624,6 +3317,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 6: 6.8 TD (floor 4.8, stretch 8.9)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 6: 114 yd (floor 80, stretch 148)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -2647,6 +3348,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 7: 8 TD (floor 5.6, stretch 10.4)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 7: 133 yd (floor 93, stretch 173)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2671,6 +3379,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 8: 9.1 TD (floor 6.4, stretch 11.9)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 8: 152 yd (floor 106, stretch 198)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -2693,6 +3408,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 9: 10.3 TD (floor 7.2, stretch 13.3)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 9: 171 yd (floor 120, stretch 222)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2715,6 +3437,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.1 (floor 0.8, stretch 1.5); season pace after game 10: 11.4 TD (floor 8, stretch 14.8)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 19 (floor 13, stretch 25); season pace after game 10: 190 yd (floor 133, stretch 247)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -2735,6 +3464,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film: start the season highlight: 3-4 minutes, 25-35 clips, best 5-8 in the first 30 seconds, start on play 1, no music intro or slow motion (61, 62, 64)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -2756,6 +3493,15 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Film: finish the season highlight and have two full games ready from the toughest opponents; post a YouTube copy titled [Name] | [Grad Year] [Position] | [School, State] | [Season] Highlights (67, 82)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -2783,6 +3529,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2804,6 +3557,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2825,6 +3585,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2850,6 +3617,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2871,6 +3645,16 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2890,6 +3674,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2909,6 +3701,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2930,6 +3728,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2951,6 +3755,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -2971,6 +3782,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -2997,6 +3815,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3015,6 +3840,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3033,6 +3866,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3055,6 +3896,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3077,6 +3925,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3095,6 +3951,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3113,6 +3976,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3131,6 +4001,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3151,6 +4028,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3178,6 +4061,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Late-bloomer protocol check (147): no offers by junior spring is common; extend the plan to a senior summer and the PWO, FCS or D2 path (06 T4)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3199,6 +4089,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3220,6 +4118,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3239,6 +4143,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3261,6 +4171,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3283,6 +4200,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3304,6 +4229,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3323,6 +4254,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -3342,6 +4279,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: send 5 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -3368,6 +4311,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3392,6 +4340,15 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -3418,6 +4375,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3441,6 +4405,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -3463,6 +4435,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3485,6 +4464,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -3505,6 +4489,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3525,6 +4514,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Rushing yards 1100; Rushing TD 12; Yards per carry 6.5 yd; Receiving yards 200
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Vision and patience at the line
@@ -3637,6 +4632,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass-protection base and hand placement (46)
@@ -3659,6 +4660,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3679,6 +4686,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -3701,6 +4714,16 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Offers: ask where you rank at your position and the deadline; get any offer in writing and confirm it with the school's compliance office (131-133). Decision trees: 06 T3, T6, T12
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film: confirm someone films every game from a high, steady angle: press box or tripod (73)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3726,6 +4749,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 1: 20 yd (floor 14, stretch 26)
   - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -3751,6 +4781,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 2: 2.4 TD (floor 1.7, stretch 3.1)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 2: 40 yd (floor 28, stretch 52)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3774,6 +4811,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 3: 3.6 TD (floor 2.5, stretch 4.7)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 3: 60 yd (floor 42, stretch 78)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Vision and patience at the line
@@ -3798,6 +4842,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 4: 4.8 TD (floor 3.4, stretch 6.2)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 4: 80 yd (floor 56, stretch 104)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Offers: ask where you rank at your position and the deadline; get any offer in writing and confirm it with the school's compliance office (131-133). Decision trees: 06 T3, T6, T12
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3820,6 +4872,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 5: 6 TD (floor 4.2, stretch 7.8)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 5: 100 yd (floor 70, stretch 130)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: cut the mid-season cutup now (after game 3-4) so it goes out next week (71)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Vision and patience at the line
@@ -3845,6 +4905,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 6: 7.2 TD (floor 5, stretch 9.4)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 6: 120 yd (floor 84, stretch 156)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3868,6 +4936,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 7: 8.4 TD (floor 5.9, stretch 10.9)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 7: 140 yd (floor 98, stretch 182)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -3893,6 +4968,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 8: 9.6 TD (floor 6.7, stretch 12.5)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 8: 160 yd (floor 112, stretch 208)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Offers: ask where you rank at your position and the deadline; get any offer in writing and confirm it with the school's compliance office (131-133). Decision trees: 06 T3, T6, T12
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3915,6 +4998,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 9: 10.8 TD (floor 7.6, stretch 14)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 9: 180 yd (floor 126, stretch 234)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -3937,6 +5027,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Stats & pace:* Rushing TD: this game 1.2 (floor 0.8, stretch 1.6); season pace after game 10: 12 TD (floor 8.4, stretch 15.6)
   - *Stats & pace:* Yards per carry: hold near 6.5 yd each game (floor 5.9, stretch 7.2); the season average should stay there
   - *Stats & pace:* Receiving yards: this game 20 (floor 14, stretch 26); season pace after game 10: 200 yd (floor 140, stretch 260)
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -3957,6 +5054,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film: start the season highlight: 3-4 minutes, 25-35 clips, best 5-8 in the first 30 seconds, start on play 1, no music intro or slow motion (61, 62, 64)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -3979,6 +5084,16 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
+  - *Contacts & film:* Contacts: send 3 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Offers: ask where you rank at your position and the deadline; get any offer in writing and confirm it with the school's compliance office (131-133). Decision trees: 06 T3, T6, T12
+  - *Contacts & film:* Film: after each game upload to Hudl within 24 hours, tag your plays, and mark yourself on the best ones (76, 63)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Film: finish the season highlight and have two full games ready from the toughest opponents; post a YouTube copy titled [Name] | [Grad Year] [Position] | [School, State] | [Season] Highlights (67, 82)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -4006,6 +5121,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4028,6 +5149,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new first emails this week; follow-ups and replies only
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Early signing window is this week (Dec 2-4 2026, unconfirmed): signing is paperwork, not contact, and a decision should be made with family and the coach (06 T3)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4049,6 +5177,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4073,6 +5208,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4094,6 +5236,16 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4114,6 +5266,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Staff availability: December is signing and transition time; underclassmen send the full-season update, replies may be slow (05 section 3)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4133,6 +5293,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4155,6 +5321,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4176,6 +5348,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4196,6 +5375,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4222,6 +5408,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4240,6 +5433,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4258,6 +5459,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4280,6 +5489,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4302,6 +5518,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4321,6 +5545,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Staff availability: coaches are on the road in the spring evaluation window; keep emails short and targeted and invite them to a game or practice
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4339,6 +5570,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): foundation tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4357,6 +5595,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): target tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4378,6 +5623,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: send 2 personal first emails this week (about 15 minutes on Wednesday): reach tier first, to the position coach and the area recruiter (106, 107)
+  - *Contacts & film:* Email rules: subject "[Name] | [Grad Year] [Position] | [School, State] | [Film link]", under 120 words, link only (no attachments), one coach per email, no BCC, NCAA ID included (108, 109, A11)
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4405,6 +5656,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4425,6 +5682,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4446,6 +5710,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4465,6 +5734,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4488,6 +5762,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4509,6 +5789,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Visits: plan one unofficial visit or junior day this month (own expense), meet the position coach, parents stay quiet in the room, and ask about the depth chart and how freshmen earn snaps (123, 124)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: record one 30-second skills or training clip for the teaser pool; varsity tape stays first, camp and 7-on-7 reps are secondary (65, 85)
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4530,6 +5817,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4550,6 +5842,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Hamstring and groin prep before sprints (28)
@@ -4568,6 +5865,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Carries tracked so the legs stay fresh
@@ -4594,6 +5896,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Keep the 1-minute teaser current and pinned on X; best plays first (74, 62)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Vision and patience at the line
@@ -4617,6 +5924,15 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Calls and texts: staff may begin them from June 15 after sophomore year (unconfirmed, check 00 and 09); answer unknown numbers, keep a log, and let a parent know before any call
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Social media audit: posts, reposts and likes; delete anything a coach would not want to see (111)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Forward lean and leg drive at the finish
@@ -4643,6 +5959,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Have the head coach review the latest cut (81)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Vision and patience at the line
@@ -4667,6 +5990,14 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Title card current: name, grad year, position, height/weight, GPA, school, cell and coach contact (69)
+  - *Contacts & film:* Film and bio: after the test week, update the bio and Hudl profile with the laser numbers and send the update to the active list (04 cadence, 75)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Cuts once, decisively, without dancing (34)
   - *Look for:* Forward lean and leg drive at the finish
@@ -4688,6 +6019,13 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Camp weeks: introduce yourself, front of the line every rep, thank-you email with film within 24 hours (118-120). Plan 3-5 camps a summer, on-campus camps at target and foundation schools first (114-120)
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Show speed in space and the finish at the point of attack in the best clips (78, 79)
+  - *Contacts & film:* Film: ask each camp whether it films and shares reps; keep your own phone clip of drills if allowed, and send the link in the thank-you
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pad level through contact (27)
   - *Look for:* Vision and patience at the line
@@ -4710,6 +6048,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: ball security and finish (RB must-show list in 04)
+  - *Contacts & film:* Film: Back up raw footage to a drive and the cloud (80)
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Pass-protection base and hand placement (46)
   - *Look for:* Forward lean and leg drive at the finish
@@ -4731,6 +6074,11 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Film clips to collect this week: vision and burst (RB must-show list in 04)
+  - *Contacts & film:* Film: Mark yourself before the snap; cut plays won on busted coverage or ending in a flag (63, 72)
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Ball high-and-tight, switching arms near the sideline (44)
   - *Look for:* Vision and patience at the line
@@ -4751,6 +6099,12 @@ Pace shown on weekly lines: 40 and Vert (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
+  - *Contacts & film:* Contacts: no new outreach. Stay in touch with the signed program's staff and follow their summer instructions
+  - *Contacts & film:* Follow-ups: in trackers/contacts.csv, send one follow-up with a new fact (new numbers, film, grades or camp) to anyone emailed 4-6 weeks ago, then stop after two (125, 126)
+  - *Contacts & film:* Replies: answer every coach message within 3 hours, be honest about interest, never trash a program (127, 128, 129)
+  - *Contacts & film:* Funnel check: after about 30 sends compare your reply rate with the tier priors in 05 (reach 10-20%, target 25-40%, foundation 40-60% on the first email); under half the prior means fix the subject line, film start or tier mix before sending more; run python3 tools/funnel.py
+  - *Contacts & film:* Film clips to collect this week: pass protection and receiving (RB must-show list in 04)
+  - *Contacts & film:* Film: Check every public link on a phone, no login needed (68, 84)
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Routes and hands out of the backfield (39)
   - *Look for:* Forward lean and leg drive at the finish
