@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D1 Football Roadmap: Week by Week</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--ink:#14181f;--mute:#5b6572;--line:#dfe3e8;--accent:#0b5fff;--good:#0a7d3c;--warn:#a15c00;--bad:#b3261e;
+    --p1:#dbe7ff;--p2:#e4f3e8;--p3:#fff0d6;--p4:#f1e3fa;--soft:#eef2f7}
+  @media (prefers-color-scheme:dark){:root{--bg:#10141a;--card:#181e27;--ink:#eef1f5;--mute:#a2adbb;--line:#2a3340;--accent:#6ea0ff;--good:#5bd38b;--warn:#f0b35a;--bad:#ff8a80;
+    --p1:#1c2c4d;--p2:#17301f;--p3:#3a2f16;--p4:#2d2040;--soft:#1f2631}}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:1000px;margin:0 auto;padding:18px 14px 60px}
+  h1{font-size:22px;margin:0 0 2px} h2{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+  .sub{color:var(--mute);margin:0 0 12px} .note{font-size:13px;color:var(--mute)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+  .seg button{border:0;border-right:1px solid var(--line);border-radius:0;padding:7px 13px} .seg button:last-child{border-right:0}
+  button,select,input{font:inherit;color:var(--ink)} button{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 12px;cursor:pointer}
+  button:hover{border-color:var(--accent)} button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+  select,input[type=text]{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+  .tabs button{padding:5px 10px;font-size:14px}
+  .chip{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;border:1px solid currentColor;margin-right:4px;white-space:nowrap}
+  .c-bad{color:var(--bad)} .c-warn{color:var(--warn)} .c-good{color:var(--good)} .c-top{color:var(--accent)} .c-test{color:var(--accent)} .c-dl{color:var(--warn)}
+  .strip{display:grid;grid-template-columns:repeat(52,1fr);gap:2px;margin:8px 0 4px}
+  .strip button{padding:0;height:26px;border-radius:3px;border:1px solid transparent;font-size:9px;line-height:1;position:relative;color:var(--ink)}
+  .strip .ph1{background:var(--p1)} .strip .ph2{background:var(--p2)} .strip .ph3{background:var(--p3)} .strip .ph4{background:var(--p4)}
+  .strip button.now{outline:2px solid var(--accent);outline-offset:1px} .strip button.sel{border-color:var(--ink)}
+  .strip button.done{opacity:.45}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--mute)} .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px}
+  table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums} th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:right} th:first-child,td:first-child{text-align:left} th{color:var(--mute);font-weight:600}
+  td input{width:78px;text-align:right}
+  .scroll{overflow-x:auto}
+  .phase{border-left:5px solid var(--line);padding-left:12px;margin:14px 0}
+  .phase.ph1{border-color:#6c8fe0} .phase.ph2{border-color:#4aa86a} .phase.ph3{border-color:#d9a03a} .phase.ph4{border-color:#a56cd0}
+  .phase h3{margin:0 0 2px;font-size:16px} .focus{font-size:13px;color:var(--mute);margin:0 0 8px}
+  .week{border:1px solid var(--line);border-radius:9px;margin:6px 0;background:var(--card)} .week.now{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .week>summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:center;padding:8px 10px;flex-wrap:wrap}
+  .week>summary::-webkit-details-marker{display:none}
+  .week .body{padding:2px 12px 12px}
+  .wk{font-weight:700;min-width:84px} .pace{color:var(--mute);font-size:13px;margin-left:auto}
+  label.cb{display:flex;gap:8px;align-items:flex-start;margin:4px 0;cursor:pointer} input[type=checkbox]{width:18px;height:18px;margin-top:2px;accent-color:var(--accent)}
+  .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden} .bar>span{display:block;height:100%;background:var(--good)}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .big{font-size:20px;font-weight:700}
+  svg text{fill:var(--mute);font-size:11px}
+  .tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .warnbox{border:1px solid var(--line);border-left:4px solid var(--warn);background:var(--card);border-radius:0 8px 8px 0;padding:8px 12px;font-size:13px;margin:10px 0}
+  .hide{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>D1 Football Roadmap: Week by Week</h1>
+  <p class="sub">Pick your position and grade. See this week's job, tick off the checklist, and log your test results against the range for athletes who go on to sign Division I.</p>
+  <div class="warnbox"><b>Estimates, not guarantees.</b> The ranges come from a model built on assumptions (see the project notes), and only about 3 in 100 high school football players reach Division I (NCAA research). Use these as a pace chart. Your checkmarks and results are saved in this browser only.</div>
+
+  <div class="card">
+    <div class="controls">
+      <label for="pos" class="note">Position</label><select id="pos"></select>
+      <span class="note" style="margin-left:8px">Grade</span>
+      <div class="seg" id="grade"></div>
+      <button id="jump" type="button">Jump to this week</button>
+    </div>
+    <div class="note" id="todayNote" style="margin-top:6px"></div>
+  </div>
+
+  <div id="loading" class="card">Loading roadmap…</div>
+  <div id="app" class="hide">
+    <section class="card" id="thisWeek"></section>
+
+    <section class="card">
+      <h2>The year · click a week</h2>
+      <div class="strip" id="strip"></div>
+      <div class="legend">
+        <span><i style="background:var(--p1)"></i>In-season</span><span><i style="background:var(--p2)"></i>Base</span><span><i style="background:var(--p3)"></i>Build</span><span><i style="background:var(--p4)"></i>Peak</span>
+        <span><b>T</b> test week</span><span><b>D</b> deload</span><span><b>•</b> milestone</span><span style="outline:2px solid var(--accent);padding:0 4px;border-radius:3px">this week</span>
+      </div>
+      <div style="margin-top:10px"><div class="note" id="progLabel"></div><div class="bar"><span id="progBar" style="width:0"></span></div></div>
+    </section>
+
+    <section class="card">
+      <h2>Pace chart · all four years</h2>
+      <div class="controls"><label for="metric" class="note">Metric</label><select id="metric"></select><span class="note" id="dirNote"></span></div>
+      <div class="scroll"><svg id="chart" viewBox="0 0 940 250" width="100%" role="img" aria-label="Pace chart"></svg></div>
+      <div class="note">Dark band = middle 50% of athletes who go on to sign D1; light band = middle 80%; line = median; dashed = same-grade average; dots = your logged test results.</div>
+    </section>
+
+    <section class="card">
+      <h2>Test-week scorecards · log your results</h2>
+      <div id="scorecards"></div>
+    </section>
+
+    <section id="phases"></section>
+    <p class="note">Source: <code>weekly/&lt;POS&gt;.csv</code> in the project. Week 1 is the first week of August; dates shown are the Monday of that week on the 2026-27 calendar.</p>
+  </div>
+</main>
+
+<script>
+(function(){
+  const $=(id)=>document.getElementById(id);
+  const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const dl=(s)=>{const [m,d]=s.split('-');return MONTHS[+m-1]+' '+(+d);};
+  const PH=(name)=>name.startsWith('In-season')?1:name.startsWith('Base')?2:name.startsWith('Build')?3:4;
+  const PHKEY=(name)=>name.startsWith('In-season')?'In-season':name.startsWith('Base')?'Base block':name.startsWith('Build')?'Build block':'Peak block';
+  let store={}; const mem={};
+  const ls={get(k){try{return localStorage.getItem(k)}catch(e){return mem[k]||null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}};
+  const load=(k,d)=>{try{return JSON.parse(ls.get(k))||d}catch(e){return d}};
+  let state=load('rm_state',{pos:'WR',grade:11}), checks=load('rm_checks',{}), results=load('rm_results',{}), sel=null;
+  const save=()=>{ls.set('rm_state',JSON.stringify(state));ls.set('rm_checks',JSON.stringify(checks));ls.set('rm_results',JSON.stringify(results));};
+  let D=null;
+
+  function currentWeek(){const n=new Date();const y=n.getMonth()>=7?n.getFullYear():n.getFullYear()-1;return Math.max(1,Math.min(52,Math.floor((n-new Date(y,7,1))/(7*864e5))+1));}
+  const NOW=currentWeek();
+
+  function P(){return D.pos[state.pos];}
+  function rowsFor(){return P().rows.filter(r=>r[0]===state.grade);}
+  function m(r,i,col){return r[7+i*7+D.cols.indexOf(col)];}  // metric i value string
+  const fmtU=(mt)=>mt.unit;
+  function status(mt,x,r,i){
+    const f=parseFloat(m(r,i,'floor')),p=parseFloat(m(r,i,'p25')),t=parseFloat(m(r,i,'target')),s=parseFloat(m(r,i,'stretch'));
+    const better=(a,b)=>mt.dir>0?a>=b:a<=b;
+    if(better(x,s))return['Ahead','c-top']; if(better(x,t))return['At/above target','c-good']; if(better(x,p))return['On track','c-good']; if(better(x,f))return['Below target','c-warn']; return['Below floor','c-bad'];
+  }
+  const ck=(w,k)=>`${state.pos}|${state.grade}|${w}|${k}`;
+  const isDone=(w,k)=>!!checks[ck(w,k)];
+  function setDone(w,k,v){if(v)checks[ck(w,k)]=1;else delete checks[ck(w,k)];save();refreshProgress();refreshStrip();}
+
+  function paceText(r){return P().key.map(id=>{const i=P().metrics.findIndex(x=>x.id===id);const mt=P().metrics[i];return `${mt.short} ${m(r,i,'target')} ${mt.unit}`;}).join(' · ');}
+  function tagChips(r){return (r[4]?'<span class="chip c-test">TEST</span>':'')+(r[5]?'<span class="chip c-dl">DELOAD</span>':'');}
+  function actions(r){return r[6]?r[6].split(' | '):[];}
+
+  function renderWeekBody(r){
+    const w=r[1]; const acts=actions(r);
+    let h='';
+    h+=`<label class="cb"><input type="checkbox" data-w="${w}" data-k="wk" ${isDone(w,'wk')?'checked':''}> <span><b>Week done</b>${r[5]?' (deload: keep volume low)':''}</span></label>`;
+    acts.forEach((a,j)=>{h+=`<label class="cb"><input type="checkbox" data-w="${w}" data-k="a${j}" ${isDone(w,'a'+j)?'checked':''}> <span>${a.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span></label>`;});
+    h+=`<div class="scroll"><table><tr><th>Metric</th><th>Same-grade avg</th><th>Floor</th><th>25th</th><th>Target</th><th>75th</th><th>Stretch</th><th>Power-4</th>${r[4]?'<th>My result</th>':''}</tr>`;
+    P().metrics.forEach((mt,i)=>{
+      const key=`${state.pos}|${state.grade}|${w}|${mt.id}`; const val=results[key]||'';
+      h+=`<tr><td>${mt.label} (${mt.unit})</td><td>${m(r,i,'peer')}</td><td>${m(r,i,'floor')}</td><td>${m(r,i,'p25')}</td><td><b>${m(r,i,'target')}</b></td><td>${m(r,i,'p75')}</td><td>${m(r,i,'stretch')}</td><td>${m(r,i,'p4')}</td>`+
+        (r[4]?`<td><input type="text" inputmode="decimal" data-res="${key}" data-i="${i}" data-w="${w}" value="${val}" aria-label="My ${mt.label}"><div class="note" data-st="${key}"></div></td>`:'')+`</tr>`;
+    });
+    h+='</table></div>';
+    return h;
+  }
+
+  function renderThisWeek(){
+    const rows=rowsFor(); const w=sel||NOW; const r=rows.find(x=>x[1]===w)||rows[0];
+    const isNow=w===NOW;
+    const g=P().rows; const ph=PHKEY(r[3]);
+    $('thisWeek').innerHTML=`<h2>${isNow?'This week':'Week '+w}</h2>
+      <div class="big">Grade ${state.grade} · Week ${w} · ${dl(r[2])}</div>
+      <div style="margin:6px 0">${tagChips(r)}<span class="chip" style="color:var(--mute)">${r[3]}</span></div>
+      <p class="focus"><b>Focus:</b> ${D.phaseGuide[ph]}</p>
+      <div class="grid2"><div>${renderWeekBody(r)}</div></div>
+      <div class="note">${isNow?'':'<i>You are viewing another week. </i>'}Pace line: ${paceText(r)}</div>`;
+    wire($('thisWeek'));
+  }
+
+  function wire(root){
+    root.querySelectorAll('input[type=checkbox]').forEach(el=>el.addEventListener('change',()=>{setDone(+el.dataset.w,el.dataset.k,el.checked);syncChecks(+el.dataset.w,el.dataset.k,el.checked,el);}));
+    root.querySelectorAll('input[data-res]').forEach(el=>{
+      const upd=()=>{const i=+el.dataset.i,w=+el.dataset.w,r=rowsFor().find(x=>x[1]===w),mt=P().metrics[i];const out=document.querySelectorAll(`[data-st="${el.dataset.res}"]`);
+        const x=parseFloat(el.value);out.forEach(o=>{o.innerHTML=Number.isNaN(x)?'':`<span class="chip ${status(mt,x,r,i)[1]}">${status(mt,x,r,i)[0]}</span>`});};
+      el.addEventListener('input',()=>{const v=el.value.trim();if(v)results[el.dataset.res]=v;else delete results[el.dataset.res];save();upd();drawChart();
+        document.querySelectorAll(`input[data-res="${el.dataset.res}"]`).forEach(o=>{if(o!==el)o.value=el.value;});document.querySelectorAll(`[data-st="${el.dataset.res}"]`).forEach(o=>{});});
+      upd();
+    });
+  }
+  function syncChecks(w,k,v,src){document.querySelectorAll(`input[type=checkbox][data-w="${w}"][data-k="${k}"]`).forEach(o=>{if(o!==src)o.checked=v;});}
+
+  function renderPhases(){
+    const rows=rowsFor(); let h=''; let cur=null;
+    rows.forEach(r=>{
+      const p=PH(r[3]);
+      if(!cur||cur.name!==r[3]){cur={name:r[3],p};
+        const ws=rows.filter(x=>x[3]===r[3]); h+=(h?'</div>':'')+`<div class="phase ph${p}"><h3>${r[3].replace(/ \(.*/,'')} · weeks ${ws[0][1]}-${ws[ws.length-1][1]}</h3><p class="focus">${D.phaseGuide[PHKEY(r[3])]}</p>`;}
+      const open=r[1]===(sel||NOW)?' open':'';
+      h+=`<details class="week${r[1]===NOW?' now':''}" id="w${r[1]}"${open}><summary><span class="wk">Wk ${r[1]} · ${dl(r[2])}</span>${tagChips(r)}${r[6]?'<span class="note">'+actions(r).length+' milestone'+(actions(r).length>1?'s':'')+'</span>':''}<span class="pace">${paceText(r)}</span></summary><div class="body" data-lazy="${r[1]}"></div></details>`;
+    });
+    $('phases').innerHTML=h+'</div>';
+    document.querySelectorAll('#phases details.week').forEach(d=>{
+      const fill=()=>{const b=d.querySelector('.body');if(b.dataset.lazy&&!b.dataset.done){const r=rowsFor().find(x=>x[1]===+b.dataset.lazy);b.innerHTML=renderWeekBody(r);b.dataset.done=1;wire(b);}};
+      d.addEventListener('toggle',()=>{if(d.open)fill();}); if(d.open)fill();
+    });
+  }
+
+  function renderStrip(){
+    const rows=rowsFor();
+    $('strip').innerHTML=rows.map(r=>`<button type="button" class="ph${PH(r[3])}" data-w="${r[1]}" title="Week ${r[1]} · ${dl(r[2])}${r[6]?' · '+r[6].replace(/"/g,''):''}">${r[4]?'T':r[5]?'D':r[6]?'•':''}</button>`).join('');
+    $('strip').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{sel=+b.dataset.w;renderThisWeek();refreshStrip();const d=$('w'+sel);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});}}));
+    refreshStrip();
+  }
+  function refreshStrip(){
+    const rows=rowsFor();
+    $('strip').querySelectorAll('button').forEach(b=>{const w=+b.dataset.w;b.classList.toggle('now',w===NOW);b.classList.toggle('sel',w===(sel||NOW));b.classList.toggle('done',isDone(w,'wk'));});
+  }
+  function refreshProgress(){
+    const rows=rowsFor(); let weeks=0,acts=0,actsDone=0;
+    rows.forEach(r=>{if(isDone(r[1],'wk'))weeks++;actions(r).forEach((a,j)=>{acts++;if(isDone(r[1],'a'+j))actsDone++;});});
+    $('progLabel').textContent=`Grade ${state.grade}: ${weeks} of 52 weeks done · ${actsDone} of ${acts} milestones done`;
+    $('progBar').style.width=(weeks/52*100)+'%';
+  }
+
+  function renderScore(){
+    const rows=rowsFor().filter(r=>r[4]); let h='<div class="grid2">';
+    rows.forEach(r=>{
+      h+=`<div><b>Week ${r[1]} · ${dl(r[2])}</b><div class="scroll"><table><tr><th>Metric</th><th>Floor</th><th>Target</th><th>Stretch</th><th>Mine</th></tr>`;
+      P().metrics.forEach((mt,i)=>{const key=`${state.pos}|${state.grade}|${r[1]}|${mt.id}`;
+        h+=`<tr><td>${mt.short} (${mt.unit})</td><td>${m(r,i,'floor')}</td><td><b>${m(r,i,'target')}</b></td><td>${m(r,i,'stretch')}</td><td><input type="text" inputmode="decimal" data-res="${key}" data-i="${i}" data-w="${r[1]}" value="${results[key]||''}" aria-label="My ${mt.label} week ${r[1]}"><div class="note" data-st="${key}"></div></td></tr>`;});
+      h+='</table></div></div>';
+    });
+    $('scorecards').innerHTML=h+'</div><div class="note">Use laser timing, the same surface and shoes. Two results in a row below the floor: check health and sleep, then the position decision tree.</div>';
+    wire($('scorecards'));
+  }
+
+  function drawChart(){
+    const P0=P(), mi=Math.max(0,P0.metrics.findIndex(x=>x.id===$('metric').value)), mt=P0.metrics[mi];
+    const rows=P0.rows; const val=(r,c)=>parseFloat(m(r,mi,c));
+    const xs=rows.map((r,k)=>k), W=940,H=250,L=48,R=10,T=14,B=26;
+    let lo=Infinity,hi=-Infinity; rows.forEach(r=>{['floor','stretch','peer'].forEach(c=>{const v=val(r,c);lo=Math.min(lo,v);hi=Math.max(hi,v);});});
+    const pad=(hi-lo)*0.06;lo-=pad;hi+=pad;
+    const X=k=>L+(k/(rows.length-1))*(W-L-R), Y=v=>T+(1-(v-lo)/(hi-lo))*(H-T-B);
+    const band=(a,b)=>rows.map((r,k)=>`${X(k).toFixed(1)},${Y(val(r,a)).toFixed(1)}`).concat(rows.map((r,k)=>k).reverse().map(k=>`${X(k).toFixed(1)},${Y(val(rows[k],b)).toFixed(1)}`)).join(' ');
+    const line=c=>rows.map((r,k)=>`${k?'L':'M'}${X(k).toFixed(1)},${Y(val(r,c)).toFixed(1)}`).join('');
+    let s='';
+    for(let g=0;g<4;g++){const x0=X(g*52),x1=X(g*52+51);s+=`<rect x="${x0}" y="${T}" width="${x1-x0}" height="${H-T-B}" fill="${g%2?'transparent':'var(--soft)'}" opacity=".6"/><text x="${(x0+x1)/2}" y="${H-8}" text-anchor="middle">Grade ${9+g}</text>`;}
+    for(let t=0;t<=4;t++){const v=lo+(hi-lo)*t/4;s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(mt.unit==='s'?2:mt.unit==='yd'||mt.unit==='%'||mt.unit==='lb'||mt.unit==='reps'?0:1)}</text>`;}
+    s+=`<polygon points="${band('floor','stretch')}" fill="var(--accent)" opacity=".13"/><polygon points="${band('p25','p75')}" fill="var(--accent)" opacity=".22"/>`;
+    s+=`<path d="${line('peer')}" fill="none" stroke="var(--mute)" stroke-dasharray="4 3" stroke-width="1.5"/><path d="${line('target')}" fill="none" stroke="var(--accent)" stroke-width="2.2"/>`;
+    const gi=(state.grade-9)*52+(sel||NOW)-1; s+=`<line x1="${X(gi)}" x2="${X(gi)}" y1="${T}" y2="${H-B}" stroke="var(--ink)" stroke-dasharray="2 3"/>`;
+    rows.forEach((r,k)=>{if(!r[4])return;const key=`${state.pos}|${r[0]}|${r[1]}|${mt.id}`;const v=parseFloat(results[key]);if(!Number.isNaN(v))s+=`<circle cx="${X(k)}" cy="${Y(Math.max(lo,Math.min(hi,v)))}" r="5" fill="var(--good)" stroke="var(--card)" stroke-width="1.5"><title>${mt.label} ${v} (grade ${r[0]} week ${r[1]})</title></circle>`;});
+    $('chart').innerHTML=s; $('dirNote').textContent=mt.dir>0?'Higher is better':'Lower is better';
+  }
+
+  function renderAll(){
+    P().rows; renderThisWeek(); renderStrip(); renderPhases(); renderScore(); refreshProgress(); drawChart();
+    document.querySelectorAll('#grade button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.g===state.grade)));
+    $('todayNote').textContent=`Today is week ${NOW} of the school year (week 1 = first week of August). Pick the grade you are in now.`;
+  }
+  function fillMetric(){const sel_=$('metric');const cur=sel_.value;sel_.innerHTML=P().metrics.map(x=>`<option value="${x.id}">${x.label} (${x.unit})</option>`).join('');if(P().metrics.some(x=>x.id===cur))sel_.value=cur;else sel_.value=P().key[0];}
+
+  fetch('roadmap-data.json').then(r=>r.json()).then(d=>{
+    D=d; $('loading').classList.add('hide'); $('app').classList.remove('hide');
+    $('pos').innerHTML=Object.keys(D.pos).map(k=>`<option value="${k}">${k} · ${D.pos[k].name}</option>`).join(''); if(!D.pos[state.pos])state.pos='WR'; $('pos').value=state.pos;
+    $('grade').innerHTML=[9,10,11,12].map(g=>`<button type="button" data-g="${g}" aria-pressed="false">${g}</button>`).join('');
+    $('grade').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{state.grade=+b.dataset.g;sel=null;save();renderAll();}));
+    $('pos').addEventListener('change',()=>{state.pos=$('pos').value;sel=null;save();fillMetric();renderAll();});
+    $('metric').addEventListener('change',drawChart);
+    $('jump').addEventListener('click',()=>{sel=null;renderAll();const d=$('w'+NOW);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});}});
+    fillMetric(); renderAll();
+  }).catch(e=>{$('loading').textContent='Could not load roadmap data: '+e.message;});
+})();
+</script>
+</body>
+</html>
