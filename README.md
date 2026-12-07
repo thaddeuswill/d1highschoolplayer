@@ -24,11 +24,18 @@ A complete, position-by-position plan for taking a high school player to college
 | `05-recruiting-outreach.md` | Who to contact, when, what to say, probability model |
 | `06-decision-trees.md` | Troubleshooting trees for every major decision |
 | `07-tip-index.md` | Where each of the 150 tips lives in this playbook |
+| `08-probabilities.md` | Researched probability map with a confidence label on every number |
+| `09-requirements.md` | Every requirement: must-do (with deadlines), just-know, and don't-need; official 2026-27 calendars |
+| `10-calculator-and-honest-odds.md` | The calculator, week-by-week ranges, and why 75-95% comes from offers, not a plan |
+| `calculator/index.html` | **D1 probability calculator** (open in a browser; works offline) |
+| `weekly/` | Week-by-week metric ranges, 208 weeks per position (CSV) |
+| `tools/` | `funnel.py` (outreach calibrator), `gen_weekly.js`, `build_calculator.js`, `gate_table.js` |
 | `positions/` | QB, RB, WR, TE, OL, DL, LB, DB, K-P-LS |
 | `trackers/` | CSV templates: school targets, contact log, testing, academics |
 
 ## Honest framing
 
-- The odds are long. Roughly 7 in 100 high school football players play at any NCAA level, and fewer at the top tier (approximate, NCAA research; verify the current figure). The plan is built so every path (FBS, FCS, D2, D3, NAIA, JUCO, prep) is a good outcome, and it never stakes everything on one level.
+- The odds are long. NCAA research: **7.5%** of high school football players play at any NCAA level and **3.0%** at Division I (2022-23 data). See `08`. The plan is built so every path (FBS, FCS, D2, D3, NAIA, JUCO, prep) is a good outcome, and it never stakes everything on one level.
 - Benchmarks in the position files are **planning estimates**, not NCAA standards. Calibrate against the actual rosters of your target schools.
+- **No plan can honestly promise a 75-95% chance of D1** (see `10`). The calculator shows that range appears once written D1 offers exist.
 - No plan can guarantee an offer. This one maximizes the controllable inputs: measurables, tape, grades, and the right coaches seeing you at the right time.

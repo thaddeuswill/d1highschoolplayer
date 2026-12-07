@@ -2,10 +2,10 @@
 
 Covers tips 86-105. **Confirm every rule on ncaa.org / your Eligibility Center account** (see `00`).
 
-## What is established
+## What is established (confirmed in the NCAA 2026-27 guide; full list in `09-requirements.md`)
 
 - 16 NCAA core courses are required for D1 (English, math, science, social science, plus others). 
-- Core GPA matters: full-qualifier minimum is cited as 2.300 (verify current number).
+- Core GPA: **2.3 minimum for D1** (D2 2.2). Confirmed in the NCAA's 2026-27 guide.
 - ACT/SAT are **not** required for NCAA eligibility any more, but individual schools may still want them for admission or scholarships.
 - Not every class counts as a core course. **Only courses on your school's NCAA-approved list count.**
 
@@ -27,9 +27,9 @@ Check with the counselor each semester that every course appears on the school's
 | When | Do |
 |---|---|
 | Every semester | Print your core-course tracker, compare against NCAA list (tip 87) |
-| Freshman/Sophomore | Create Eligibility Center Certification account (90) |
-| By end of junior year | Finish 10 cores (be safe regardless of 10/7 wording). 7 of them in English/math/science (88) |
-| After junior year | Send official 6-semester transcript to NCAA; send scores only if schools ask (94) |
+| Before 9th grade / 10th grade | Register Profile Page before 9th; move to Academic and Athletics Certification in 10th if D1/D2 recruit you (90) |
+| Before the start of the 7th semester | **10 of 16 cores done, 7 in English/math/science** (confirmed rule; a needed course may be replaced or repeated for a higher grade before then) (88) |
+| End of 10th and 11th grade | **Counselor uploads** official transcript to your Eligibility Center account; no test scores needed for eligibility (94) |
 | Senior fall | Take any needed retake; FAFSA when it opens (104) |
 | Apr 1 of senior year | Request amateurism certification (98) |
 | After graduation | Final transcript with graduation date to NCAA |

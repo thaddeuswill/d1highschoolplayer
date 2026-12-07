@@ -1,1 +1,31 @@
-period,start,end,coach_contact_allowed,visits_allowed,source_url_verified
+subdivision,period,start,end,coach_in_person_contact,visits_allowed,source
+FBS,Dead,2026-08-01,2026-08-31,No,No (quiet 48h around home games in Aug and Sep 1-2),NCAA 2026-27 FBS calendar (updated 2026-11-05)
+FBS,Evaluation,2026-09-01,2026-11-29,No (watch only; 33 evaluation days/school),Yes,NCAA 2026-27 FBS calendar
+FBS,Dead,2026-11-30,2026-12-31,No,No,NCAA 2026-27 FBS calendar
+FBS,Quiet,2027-01-01,2027-01-13,On campus only,Yes,NCAA 2026-27 FBS calendar
+FBS,Contact,2027-01-14,2027-01-31,Yes,Yes,NCAA 2026-27 FBS calendar
+FBS,Dead,2027-02-01,2027-02-28,No,No,NCAA 2026-27 FBS calendar
+FBS,Quiet,2027-03-01,2027-03-28,On campus only,Yes,NCAA 2026-27 FBS calendar
+FBS,Contact,2027-03-29,2027-05-23,Yes,Yes,NCAA 2026-27 FBS calendar
+FBS,Dead,2027-05-24,2027-06-02,No,No,NCAA 2026-27 FBS calendar
+FBS,Quiet,2027-06-03,2027-06-27,On campus only,Yes,NCAA 2026-27 FBS calendar
+FBS,Dead,2027-06-28,2027-08-31,No,No,NCAA 2026-27 FBS calendar
+FBS,Evaluation,2027-09-01,2027-11-28,No (watch only),Yes,NCAA 2026-27 FBS calendar
+FBS,Dead,2027-11-29,2027-12-31,No,No,NCAA 2026-27 FBS calendar
+FCS,Dead,2026-08-01,2026-08-31,No,No (quiet 48h around home games),NCAA 2026-27 FCS calendar
+FCS,Evaluation,2026-09-01,2026-11-29,No (watch only),Yes,NCAA 2026-27 FCS calendar
+FCS,Dead,2026-11-30,2026-12-03,No,No,NCAA 2026-27 FCS calendar
+FCS,Contact,2026-12-04,2026-12-18,Yes,Yes,NCAA 2026-27 FCS calendar
+FCS,Quiet,2026-12-18,2026-12-20,On campus only,Yes,NCAA 2026-27 FCS calendar (Dec 18 printed in both periods)
+FCS,Dead,2026-12-21,2026-12-31,No,No,NCAA 2026-27 FCS calendar
+FCS,Quiet,2027-01-01,2027-01-13,On campus only,Yes,NCAA 2026-27 FCS calendar
+FCS,Contact,2027-01-14,2027-01-31,Yes,Yes,NCAA 2026-27 FCS calendar
+FCS,Dead,2027-02-01,2027-02-28,No,No,NCAA 2026-27 FCS calendar
+FCS,Quiet,2027-03-01,2027-03-28,On campus only,Yes,NCAA 2026-27 FCS calendar
+FCS,Contact,2027-03-29,2027-05-23,Yes,Yes,NCAA 2026-27 FCS calendar
+FCS,Dead,2027-05-24,2027-06-02,No,No,NCAA 2026-27 FCS calendar
+FCS,Quiet,2027-06-03,2027-07-31,On campus only,Yes,NCAA 2026-27 FCS calendar
+FCS,Dead,2027-08-01,2027-08-22,No,No,NCAA 2026-27 FCS calendar
+FCS,Contact,2027-08-23,2027-11-28,Yes,Yes,NCAA 2026-27 FCS calendar
+FCS,Dead,2027-11-29,2027-12-02,No,No,NCAA 2026-27 FCS calendar
+FCS,Contact,2027-12-03,2027-12-16,Yes,Yes,NCAA 2026-27 FCS calendar

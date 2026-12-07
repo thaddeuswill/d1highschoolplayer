@@ -33,7 +33,8 @@ Where each of the 150 tips is used. "Pos" = position files in `positions/`.
 
 ## Tips adjusted by research (see `00-verify-first.md`)
 
-- **92-94** (ACT/SAT): not required by the NCAA for eligibility; plan per school.
-- **88** (10/7 timing): wording conflicts across sources; finish 10 cores by end of junior year.
-- **121** (June 15): confirm football-specific contact rules with the current NCAA calendar.
+- **92-94** (ACT/SAT): not required by the NCAA for eligibility (confirmed); plan per school. Counselors upload transcripts.
+- **88** (10/7): confirmed: before the start of the 7th semester.
+- **90**: register earlier: Profile Page before 9th, certification account in 10th.
+- **121** (June 15): call/text date per secondary sources; calendar periods in `09` control in-person contact.
 - **132-133** (portal, PWO): roster limit 105 model makes walk-on spots scarcer.

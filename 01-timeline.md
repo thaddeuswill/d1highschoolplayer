@@ -34,7 +34,7 @@ Season anchors (typical US calendar; adjust to your state):
 |---|---|---|
 | Aug-Nov | Varsity/JV play; retire freshman tape when varsity exists | 85, 31 |
 | Winter | **Baseline testing** (laser 10/20/40, vert, broad, 5-10-5, L-drill). Record. | 2, 12, 7 |
-| Spring | Create Eligibility Center account (Certification) | 90 |
+| Fall/Spring | Move Eligibility Center account to **Academic and Athletics Certification** (fee/waiver). Register a Profile Page before 9th grade if not done. Counselor uploads transcript in June. | 90, 94 |
 | Spring | Build target list of 40-60; pick 15 "reach," 20 "target," 15-25 "foundation" | 106 |
 | May-Jun | First outreach emails (short, personalized) with 1-minute teaser and Hudl link | 108, 109, 74 |
 | Summer | One camp at a target-school campus; one position-specialist camp | 114, 116 |
@@ -48,7 +48,7 @@ Season anchors (typical US calendar; adjust to your state):
 | Dec-Jan | Send full-season tape to full list; follow-up every 4-6 weeks | 125 |
 | Jan-Mar | Test again (laser numbers should rise); junior days; unofficial visits | 124 |
 | Spring | Spring evaluation period: coaches visit schools. Make sure your head coach has your one-page sheet | 113 |
-| Apr-May | Send transcript to NCAA once 6 semesters are done; decide on ACT/SAT only if schools need it | 94 |
+| Jun | Counselor uploads 6-semester transcript; test only if target schools need scores for admission | 94 |
 | Jun-Jul | Prime camp window; 3-5 camps max; follow up within 24 h | 114-120 |
 | **Goal** | First offers or "committable" signals; list narrowed to 15-20 | 131 |
 

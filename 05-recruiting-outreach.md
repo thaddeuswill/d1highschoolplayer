@@ -1,6 +1,6 @@
 # 05 · Recruiting: Who, When, What, and the Odds
 
-Covers tips 106-135. Probabilities here are **planning priors, not measured data**. Replace them with your own numbers after about 30 sends.
+Covers tips 106-135. Researched base rates are in `08-probabilities.md`; contact rules and the official 2026-27 calendar are in `09-requirements.md`. The reply/offer rates below are **planning priors, not measured data**. Run `python3 tools/funnel.py` after about 30 sends to replace them with your own numbers.
 
 ## 1. Build the list (106)
 
@@ -28,7 +28,7 @@ Find them on each school's football staff page and on their X accounts.
 
 ## 3. When (and the probability model)
 
-Contact timing priors by season (adjust to the NCAA calendar you verified in `00`):
+Contact timing follows the official calendar (`09` B1). Best in-person windows: Jan 14-31 and Mar 29-May 23 (coaches can come to you), Jun 3-27 (you on their campus), fall evaluation (they watch games). Always include your **NCAA ID** in emails.
 
 | Window | Coach availability | Best use |
 |---|---|---|
@@ -137,7 +137,7 @@ Reality of the portal era: roster spots are tighter; programs sign transfers ove
 
 ## 11. Communication rules
 
-- Know the NCAA contact periods (in `00`). A coach may not be able to reply by phone in certain periods; this is not rejection.
+- Know the NCAA contact periods (`09` B1). The NCAA's own guide warns D1 coaches may not be permitted to write back depending on sport and grade; silence is not rejection.
 - Voicemail: clear, professional, empty (122).
 - Never ignore a call; call back within an hour.
 - Do not post "committed" before you sign and the school confirms.

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D1 Football Probability Calculator</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--mute:#5b6572;--line:#dfe3e8;--accent:#0b5fff;--good:#0a7d3c;--warn:#a15c00;--bad:#b3261e;--zone:#e8f3ec}
+  @media (prefers-color-scheme:dark){:root{--bg:#10141a;--card:#181e27;--ink:#eef1f5;--mute:#a2adbb;--line:#2a3340;--accent:#6ea0ff;--good:#5bd38b;--warn:#f0b35a;--bad:#ff8a80;--zone:#16301f}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  main{max-width:1040px;margin:0 auto;padding:20px 16px 56px}
+  h1{font-size:22px;margin:0 0 4px} h2{font-size:15px;margin:0 0 10px;letter-spacing:.02em;text-transform:uppercase;color:var(--mute)}
+  .sub{color:var(--mute);margin:0 0 16px}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  label{display:block;font-size:13px;color:var(--mute);margin:10px 0 3px}
+  input,select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .metric{display:grid;grid-template-columns:1fr 110px;gap:10px;align-items:end}
+  .note{font-size:13px;color:var(--mute)} .box{border-left:4px solid var(--warn);background:var(--card);padding:10px 14px;border-radius:0 8px 8px 0;margin:0 0 16px;font-size:14px;border:1px solid var(--line);border-left-width:4px}
+  .big{font-size:44px;font-weight:700;line-height:1;margin:4px 0}
+  .bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;position:relative;margin:4px 0 2px}
+  .bar>span{display:block;height:100%;background:var(--accent)}
+  .zone{position:absolute;top:0;bottom:0;left:75%;width:20%;background:rgba(10,125,60,.28);pointer-events:none}
+  .lvl{display:grid;grid-template-columns:150px 1fr 56px;gap:10px;align-items:center;margin:8px 0}
+  .lvl b{font-variant-numeric:tabular-nums;text-align:right}
+  table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums} th,td{text-align:right;padding:6px 6px;border-bottom:1px solid var(--line)} th:first-child,td:first-child{text-align:left} th{color:var(--mute);font-weight:600}
+  .chip{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;border:1px solid currentColor}
+  .c-bad{color:var(--bad)} .c-warn{color:var(--warn)} .c-good{color:var(--good)} .c-top{color:var(--accent)}
+  button{padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer} button:hover{border-color:var(--accent)}
+  ul{margin:6px 0 0;padding-left:18px} li{margin:3px 0}
+  .scroll{overflow-x:auto}
+  .status{font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <h1>D1 Football Probability Calculator</h1>
+  <p class="sub">Enter your numbers. You get a structured estimate of your chance of reaching each level, how your metrics compare with this week's range, and what would move the number most.</p>
+  <div class="box"><b>Read this first.</b> The NCAA's own data puts the starting point at <b>3.0%</b> of high school players reaching Division I (7.5% any NCAA level). This calculator starts from those base rates and adjusts for your metrics, grades, exposure and offers. Position averages, selection weights and offer multipliers are <b>model assumptions, not measured data</b>. A result is an estimate, not a prediction. The 75–95% zone only shows up once there are written D1 offers behind the numbers.</div>
+
+  <div class="grid">
+    <section class="card">
+      <h2>1 · Athlete</h2>
+      <div class="row2">
+        <div><label for="pos">Position</label><select id="pos"></select></div>
+        <div><label for="grade">Grade (current)</label><select id="grade"><option>9</option><option>10</option><option selected>11</option><option>12</option></select></div>
+      </div>
+      <label for="week">Week of school year (1 = first week of August)</label>
+      <input id="week" type="number" min="1" max="52" value="19">
+      <div class="note" id="weekNote"></div>
+      <h2 style="margin-top:16px">2 · Your metrics</h2>
+      <div id="metrics"></div>
+      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+        <button id="fillAvg" type="button">Fill with age-peer averages</button>
+        <button id="fillD1" type="button">Fill with a typical D1 profile</button>
+      </div>
+      <div class="note" style="margin-top:6px">Use laser/verified numbers. Leave a field blank if you don't have it; the model then ignores that metric.</div>
+    </section>
+
+    <section class="card">
+      <h2>3 · Academics, film, exposure</h2>
+      <div id="factors"></div>
+      <h2 style="margin-top:16px">4 · Written offers in hand</h2>
+      <div class="row2">
+        <div><label for="o_p4">Power-4 scholarship</label><input id="o_p4" type="number" min="0" value="0"></div>
+        <div><label for="o_g5">Group-of-5 (FBS)</label><input id="o_g5" type="number" min="0" value="0"></div>
+        <div><label for="o_fcs">FCS scholarship</label><input id="o_fcs" type="number" min="0" value="0"></div>
+        <div><label for="o_other">D2 / D3 / NAIA</label><input id="o_other" type="number" min="0" value="0"></div>
+      </div>
+      <div class="note">Count only offers a coach has confirmed. Preferred walk-on invitations are not scholarship offers. Ask what is committable (06 · T3).</div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:14px">
+    <h2>Your estimate</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
+      <div>
+        <div class="note">Chance of reaching Division I (FBS or FCS)</div>
+        <div class="big" id="d1big">–</div>
+        <div class="status" id="d1band"></div>
+        <div class="note" id="d1note"></div>
+      </div>
+      <div>
+        <div class="lvl"><span id="l_ncaa_t"></span><div class="bar"><span id="l_ncaa" style="width:0"></span><i class="zone"></i></div><b id="l_ncaa_v"></b></div>
+        <div class="lvl"><span id="l_d1_t"></span><div class="bar"><span id="l_d1" style="width:0"></span><i class="zone"></i></div><b id="l_d1_v"></b></div>
+        <div class="lvl"><span id="l_fbs_t"></span><div class="bar"><span id="l_fbs" style="width:0"></span><i class="zone"></i></div><b id="l_fbs_v"></b></div>
+        <div class="lvl"><span id="l_p4_t"></span><div class="bar"><span id="l_p4" style="width:0"></span><i class="zone"></i></div><b id="l_p4_v"></b></div>
+        <div class="note">Green band = 75–95% zone.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid" style="margin-top:14px">
+    <section class="card">
+      <h2>What offers do to the number</h2>
+      <div id="offerLadder"></div>
+      <div class="note" style="margin-top:6px">Same metrics and grades, with added written D1 offers (FCS-level). This is why the plan's job in junior year is converting numbers into offers.</div>
+    </section>
+    <section class="card">
+      <h2>Biggest levers (change in D1 chance)</h2>
+      <div id="levers"></div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:14px">
+    <h2>Your metrics vs this week's range (athletes who go on to sign D1)</h2>
+    <div class="scroll"><table id="rangeTable"></table></div>
+    <div class="note" style="margin-top:6px">Floor = slowest/lightest 10% of eventual D1 signees at this grade and week. Target = median. Stretch = best 10%. Ranges are model estimates; full weekly tables are in <code>weekly/</code>.</div>
+  </section>
+</main>
+
+<script>
+/*MODEL*/
+</script>
+<script>
+(function(){
+  const M = window.D1Model;
+  const $ = (id) => document.getElementById(id);
+  const pct = (p) => p < 0.001 ? '<0.1%' : p < 0.1 ? (p*100).toFixed(1)+'%' : Math.round(p*100)+'%';
+
+  // position select
+  Object.keys(M.POSITIONS).forEach((k)=>{ const o=document.createElement('option'); o.value=k; o.textContent=k+' · '+M.POSITIONS[k].name; $('pos').appendChild(o); });
+  $('pos').value='WR';
+
+  // factor selects
+  const FACT = [['gpa','Core GPA (NCAA-approved courses only)',2],['cores','NCAA core courses / 10-7 progress',1],['honors','Recognition / production',0],['verified','How were your numbers measured?',0],['camps','Camps attended with D1 staff coaching',0],['outreach','Personalized outreach to schools',1],['injury','Health',0]];
+  FACT.forEach(([k,label,def])=>{
+    const w=document.createElement('div'); const l=document.createElement('label'); l.textContent=label; l.htmlFor='f_'+k;
+    const s=document.createElement('select'); s.id='f_'+k;
+    M.FACTORS[k].forEach((f,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=f[0]; s.appendChild(o); });
+    s.value=def; w.appendChild(l); w.appendChild(s); $('factors').appendChild(w); s.addEventListener('change',render);
+  });
+
+  function currentWeek(){
+    const now=new Date(); const y=now.getMonth()>=7?now.getFullYear():now.getFullYear()-1;
+    const start=new Date(y,7,1); return Math.max(1,Math.min(52,Math.floor((now-start)/(7*864e5))+1));
+  }
+  $('week').value=currentWeek();
+
+  function buildMetrics(){
+    const box=$('metrics'); box.innerHTML='';
+    M.POSITIONS[$('pos').value].metrics.forEach((mt)=>{
+      const d=document.createElement('div'); d.className='metric';
+      const l=document.createElement('div'); const lab=document.createElement('label'); lab.htmlFor='m_'+mt.id; lab.textContent=mt.label+' ('+mt.unit+')'; lab.style.margin='10px 0 3px';
+      l.appendChild(lab); const hint=document.createElement('div'); hint.className='note'; hint.id='h_'+mt.id; l.appendChild(hint);
+      const i=document.createElement('input'); i.type='number'; i.id='m_'+mt.id; i.step=mt.step; i.inputMode='decimal'; i.addEventListener('input',render);
+      d.appendChild(l); d.appendChild(i); box.appendChild(d);
+    });
+  }
+  function fill(kind){
+    const pos=$('pos').value, g=+$('grade').value, w=+$('week').value;
+    M.POSITIONS[pos].metrics.forEach((mt)=>{
+      let v;
+      if(kind==='avg') v=M.popMean(mt,g,w);
+      else v=M.prospectRange(mt,g,w,'d1').target;
+      const dp=mt.step<0.02?2:mt.step<0.2?2:mt.step<0.9?1:0; $('m_'+mt.id).value=v.toFixed(dp);
+    });
+    render();
+  }
+
+  function inputs(){
+    const pos=$('pos').value, values={};
+    M.POSITIONS[pos].metrics.forEach((mt)=>{ const raw=$('m_'+mt.id).value; values[mt.id]=raw===''?NaN:parseFloat(raw); });
+    const n=(id)=>Math.max(0,parseInt($(id).value||'0',10)||0);
+    return { position:pos, grade:+$('grade').value, week:Math.max(1,Math.min(52,+$('week').value||1)), values,
+      gpaIdx:+$('f_gpa').value, coresIdx:+$('f_cores').value, honorsIdx:+$('f_honors').value, verifiedIdx:+$('f_verified').value,
+      campsIdx:+$('f_camps').value, outreachIdx:+$('f_outreach').value, injuryIdx:+$('f_injury').value,
+      offers:{p4:n('o_p4'),g5:n('o_g5'),fcs:n('o_fcs'),other:n('o_other')} };
+  }
+
+  function band(p){
+    if(p>=0.95) return ['95%+ : near-certain if the offers hold and you qualify','c-top'];
+    if(p>=0.75) return ['In the 75–95% zone','c-good'];
+    if(p>=0.40) return ['Realistic shot: convert it to a written offer','c-warn'];
+    if(p>=0.10) return ['Possible: needs more offers or stronger numbers','c-warn'];
+    return ['Long odds right now: widen to FCS / D2 / D3 and build','c-bad'];
+  }
+  function status(mt,x,r){
+    if(Number.isNaN(x)) return ['–',''];
+    const better=(a,b)=>mt.dir>0? a>=b : a<=b;
+    if(better(x,r.stretch)) return ['Ahead','c-top'];
+    if(better(x,r.target)) return ['At / above target','c-good'];
+    if(better(x,r.p25)) return ['On track','c-good'];
+    if(better(x,r.floor)) return ['Below target','c-warn'];
+    return ['Below floor','c-bad'];
+  }
+  const fmt=(mt,v)=>{ v=Math.max(0,v); if(mt.unit==='%') v=Math.min(100,v); const dp=mt.step<0.2?2:mt.step<0.9?1:0; return v.toFixed(dp); };
+
+  function render(){
+    const inp=inputs(); const pos=M.POSITIONS[inp.position];
+    $('weekNote').textContent='Grade '+inp.grade+', week '+inp.week+' · '+M.phaseOf(inp.week);
+    const res=M.probabilities(inp);
+    ['ncaa','d1','fbs','p4'].forEach((L)=>{
+      $('l_'+L+'_t').textContent=M.LEVELS[L].label; $('l_'+L).style.width=(res.p[L]*100).toFixed(1)+'%'; $('l_'+L+'_v').textContent=pct(res.p[L]);
+    });
+    $('d1big').textContent=pct(res.p.d1);
+    const [txt,cls]=band(res.p.d1); const b=$('d1band'); b.textContent=txt; b.className='status '+cls;
+    const anyMetric=pos.metrics.some((m)=>!Number.isNaN(inp.values[m.id]));
+    $('d1note').textContent=(anyMetric?'':'Enter at least one metric. ')+'Base rate for any HS player: 3.0% (NCAA). Grade '+inp.grade+' metrics count at '+Math.round(M.RELIABILITY[inp.grade]*100)+'% weight (younger = less predictive).';
+
+    // offer ladder
+    const ladder=[0,1,2,3].map((n)=>{ const t=JSON.parse(JSON.stringify(inp)); t.offers={p4:inp.offers.p4,g5:inp.offers.g5,fcs:inp.offers.fcs+n,other:inp.offers.other}; return [n,M.probabilities(t).p.d1]; });
+    $('offerLadder').innerHTML=ladder.map(([n,p])=>'<div class="lvl" style="grid-template-columns:190px 1fr 56px"><span>'+(n===0?'As entered':'+'+n+' FCS offer'+(n>1?'s':''))+'</span><div class="bar"><span style="width:'+(p*100).toFixed(1)+'%"></span><i class="zone"></i></div><b>'+pct(p)+'</b></div>').join('');
+
+    // levers
+    const lv=M.levers(inp).slice(0,7);
+    $('levers').innerHTML='<ul>'+lv.map((l)=>'<li>'+l.label+' → <b>'+(l.gain>=0?'+':'')+(l.gain*100).toFixed(1)+' pts</b></li>').join('')+'</ul>';
+
+    // range table
+    let h='<tr><th>Metric</th><th>You</th><th>Age-peer avg</th><th>D1 floor</th><th>D1 target</th><th>D1 stretch</th><th>Power-4 target</th><th>Status</th></tr>';
+    pos.metrics.forEach((mt)=>{
+      const r=M.prospectRange(mt,inp.grade,inp.week,'d1'), p4=M.prospectRange(mt,inp.grade,inp.week,'p4');
+      const x=inp.values[mt.id]; const [s,c]=status(mt,x,r);
+      h+='<tr><td>'+mt.label+' ('+mt.unit+')</td><td>'+(Number.isNaN(x)?'–':fmt(mt,x))+'</td><td>'+fmt(mt,r.pop)+'</td><td>'+fmt(mt,r.floor)+'</td><td><b>'+fmt(mt,r.target)+'</b></td><td>'+fmt(mt,r.stretch)+'</td><td>'+fmt(mt,p4.target)+'</td><td><span class="chip '+c+'">'+s+'</span></td></tr>';
+      const hint=$('h_'+mt.id); if(hint) hint.textContent='D1 target this week: '+fmt(mt,r.target);
+    });
+    $('rangeTable').innerHTML=h;
+  }
+
+  $('pos').addEventListener('change',()=>{buildMetrics();render();});
+  $('grade').addEventListener('change',render); $('week').addEventListener('input',render);
+  ['o_p4','o_g5','o_fcs','o_other'].forEach((id)=>$(id).addEventListener('input',render));
+  $('fillAvg').addEventListener('click',()=>fill('avg')); $('fillD1').addEventListener('click',()=>fill('d1'));
+  buildMetrics(); fill('avg');
+})();
+</script>
+</body>
+</html>
