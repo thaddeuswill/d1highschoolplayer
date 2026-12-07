@@ -32,6 +32,7 @@ A complete, position-by-position plan for taking a high school player to college
 | `13-coaches-guide.md` | Coaches: coverage map for items 1-15, load management, film audit, vouching, tier placement, core-course audit, outreach template, staff time-saver |
 | `14-players-guide.md` | Players: items 16-30, laser vs hand timing, tape, camp day, self-film grading, supplements, profile, visit questions |
 | `15-parents-guide.md` | Parents: items 31-40, roles, budget, aid, offer types, home habits, eligibility checklist, red flags |
+| `16-position-fit-and-moves.md` | Where to start and when to change positions, using height, wingspan and athletic metrics (`node tools/posfit.js`) |
 | `calculator/index.html` | **D1 probability calculator** (open in a browser; works offline) |
 | `ROADMAP.md` + `roadmap/<POS>.md` | **Start here for execution:** week-by-week checklists, test-week scorecards and pace targets for all 11 positions |
 | `site/` | The roadmap as an interactive web page (`index.html` + `roadmap-data.json`; rebuild data with `node tools/build_site_data.js`) |

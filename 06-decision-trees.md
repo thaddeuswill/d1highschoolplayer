@@ -167,7 +167,7 @@ flowchart TD
   C --> G[Second position as backup skill]
 ```
 
-Common moves: WR to DB or TE, RB to LB or DB, QB to WR or DB, TE to OL or DL, LB to DL or safety, safety to LB. Film in both; tell coaches both positions on the title card.
+Use `16-position-fit-and-moves.md` and `node tools/posfit.js` to compare positions on your numbers. Common moves: WR to DB or TE, RB to LB or DB, QB to WR or DB, TE to OL or DL, LB to DL or safety, safety to LB. Film in both; tell coaches both positions on the title card.
 
 ## T11 · Transfer HS, prep, JUCO, gap
 
