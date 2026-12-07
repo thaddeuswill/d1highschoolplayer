@@ -12,6 +12,7 @@ const ST = require('./stats.js');
 const RC = require('./recruit.js');
 const DY = require('./daily.js');
 const TR = require('./skilltrain.js');
+const XW = require('./extrawork.js');
 const root = path.join(__dirname, '..');
 fs.mkdirSync(path.join(root, 'roadmap'), { recursive: true });
 
@@ -74,6 +75,8 @@ POS.forEach((pos) => {
         acad(+g(r, 'grade'), +g(r, 'week')).forEach((t) => { md += `  - *Grades & tutor:* ${t}\n`; });
         fuel(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload'), g(r, 'weight_d1_target_p50') || '').forEach((t) => { md += `  - *Trainer & food:* ${t}\n`; });
         mind(+g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Sleep & mind:* ${t}\n`; });
+        XW.extra(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Extra work:* ${t}\n`; });
+        XW.lower(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Lower week:* ${t}\n`; });
         TR.train(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Skill training:* ${t}\n`; });
         ST.statLines(pos, +g(r, 'grade'), +g(r, 'week')).forEach((t) => { md += `  - *Stats & pace:* ${t}\n`; });
         DY.daily(+g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Day by day:* ${t}\n`; });

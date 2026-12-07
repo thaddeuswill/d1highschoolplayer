@@ -125,3 +125,10 @@ Cadences (reset after a loss, rest-day timing, follow-up timing) are plan rules 
 ## Position-specific phase lifting (built into every phase)
 
 The "Focus" line for each training block now differs by position (source: `tools/phaseguide.js`). Rep ranges per block stay as above (in-season 2-4, base 8-12, build 4-6, peak 2-5), but pressing for QB, K, P, LS and the skill positions stays at moderate reps and never to failure, throwers and kickers lead with legs and hips, and bench is a scheduled sub-max lift only for OL and DL. These are plan rules (assumption D): the trainer and school coach set the final schedule.
+
+## Extra work and lower week (two new columns in every weekly row)
+
+`weekly/<POS>.csv` and every weekly line now carry **`extra_work`** and **`lower_week`** (source: `tools/extrawork.js`; plan rules, assumption D).
+
+- **Extra work** is optional and gated: only when sleep is on target, there is no pain or lingering soreness, and every class is at or above 3.0. One 20-30 minute block, never on a heavy-lift or game day, never a third private session on top of team practice (24), and none in test, deload or exam weeks. Options rotate: extra skill reps for the position, an athletic add-on for the phase, and an off-field add-on (study ahead, recruiting research or a film clip).
+- **Lower week** is the same week at reduced volume for illness, pain that changes how you move or lasts over 48 hours, two nights of poor sleep, exam week, family travel or a red grade. It keeps sleep, the study block and tutor, mobility, one 10-minute skill session, the Sunday check and replies to coaches, and cuts lifts to about two-thirds with no extra work and no new first emails. Tests are moved, not done sick; camps are skipped or rescheduled rather than attended hurt; the return needs 24-48 hours symptom-free, and two lower weeks in a row means seeing the trainer.

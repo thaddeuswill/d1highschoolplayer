@@ -4,6 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const M = require('../calculator/model.js');
+const XW = require('./extrawork.js');
 
 const outDir = path.join(__dirname, '..', 'weekly');
 fs.mkdirSync(outDir, { recursive: true });
@@ -52,6 +53,7 @@ Object.keys(M.POSITIONS).forEach((pos) => {
   P.metrics.forEach((mt) => {
     ['age_peer_avg', 'd1_floor_p10', 'd1_p25', 'd1_target_p50', 'd1_p75', 'd1_stretch_p90', 'p4_target'].forEach((c) => cols.push(mt.id + '_' + c));
   });
+  cols.push('extra_work', 'lower_week');
   const rows = [cols.join(',')];
   for (let grade = 9; grade <= 12; grade++) {
     for (let week = 1; week <= 52; week++) {
@@ -61,6 +63,7 @@ Object.keys(M.POSITIONS).forEach((pos) => {
         const p4 = M.prospectRange(mt, grade, week, 'p4');
         [d1.pop, d1.floor, d1.p25, d1.target, d1.p75, d1.stretch, p4.target].forEach((v) => { const t = fmt(mt, v); r.push(t.includes('"') ? '"' + t.replace(/"/g, '""') + '"' : t); });
       });
+      { const ph = M.phaseOf(week), te = TEST_WEEKS.has(week), dl = DELOAD(week) && !te; const q = (a) => '"' + a.join(' | ').replace(/"/g, '""') + '"'; r.push(q(XW.extra(pos, grade, week, ph, te, dl)), q(XW.lower(pos, grade, week, ph, te, dl))); }
       rows.push(r.join(','));
     }
   }
@@ -83,6 +86,7 @@ md += '- **`age_peer_avg`:** average for same-grade varsity players at that posi
 md += '- **D1 range:** the central 80% of athletes who go on to sign D1 (FBS or FCS) at that exact week. `floor_p10` is the WORSE end (slowest 40, lightest weight, etc.); `stretch_p90` is the better end. Falling below the floor for 2 consecutive tests means: re-read `06` T4 and the calculator levers.\n';
 md += '- **`p4_target`:** the median for athletes who go on to a Power-4 program.\n';
 md += '- **Height** is written in feet and inches (6\'1.5", quoted in the CSV); the model stores it in inches.\n';
+md += '- **`extra_work`:** an optional add-on for a fully recovered player (gated on sleep, soreness and grades; none in test, deload or exam weeks). **`lower_week`:** the reduced version of the same week for illness, pain, poor sleep, exams, travel or a red grade: it keeps sleep, study, mobility, one skill session and the weekly check and cuts volume. Both are plan rules, items separated by `|`.\n';
 md += '- **`test_week`:** run the full battery (laser 40, vertical, agility, height, weight, position test) in these weeks. **`deload`:** reduced-volume week.\n';
 md += '- Ranges are WIDER in 9th/10th grade (late bloomers) and narrow by senior year.\n\n';
 Object.keys(summary).forEach((pos) => {

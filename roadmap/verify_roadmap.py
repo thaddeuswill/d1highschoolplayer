@@ -12,6 +12,14 @@ Exit code 1 on any failure.
 import csv, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SITE = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'site', 'roadmap-data.json')))
+if SITE.get('enc'):
+    _S = SITE['S']
+    for _p in SITE['pos'].values():
+        for _r in _p['rows']:
+            for _n in range(1, 5): _r[-_n] = [_S[i] for i in _r[-_n]]
+        for _m in ('stat', 'recruit', 'train', 'extra', 'lower'):
+            for _k in _p[_m]: _p[_m][_k] = [_S[i] for i in _p[_m][_k]]
+    for _k in SITE['days']: SITE['days'][_k] = [_S[i] for i in SITE['days'][_k]]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 fails = []
@@ -73,6 +81,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         RCS = {}
         DDS = {}
         TTS = {}
+        XWS = {}
+        LWS = {}
         items = {}  # week -> list of following sub-lines text
         lines = check.split('\n')
         for idx, line in enumerate(lines):
@@ -129,6 +139,13 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
                 if lines[k8].startswith('  - *Skill training:* '): tts.append(lines[k8][len('  - *Skill training:* '):])
                 k8 += 1
             TTS[(grade, a)] = tts
+            xws, lws = [], []
+            k9 = idx + 1
+            while k9 < len(lines) and lines[k9].startswith('  - '):
+                if lines[k9].startswith('  - *Extra work:* '): xws.append(lines[k9][len('  - *Extra work:* '):])
+                if lines[k9].startswith('  - *Lower week:* '): lws.append(lines[k9][len('  - *Lower week:* '):])
+                k9 += 1
+            XWS[(grade, a)] = xws; LWS[(grade, a)] = lws
             ACS[(grade, a)] = acs
             items[a] = (line, subs, b, looks)
         if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
@@ -157,6 +174,10 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             if RCS.get((grade, w)) != SITE['pos'][pos]['recruit'][f'{grade}|{w}'] or len(RCS.get((grade, w), [])) < 3: fail(f'{pos} g{grade} wk{w}: contacts-and-film bullets differ from site data')
             if DDS.get((grade, w)) != SITE['days'][f'{grade}|{w}'] or len(DDS.get((grade, w), [])) < 8: fail(f'{pos} g{grade} wk{w}: day-by-day bullets differ from site data')
             if TTS.get((grade, w)) != SITE['pos'][pos]['train'][f'{grade}|{w}'] or len(TTS.get((grade, w), [])) < 2: fail(f'{pos} g{grade} wk{w}: skill-training bullets differ from site data')
+            crow = [c for c in grows if int(c['week']) == w][0]
+            if ' | '.join(XWS.get((grade, w), [])) != crow['extra_work'] or not crow['extra_work']: fail(f'{pos} g{grade} wk{w}: extra-work bullets differ from csv')
+            if ' | '.join(LWS.get((grade, w), [])) != crow['lower_week'] or not crow['lower_week']: fail(f'{pos} g{grade} wk{w}: lower-week bullets differ from csv')
+            if XWS.get((grade, w)) != SITE['pos'][pos]['extra'][f'{grade}|{w}'] or LWS.get((grade, w)) != SITE['pos'][pos]['lower'][f'{grade}|{w}']: fail(f'{pos} g{grade} wk{w}: extra/lower differ from site data')
             if items[w][3] != x[-1] or not x[-1]: fail(f'{pos} g{grade} wk{w}: look-for bullets differ from site data')
         # 5. scorecard
         for r in [x for x in grows if x['test_week']]:

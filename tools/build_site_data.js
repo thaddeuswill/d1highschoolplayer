@@ -12,6 +12,7 @@ const ST = require('./stats.js');
 const RC = require('./recruit.js');
 const DY = require('./daily.js');
 const TR = require('./skilltrain.js');
+const XW = require('./extrawork.js');
 const root = path.join(__dirname, '..');
 function splitCSV(line) { const o = []; let c = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (ch === '"') { if (q && line[i + 1] === '"') { c += '"'; i++; } else q = !q; } else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
 const SHORT = { height: 'Height', weight: 'Weight', forty: '40-yd', vertical: 'Vertical', agility: '5-10-5', bench: 'Bench', throwvel: 'Velocity', fgrange: 'FG range', fgpct: 'FG %', touchback: 'Touchbacks', puntdist: 'Punt dist', hang: 'Hang time', optime: 'Op time', snaptime: 'Snap time', snapacc: 'Accuracy' };
@@ -41,9 +42,19 @@ Object.keys(M.POSITIONS).forEach((pos) => {
   const phaseGuide = {}; PG.KEYS.forEach((k) => { phaseGuide[k] = PG.guide(pos, k); });
   const recruit = {}; rows.forEach((r) => { recruit[r[0] + '|' + r[1]] = RC.recruit(pos, r[0], r[1]); });
   const train = {}; rows.forEach((r) => { train[r[0] + '|' + r[1]] = TR.train(pos, r[0], r[1], r[3], r[4], r[5]); });
+  const extra = {}, lower = {}; rows.forEach((r) => { extra[r[0] + '|' + r[1]] = XW.extra(pos, r[0], r[1], r[3], r[4], r[5]); lower[r[0] + '|' + r[1]] = XW.lower(pos, r[0], r[1], r[3], r[4], r[5]); });
   const stat = {}; rows.forEach((r) => { stat[r[0] + '|' + r[1]] = ST.statLines(pos, r[0], r[1]); });
-  out.pos[pos] = { train, recruit, stat, statDefs: ST.pageDefs(pos), phaseGuide, name: M.POSITIONS[pos].name, key: KEY[pos], metrics: metrics.map((m) => ({ id: m.id, label: m.label, short: SHORT[m.id], unit: m.unit, dir: m.dir })), rows };
+  out.pos[pos] = { extra, lower, train, recruit, stat, statDefs: ST.pageDefs(pos), phaseGuide, name: M.POSITIONS[pos].name, key: KEY[pos], metrics: metrics.map((m) => ({ id: m.id, label: m.label, short: SHORT[m.id], unit: m.unit, dir: m.dir })), rows };
 });
 out.days = seenDays;
+// String table: every repeated text line is stored once; pages expand it after loading (see decodeRoadmap in the pages).
+const S = [], ixm = new Map(); const sid = (t) => { let i = ixm.get(t); if (i === undefined) { i = S.length; S.push(t); ixm.set(t, i); } return i; };
+Object.keys(out.pos).forEach((pos) => {
+  const P = out.pos[pos];
+  P.rows.forEach((r) => { for (let n = 1; n <= 4; n++) r[r.length - n] = r[r.length - n].map(sid); });
+  ['stat', 'recruit', 'train', 'extra', 'lower'].forEach((k) => Object.keys(P[k]).forEach((key) => { P[k][key] = P[k][key].map(sid); }));
+});
+Object.keys(out.days).forEach((key) => { out.days[key] = out.days[key].map(sid); });
+out.S = S; out.enc = 1;
 fs.writeFileSync(path.join(root, 'site', 'roadmap-data.json'), JSON.stringify(out));
 console.log('site/roadmap-data.json', fs.statSync(path.join(root, 'site', 'roadmap-data.json')).size, 'bytes');
