@@ -66,6 +66,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
@@ -85,6 +86,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -103,6 +105,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -122,6 +125,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -139,6 +143,13 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 1: 105 yd (floor 74, stretch 137)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 1: 1 TD (floor 0.7, stretch 1.3)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 1: 0.3 INT (worst OK 0.5, stretch 0.2)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 1: 13 yd (floor 9, stretch 16)
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -157,6 +168,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 2: 210 yd (floor 147, stretch 273)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 2: 2 TD (floor 1.4, stretch 2.6)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 2: 0.7 INT (worst OK 1, stretch 0.3)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 2: 25 yd (floor 18, stretch 33)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -173,6 +190,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 3: 315 yd (floor 221, stretch 410)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 3: 3 TD (floor 2.1, stretch 3.9)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 3: 1 INT (worst OK 1.5, stretch 0.5)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 3: 38 yd (floor 26, stretch 49)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -190,6 +213,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 4: 420 yd (floor 294, stretch 546)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 4: 4 TD (floor 2.8, stretch 5.2)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 4: 1.4 INT (worst OK 2, stretch 0.7)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 4: 50 yd (floor 35, stretch 65)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -206,6 +235,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 5: 525 yd (floor 368, stretch 683)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 5: 5 TD (floor 3.5, stretch 6.5)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 5: 1.8 INT (worst OK 2.4, stretch 0.9)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 5: 63 yd (floor 44, stretch 81)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -224,6 +259,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 6: 630 yd (floor 441, stretch 819)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 6: 6 TD (floor 4.2, stretch 7.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 6: 2.1 INT (worst OK 2.9, stretch 1)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 6: 75 yd (floor 53, stretch 98)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -240,6 +281,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 7: 735 yd (floor 515, stretch 956)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 7: 7 TD (floor 4.9, stretch 9.1)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 7: 2.4 INT (worst OK 3.4, stretch 1.2)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 7: 88 yd (floor 61, stretch 114)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -257,6 +304,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 8: 840 yd (floor 588, stretch 1092)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 8: 8 TD (floor 5.6, stretch 10.4)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 8: 2.8 INT (worst OK 3.9, stretch 1.4)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 8: 100 yd (floor 70, stretch 130)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -273,6 +326,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 9: 945 yd (floor 662, stretch 1229)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 9: 9 TD (floor 6.3, stretch 11.7)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 9: 3.1 INT (worst OK 4.4, stretch 1.6)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 9: 113 yd (floor 79, stretch 146)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -289,6 +348,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 10: 1050 yd (floor 735, stretch 1365)
+  - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 10: 10 TD (floor 7, stretch 13)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.3 (worst OK 0.5, stretch 0.2); season pace after game 10: 3.5 INT (worst OK 4.9, stretch 1.8)
+  - *Stats & pace:* Rushing yards: this game 13 (floor 9, stretch 16); season pace after game 10: 125 yd (floor 88, stretch 163)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -306,6 +371,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -324,6 +391,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -349,6 +418,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -367,6 +437,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -385,6 +456,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -407,6 +479,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -426,6 +499,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -443,6 +517,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -459,6 +534,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -476,6 +552,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -495,6 +572,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -512,6 +590,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -535,6 +614,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -551,6 +631,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -567,6 +648,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -585,6 +667,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -604,6 +687,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -620,6 +704,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -636,6 +721,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -652,6 +738,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -670,6 +757,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -693,6 +781,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -711,6 +800,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -729,6 +819,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -745,6 +836,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -765,6 +857,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -784,6 +877,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -802,6 +896,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -820,6 +915,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -837,6 +933,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -860,6 +957,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -880,6 +978,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -903,6 +1002,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -923,6 +1023,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -943,6 +1044,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -963,6 +1065,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -981,6 +1084,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -999,6 +1103,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1109,6 +1214,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
@@ -1129,6 +1235,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1148,6 +1255,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1169,6 +1277,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1188,6 +1297,13 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 1: 158 yd (floor 110, stretch 205)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 1: 1.5 TD (floor 1, stretch 2)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 1: 0.5 INT (worst OK 0.7, stretch 0.3)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 1: 19 yd (floor 13, stretch 24)
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1208,6 +1324,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 2: 315 yd (floor 221, stretch 410)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 2: 3 TD (floor 2.1, stretch 3.9)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 2: 1 INT (worst OK 1.5, stretch 0.5)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 2: 38 yd (floor 26, stretch 49)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1225,6 +1347,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 3: 473 yd (floor 331, stretch 614)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 3: 4.5 TD (floor 3.1, stretch 5.9)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 3: 1.6 INT (worst OK 2.2, stretch 0.8)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 3: 56 yd (floor 39, stretch 73)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1243,6 +1371,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 4: 630 yd (floor 441, stretch 819)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 4: 6 TD (floor 4.2, stretch 7.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 4: 2.1 INT (worst OK 2.9, stretch 1)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 4: 75 yd (floor 53, stretch 98)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1260,6 +1394,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 5: 788 yd (floor 551, stretch 1024)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 5: 7.5 TD (floor 5.2, stretch 9.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 5: 2.6 INT (worst OK 3.7, stretch 1.3)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 5: 94 yd (floor 66, stretch 122)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1280,6 +1420,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 6: 945 yd (floor 662, stretch 1229)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 6: 9 TD (floor 6.3, stretch 11.7)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 6: 3.1 INT (worst OK 4.4, stretch 1.6)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 6: 113 yd (floor 79, stretch 146)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1298,6 +1444,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 7: 1103 yd (floor 772, stretch 1433)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 7: 10.5 TD (floor 7.3, stretch 13.7)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 7: 3.7 INT (worst OK 5.1, stretch 1.8)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 7: 131 yd (floor 92, stretch 171)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1317,6 +1469,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 8: 1260 yd (floor 882, stretch 1638)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 8: 12 TD (floor 8.4, stretch 15.6)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 8: 4.2 INT (worst OK 5.9, stretch 2.1)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 8: 150 yd (floor 105, stretch 195)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1334,6 +1492,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 9: 1418 yd (floor 992, stretch 1843)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 9: 13.5 TD (floor 9.4, stretch 17.6)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 9: 4.7 INT (worst OK 6.6, stretch 2.4)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 9: 169 yd (floor 118, stretch 219)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1351,6 +1515,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 10: 1575 yd (floor 1103, stretch 2048)
+  - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 10: 15 TD (floor 10.5, stretch 19.5)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.5 (worst OK 0.7, stretch 0.3); season pace after game 10: 5.2 INT (worst OK 7.3, stretch 2.6)
+  - *Stats & pace:* Rushing yards: this game 19 (floor 13, stretch 24); season pace after game 10: 188 yd (floor 131, stretch 244)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1369,6 +1539,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1388,6 +1560,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -1414,6 +1588,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1434,6 +1609,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1454,6 +1630,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1478,6 +1655,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -1498,6 +1676,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1516,6 +1695,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1534,6 +1714,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1554,6 +1735,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1574,6 +1756,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1593,6 +1776,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1618,6 +1802,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1635,6 +1820,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1652,6 +1838,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1673,6 +1860,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -1694,6 +1882,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1711,6 +1900,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1728,6 +1918,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1745,6 +1936,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1764,6 +1956,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1789,6 +1982,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1808,6 +2002,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1828,6 +2023,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1846,6 +2042,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1867,6 +2064,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -1887,6 +2085,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1907,6 +2106,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1926,6 +2126,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -1944,6 +2145,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -1968,6 +2170,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -1990,6 +2193,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2015,6 +2219,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2037,6 +2242,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2058,6 +2264,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2079,6 +2286,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2098,6 +2306,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2117,6 +2326,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2228,6 +2438,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
@@ -2248,6 +2459,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2267,6 +2479,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2288,6 +2501,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2307,6 +2521,13 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 1: 200 yd (floor 140, stretch 259)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 1: 1.9 TD (floor 1.3, stretch 2.5)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 1: 0.7 INT (worst OK 0.9, stretch 0.3)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 1: 24 yd (floor 17, stretch 31)
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2327,6 +2548,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 2: 399 yd (floor 279, stretch 519)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 2: 3.8 TD (floor 2.7, stretch 4.9)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 2: 1.3 INT (worst OK 1.9, stretch 0.7)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 2: 48 yd (floor 33, stretch 62)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2344,6 +2571,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 3: 599 yd (floor 419, stretch 778)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 3: 5.7 TD (floor 4, stretch 7.4)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 3: 2 INT (worst OK 2.8, stretch 1)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 3: 71 yd (floor 50, stretch 93)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2362,6 +2595,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 4: 798 yd (floor 559, stretch 1037)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 4: 7.6 TD (floor 5.3, stretch 9.9)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 4: 2.7 INT (worst OK 3.7, stretch 1.3)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 4: 95 yd (floor 67, stretch 124)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2379,6 +2618,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 5: 998 yd (floor 698, stretch 1297)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 5: 9.5 TD (floor 6.6, stretch 12.3)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 5: 3.3 INT (worst OK 4.7, stretch 1.7)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 5: 119 yd (floor 83, stretch 154)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2399,6 +2644,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 6: 1197 yd (floor 838, stretch 1556)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 6: 11.4 TD (floor 8, stretch 14.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 6: 4 INT (worst OK 5.6, stretch 2)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 6: 143 yd (floor 100, stretch 185)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2417,6 +2668,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 7: 1397 yd (floor 978, stretch 1815)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 7: 13.3 TD (floor 9.3, stretch 17.3)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 7: 4.7 INT (worst OK 6.5, stretch 2.3)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 7: 166 yd (floor 116, stretch 216)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2436,6 +2693,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 8: 1596 yd (floor 1117, stretch 2075)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 8: 15.2 TD (floor 10.6, stretch 19.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 8: 5.3 INT (worst OK 7.4, stretch 2.7)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 8: 190 yd (floor 133, stretch 247)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2453,6 +2716,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 9: 1796 yd (floor 1257, stretch 2334)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 9: 17.1 TD (floor 12, stretch 22.2)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 9: 6 INT (worst OK 8.4, stretch 3)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 9: 214 yd (floor 150, stretch 278)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2470,6 +2739,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 10: 1995 yd (floor 1396, stretch 2594)
+  - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 10: 19 TD (floor 13.3, stretch 24.7)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 0.9, stretch 0.3); season pace after game 10: 6.6 INT (worst OK 9.3, stretch 3.3)
+  - *Stats & pace:* Rushing yards: this game 24 (floor 17, stretch 31); season pace after game 10: 238 yd (floor 166, stretch 309)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2488,6 +2763,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -2507,6 +2784,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -2533,6 +2812,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2553,6 +2833,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2573,6 +2854,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -2597,6 +2879,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2617,6 +2900,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2635,6 +2919,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2653,6 +2938,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2673,6 +2959,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2693,6 +2980,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2712,6 +3000,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2737,6 +3026,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2754,6 +3044,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2771,6 +3062,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -2792,6 +3084,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2813,6 +3106,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2830,6 +3124,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2847,6 +3142,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2864,6 +3160,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2883,6 +3180,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2909,6 +3207,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Late-bloomer protocol check (147): no offers by junior spring is common; extend the plan to a senior summer and the PWO, FCS or D2 path (06 T4)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2929,6 +3228,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -2949,6 +3249,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -2967,6 +3268,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -2988,6 +3290,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3009,6 +3312,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3029,6 +3333,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3047,6 +3352,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3065,6 +3371,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3090,6 +3397,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3113,6 +3421,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3138,6 +3447,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3160,6 +3470,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3181,6 +3492,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3202,6 +3514,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3221,6 +3534,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3240,6 +3554,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3351,6 +3666,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Ball security in the pocket (44)
@@ -3372,6 +3688,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3391,6 +3708,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3412,6 +3730,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3431,6 +3750,13 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 1: 210 yd (floor 147, stretch 273)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 1: 2 TD (floor 1.4, stretch 2.6)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 1: 0.7 INT (worst OK 1, stretch 0.3)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 1: 25 yd (floor 18, stretch 33)
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3451,6 +3777,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 2: 420 yd (floor 294, stretch 546)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 2: 4 TD (floor 2.8, stretch 5.2)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 2: 1.4 INT (worst OK 2, stretch 0.7)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 2: 50 yd (floor 35, stretch 65)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3469,6 +3801,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 3: 630 yd (floor 441, stretch 819)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 3: 6 TD (floor 4.2, stretch 7.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 3: 2.1 INT (worst OK 2.9, stretch 1)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 3: 75 yd (floor 53, stretch 98)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3488,6 +3826,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 4: 840 yd (floor 588, stretch 1092)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 4: 8 TD (floor 5.6, stretch 10.4)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 4: 2.8 INT (worst OK 3.9, stretch 1.4)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 4: 100 yd (floor 70, stretch 130)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3505,6 +3849,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 5: 1050 yd (floor 735, stretch 1365)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 5: 10 TD (floor 7, stretch 13)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 5: 3.5 INT (worst OK 4.9, stretch 1.8)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 5: 125 yd (floor 88, stretch 163)
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3525,6 +3875,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 6: 1260 yd (floor 882, stretch 1638)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 6: 12 TD (floor 8.4, stretch 15.6)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 6: 4.2 INT (worst OK 5.9, stretch 2.1)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 6: 150 yd (floor 105, stretch 195)
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3543,6 +3899,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 7: 1470 yd (floor 1029, stretch 1911)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 7: 14 TD (floor 9.8, stretch 18.2)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 7: 4.9 INT (worst OK 6.9, stretch 2.4)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 7: 175 yd (floor 123, stretch 228)
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3563,6 +3925,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 8: 1680 yd (floor 1176, stretch 2184)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 8: 16 TD (floor 11.2, stretch 20.8)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 8: 5.6 INT (worst OK 7.8, stretch 2.8)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 8: 200 yd (floor 140, stretch 260)
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3580,6 +3948,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 9: 1890 yd (floor 1323, stretch 2457)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 9: 18 TD (floor 12.6, stretch 23.4)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 9: 6.3 INT (worst OK 8.8, stretch 3.1)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 9: 225 yd (floor 158, stretch 293)
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3597,6 +3971,12 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 10: 2100 yd (floor 1470, stretch 2730)
+  - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 10: 20 TD (floor 14, stretch 26)
+  - *Stats & pace:* Completion %: hold near 62% each game (floor 56, stretch 68); the season average should stay there
+  - *Stats & pace:* Interceptions thrown: this game 0.7 (worst OK 1, stretch 0.3); season pace after game 10: 7 INT (worst OK 9.8, stretch 3.5)
+  - *Stats & pace:* Rushing yards: this game 25 (floor 18, stretch 33); season pace after game 10: 250 yd (floor 175, stretch 325)
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3615,6 +3995,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -3635,6 +4017,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -3661,6 +4045,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3682,6 +4067,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -3702,6 +4088,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3725,6 +4112,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3745,6 +4133,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3764,6 +4153,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3782,6 +4172,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3803,6 +4194,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3823,6 +4215,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3842,6 +4235,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3867,6 +4261,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3884,6 +4279,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -3901,6 +4297,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3922,6 +4319,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3943,6 +4341,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3961,6 +4360,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -3978,6 +4378,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -3995,6 +4396,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -4015,6 +4417,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -4041,6 +4444,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Ankle and knee stability when scrambling
@@ -4060,6 +4464,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -4080,6 +4485,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Ankle and knee stability when scrambling
@@ -4098,6 +4504,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -4120,6 +4527,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Ankle and knee stability when scrambling
@@ -4140,6 +4548,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -4160,6 +4569,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Ankle and knee stability when scrambling
@@ -4179,6 +4589,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Throwing volume tracked and arm-care done before and after (10)
@@ -4196,6 +4607,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Ankle and knee stability when scrambling
@@ -4221,6 +4633,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -4243,6 +4656,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -4268,6 +4682,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -4291,6 +4706,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Footwork before arm: balanced base on every drop (34)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -4311,6 +4727,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Eyes on the key defender, not staring down the target (35)
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -4332,6 +4749,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Ball security in the pocket (44)
   - *Look for:* Leadership of the huddle and sideline (59)
@@ -4352,6 +4770,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Throws on the move and off-platform
   - *Look for:* Accuracy at short, middle and deep levels under pressure
@@ -4371,6 +4790,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pre-snap read of front, coverage and hot routes (49)
   - *Look for:* Leadership of the huddle and sideline (59)

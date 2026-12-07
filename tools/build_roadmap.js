@@ -8,6 +8,7 @@ const { acad } = require('./academics.js');
 const { fuel } = require('./fuel.js');
 const { mind } = require('./mind.js');
 const PG = require('./phaseguide.js');
+const ST = require('./stats.js');
 const root = path.join(__dirname, '..');
 fs.mkdirSync(path.join(root, 'roadmap'), { recursive: true });
 
@@ -69,6 +70,7 @@ POS.forEach((pos) => {
         acad(+g(r, 'grade'), +g(r, 'week')).forEach((t) => { md += `  - *Grades & tutor:* ${t}\n`; });
         fuel(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload'), g(r, 'weight_d1_target_p50') || '').forEach((t) => { md += `  - *Trainer & food:* ${t}\n`; });
         mind(+g(r, 'grade'), +g(r, 'week'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload')).forEach((t) => { md += `  - *Sleep & mind:* ${t}\n`; });
+        ST.statLines(pos, +g(r, 'grade'), +g(r, 'week')).forEach((t) => { md += `  - *Stats & pace:* ${t}\n`; });
         lookFor(pos, +g(r, 'grade'), +g(r, 'week'), g(r, 'week_of'), g(r, 'phase'), !!g(r, 'test_week'), !!g(r, 'deload'), g(r, 'action')).forEach((t) => { md += `  - *Look for:* ${t}\n`; });
       });
       md += '\n';

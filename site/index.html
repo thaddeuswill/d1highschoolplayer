@@ -53,6 +53,7 @@
   .look.acad{border-left-color:#c9821f;background:rgba(201,130,31,.08)}
   .look.fuel{border-left-color:#2e9e6a;background:rgba(46,158,106,.08)}
   .look.mind{border-left-color:#7a5cc9;background:rgba(122,92,201,.08)}
+  .look.stat{border-left-color:#d4572a;background:rgba(212,87,42,.08)}
 </style>
 </head>
 <body>
@@ -136,6 +137,32 @@
   function tagChips(r){return (r[4]?'<span class="chip c-test">TEST</span>':'')+(r[5]?'<span class="chip c-dl">DELOAD</span>':'');}
   function actions(r){return r[6]?r[6].split(' | '):[];}
 
+
+  const ST_KEY='rm_stats';
+  const stEsc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  function stLoad(){try{return JSON.parse(localStorage.getItem(ST_KEY)||'{}');}catch(e){return {};}}
+  function stFmt(x,d){return (+x.toFixed(d.dec===0?0:d.dec)).toString();}
+  function stBlock(pos,grade,w){
+    const PD=D.pos[pos]; const lines=(PD.stat||{})[grade+'|'+w]||[]; const SD=PD.statDefs; const gi=SD.games.indexOf(w);
+    let h='<div class="look stat"><b>Game stats &amp; season pace this week</b><ul>'+lines.map(x=>'<li>'+stEsc(x)+'</li>').join('')+'</ul>';
+    if(gi>=0){
+      const S=stLoad(); const key=(ww,id)=>pos+'|'+grade+'|'+ww+'|'+id;
+      h+='<div class="scroll"><table><tr><th>Stat</th><th>This game</th><th>Season to date</th><th>Pace (entered games)</th><th>Status</th></tr>';
+      SD.defs.forEach(d=>{
+        const lv=d.lv[grade]; let n=0,sum=0;
+        for(let k=0;k<=gi;k++){const v=parseFloat(S[key(SD.games[k],d.id)]);if(!isNaN(v)){n++;sum+=v;}}
+        const cur=S[key(w,d.id)]||''; const sd=d.kind==='sum'?sum:(n?sum/n:0); const m=d.kind==='sum'?n:1;
+        let st='';
+        if(n){const[fl,t,s]=[lv[0]*m,lv[1]*m,lv[2]*m];const ok=(a,b)=>d.dir>0?a>=b:a<=b;
+          st=ok(sd,s)?'<span class="chip c-top">Ahead</span>':ok(sd,t)?'<span class="chip c-good">On pace</span>':ok(sd,fl)?'<span class="chip c-warn">Behind</span>':'<span class="chip c-bad">Below floor</span>';}
+        h+=`<tr><td>${stEsc(d.label)} (${d.unit})</td><td><input type="text" inputmode="decimal" data-stat="${key(w,d.id)}" value="${stEsc(cur)}" aria-label="${stEsc(d.label)} this game"></td><td>${n?stFmt(sd,d):'–'}</td><td>${n?stFmt(lv[1]*m,d):'–'}</td><td>${st}</td></tr>`;
+      });
+      h+='</table></div><div class="note">Targets are planning assumptions, not recruiting rules. Totals are compared with the pace for the games you have entered; rates are compared with the average of entered games.</div>';
+    }
+    return h+'</div>';
+  }
+  document.addEventListener('change',e=>{const el=e.target;if(el&&el.dataset&&el.dataset.stat){const S=stLoad();if(el.value.trim()==='')delete S[el.dataset.stat];else S[el.dataset.stat]=el.value.trim();try{localStorage.setItem(ST_KEY,JSON.stringify(S));}catch(x){}
+    const blk=el.closest('.look.stat');if(blk&&blk.parentNode){const parts=el.dataset.stat.split('|');const tmp=document.createElement('div');tmp.innerHTML=stBlock(parts[0],+parts[1],+parts[2]);blk.replaceWith(tmp.firstChild);}}});
   function renderWeekBody(r){
     const w=r[1]; const acts=actions(r);
     let h='';
@@ -148,6 +175,7 @@
         (r[4]?`<td><input type="text" inputmode="decimal" data-res="${key}" data-i="${i}" data-w="${w}" value="${val}" aria-label="My ${mt.label}"><div class="note" data-st="${key}"></div></td>`:'')+`</tr>`;
     });
     h+='</table></div>';
+    h+=stBlock(state.pos,state.grade,w);
     const ac=r[r.length-4];
     const fu=r[r.length-3];
     const mn=r[r.length-2];

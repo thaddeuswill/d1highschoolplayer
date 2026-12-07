@@ -68,3 +68,9 @@ Covers tips 61-85.
 - No varsity film (injury, late bloomer): use best JV plus a skills/training clip, and make clear it's JV. Update on first varsity play.
 - Poor camera quality: lead with the best 10 clips; request better filming; use full-game as backup.
 - Not seeing views: check Hudl tags, email subject line, link permissions, coach email deliverability.
+
+## Weekly game stats and season pace (built into every weekly line)
+
+Each in-season game week (weeks 5-14, 10 games assumed) lists the stats for the position (QB: passing yards, TD, completion %, interceptions, rushing yards; RB: rushing yards, TD, yards per carry, receiving; WR/TE: receptions, yards, TD, yards per catch, blocks; OL: pancakes, sacks allowed, penalties, assignment grade; DL/LB/DB: tackles, TFL, sacks, pressures, PBU, interceptions; K/P/LS: FG and PAT %, touchbacks, punt averages and inside-20 %, bad snaps and snap accuracy), the target for that game, and the **season pace** after each game with floor and stretch. The roadmap pages also take your actual numbers each game and mark Ahead, On pace, Behind or Below floor; entries stay in the browser. Source: `tools/stats.js`.
+
+**Be clear about what these numbers are:** every stat target is a planning assumption (confidence D). There is no primary source for the stats of future D1 recruits, stats depend on the team's scheme, level of competition and snap count, and D1 coaches recruit on film and measurables far more than totals. Totals are scaled for grade (50%, 75%, 95%, 100% of a full-time varsity starter); rates are not. Judge per-attempt and per-snap numbers when your team runs a different offense. Calibrate by looking at the stat lines of real recruits at your target schools. Stats do not feed the D1 probability calculator.

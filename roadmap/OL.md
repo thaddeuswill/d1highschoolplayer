@@ -66,6 +66,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Grade 9 focus: fundamentals, grades and healthy habits come first; results matter less than steady development and no injuries (26, 147)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
@@ -85,6 +86,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -103,6 +105,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -122,6 +125,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -139,6 +143,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 1: 1.5 blk (floor 1, stretch 2)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 1: 0.1 sack (worst OK 0.1, stretch 0.1)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 1: 0.1 pen (worst OK 0.2, stretch 0.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -157,6 +167,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 2: 3 blk (floor 2.1, stretch 3.9)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 2: 0.2 sack (worst OK 0.3, stretch 0.1)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 2: 0.3 pen (worst OK 0.4, stretch 0.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -173,6 +188,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 3: 4.5 blk (floor 3.1, stretch 5.9)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 3: 0.3 sack (worst OK 0.4, stretch 0.2)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 3: 0.4 pen (worst OK 0.6, stretch 0.2)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -190,6 +210,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 4: 6 blk (floor 4.2, stretch 7.8)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 4: 0.4 sack (worst OK 0.6, stretch 0.2)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 4: 0.6 pen (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -206,6 +231,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 5: 7.5 blk (floor 5.2, stretch 9.8)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 5: 0.5 sack (worst OK 0.7, stretch 0.3)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 5: 0.8 pen (worst OK 1.1, stretch 0.4)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -224,6 +254,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 6: 9 blk (floor 6.3, stretch 11.7)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 6: 0.6 sack (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 6: 0.9 pen (worst OK 1.3, stretch 0.4)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -240,6 +275,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 7: 10.5 blk (floor 7.3, stretch 13.7)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 7: 0.7 sack (worst OK 1, stretch 0.4)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 7: 1.1 pen (worst OK 1.5, stretch 0.5)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -257,6 +297,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 8: 12 blk (floor 8.4, stretch 15.6)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 8: 0.8 sack (worst OK 1.1, stretch 0.4)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 8: 1.2 pen (worst OK 1.7, stretch 0.6)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -273,6 +318,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 9: 13.5 blk (floor 9.4, stretch 17.6)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 9: 0.9 sack (worst OK 1.3, stretch 0.5)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 9: 1.3 pen (worst OK 1.9, stretch 0.7)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -289,6 +339,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 1.5 (floor 1, stretch 2); season pace after game 10: 15 blk (floor 10.5, stretch 19.5)
+  - *Stats & pace:* Sacks allowed: this game 0.1 (worst OK 0.1, stretch 0.1); season pace after game 10: 1 sack (worst OK 1.4, stretch 0.5)
+  - *Stats & pace:* Penalties: this game 0.1 (worst OK 0.2, stretch 0.1); season pace after game 10: 1.5 pen (worst OK 2.1, stretch 0.8)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -306,6 +361,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -324,6 +381,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -349,6 +408,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -367,6 +427,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -385,6 +446,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -407,6 +469,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -426,6 +489,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -443,6 +507,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -459,6 +524,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -476,6 +542,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -495,6 +562,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -512,6 +580,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -535,6 +604,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -551,6 +621,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -567,6 +638,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -585,6 +657,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -604,6 +677,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -620,6 +694,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -636,6 +711,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -652,6 +728,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -670,6 +747,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -693,6 +771,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -711,6 +790,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -729,6 +809,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -745,6 +826,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -765,6 +847,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -784,6 +867,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -802,6 +886,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -820,6 +905,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -837,6 +923,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -860,6 +947,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -880,6 +968,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -903,6 +992,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -923,6 +1013,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -943,6 +1034,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -963,6 +1055,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -981,6 +1074,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -999,6 +1093,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Pancake or knockdown blocks 22.5; Sacks allowed 1.5; Penalties 2.3; Assignment grade (film) 85%
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1109,6 +1204,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Grade 10 focus: baseline numbers on file, the Eligibility Center account upgraded, first outreach only when ready (90)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Get-off with no false step (34)
@@ -1129,6 +1225,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1148,6 +1245,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1169,6 +1267,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1188,6 +1287,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 1: 2.3 blk (floor 1.6, stretch 2.9)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 1: 0.2 sack (worst OK 0.2, stretch 0.1)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 1: 0.2 pen (worst OK 0.3, stretch 0.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1208,6 +1313,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 2: 4.5 blk (floor 3.1, stretch 5.9)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 2: 0.3 sack (worst OK 0.4, stretch 0.2)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 2: 0.4 pen (worst OK 0.6, stretch 0.2)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1225,6 +1335,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 3: 6.8 blk (floor 4.7, stretch 8.8)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 3: 0.5 sack (worst OK 0.6, stretch 0.2)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 3: 0.7 pen (worst OK 0.9, stretch 0.3)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -1243,6 +1358,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 4: 9 blk (floor 6.3, stretch 11.7)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 4: 0.6 sack (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 4: 0.9 pen (worst OK 1.3, stretch 0.4)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -1260,6 +1380,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 5: 11.3 blk (floor 7.9, stretch 14.6)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 5: 0.8 sack (worst OK 1.1, stretch 0.4)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 5: 1.1 pen (worst OK 1.6, stretch 0.6)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -1280,6 +1405,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 6: 13.5 blk (floor 9.4, stretch 17.6)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 6: 0.9 sack (worst OK 1.3, stretch 0.5)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 6: 1.3 pen (worst OK 1.9, stretch 0.7)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -1298,6 +1428,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 7: 15.8 blk (floor 11, stretch 20.5)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 7: 1.1 sack (worst OK 1.5, stretch 0.5)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 7: 1.6 pen (worst OK 2.2, stretch 0.8)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -1317,6 +1452,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 8: 18 blk (floor 12.6, stretch 23.4)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 8: 1.2 sack (worst OK 1.7, stretch 0.6)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 8: 1.8 pen (worst OK 2.5, stretch 0.9)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -1334,6 +1474,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 9: 20.3 blk (floor 14.2, stretch 26.3)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 9: 1.4 sack (worst OK 1.9, stretch 0.7)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 9: 2 pen (worst OK 2.8, stretch 1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -1351,6 +1496,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.3 (floor 1.6, stretch 2.9); season pace after game 10: 22.5 blk (floor 15.8, stretch 29.3)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.2, stretch 0.1); season pace after game 10: 1.5 sack (worst OK 2.1, stretch 0.8)
+  - *Stats & pace:* Penalties: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 10: 2.3 pen (worst OK 3.1, stretch 1.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -1369,6 +1519,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -1388,6 +1540,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -1414,6 +1568,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1434,6 +1589,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1454,6 +1610,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1478,6 +1635,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1498,6 +1656,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1516,6 +1675,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1534,6 +1694,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1554,6 +1715,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1574,6 +1736,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1593,6 +1756,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1618,6 +1782,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1635,6 +1800,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1652,6 +1818,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1673,6 +1840,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1694,6 +1862,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1711,6 +1880,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1728,6 +1898,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1745,6 +1916,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1764,6 +1936,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1789,6 +1962,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -1808,6 +1982,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1828,6 +2003,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -1846,6 +2022,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1867,6 +2044,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -1887,6 +2065,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1907,6 +2086,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -1926,6 +2106,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -1944,6 +2125,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -1968,6 +2150,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -1990,6 +2173,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -2015,6 +2199,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -2037,6 +2222,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2058,6 +2244,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2079,6 +2266,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2098,6 +2286,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2117,6 +2306,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Pancake or knockdown blocks 28.5; Sacks allowed 1.9; Penalties 2.8; Assignment grade (film) 85%
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -2228,6 +2418,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Grade 11 focus: this is the main recruiting year: film, verified numbers, camps and replies to coaches all count
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
@@ -2248,6 +2439,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -2267,6 +2459,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2288,6 +2481,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2307,6 +2501,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 1: 2.8 blk (floor 2, stretch 3.7)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 1: 0.2 sack (worst OK 0.3, stretch 0.1)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 1: 0.3 pen (worst OK 0.4, stretch 0.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2327,6 +2527,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 2: 5.7 blk (floor 4, stretch 7.4)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 2: 0.4 sack (worst OK 0.5, stretch 0.2)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 2: 0.6 pen (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2344,6 +2549,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 3: 8.5 blk (floor 6, stretch 11.1)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 3: 0.6 sack (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 3: 0.9 pen (worst OK 1.2, stretch 0.4)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -2362,6 +2572,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 4: 11.4 blk (floor 8, stretch 14.8)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 4: 0.8 sack (worst OK 1.1, stretch 0.4)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 4: 1.1 pen (worst OK 1.6, stretch 0.6)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -2379,6 +2594,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 5: 14.2 blk (floor 10, stretch 18.5)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 5: 0.9 sack (worst OK 1.3, stretch 0.5)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 5: 1.4 pen (worst OK 2, stretch 0.7)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -2399,6 +2619,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 6: 17.1 blk (floor 12, stretch 22.2)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 6: 1.1 sack (worst OK 1.6, stretch 0.6)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 6: 1.7 pen (worst OK 2.4, stretch 0.9)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -2417,6 +2642,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 7: 19.9 blk (floor 14, stretch 25.9)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 7: 1.3 sack (worst OK 1.9, stretch 0.7)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 7: 2 pen (worst OK 2.8, stretch 1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -2436,6 +2666,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 8: 22.8 blk (floor 16, stretch 29.6)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 8: 1.5 sack (worst OK 2.1, stretch 0.8)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 8: 2.3 pen (worst OK 3.2, stretch 1.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -2453,6 +2688,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 9: 25.6 blk (floor 18, stretch 33.3)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 9: 1.7 sack (worst OK 2.4, stretch 0.9)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 9: 2.6 pen (worst OK 3.6, stretch 1.3)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -2470,6 +2710,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 2.8 (floor 2, stretch 3.7); season pace after game 10: 28.5 blk (floor 19.9, stretch 37)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 10: 1.9 sack (worst OK 2.7, stretch 0.9)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 10: 2.8 pen (worst OK 4, stretch 1.4)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -2488,6 +2733,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -2507,6 +2754,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -2533,6 +2782,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2553,6 +2803,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2573,6 +2824,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2597,6 +2849,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2617,6 +2870,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2635,6 +2889,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2653,6 +2908,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2673,6 +2929,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2693,6 +2950,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2712,6 +2970,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2737,6 +2996,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2754,6 +3014,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2771,6 +3032,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2792,6 +3054,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2813,6 +3076,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -2830,6 +3094,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2847,6 +3112,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -2864,6 +3130,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2883,6 +3150,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -2909,6 +3177,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Late-bloomer protocol check (147): no offers by junior spring is common; extend the plan to a senior summer and the PWO, FCS or D2 path (06 T4)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2929,6 +3198,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -2949,6 +3219,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -2967,6 +3238,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -2988,6 +3260,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3009,6 +3282,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -3029,6 +3303,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3047,6 +3322,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -3065,6 +3341,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3090,6 +3367,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -3113,6 +3391,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -3138,6 +3417,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -3160,6 +3440,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -3181,6 +3462,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -3202,6 +3484,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -3221,6 +3504,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -3240,6 +3524,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Pancake or knockdown blocks 30; Sacks allowed 2; Penalties 3; Assignment grade (film) 85%
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -3351,6 +3636,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Grade 12 focus: decisions and paperwork: offers in writing, transcripts, and no senior slide (101)
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Hands: punch inside the frame, reset (37)
@@ -3372,6 +3658,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -3391,6 +3678,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -3412,6 +3700,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -3431,6 +3720,12 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 1: 3 blk (floor 2.1, stretch 3.9)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 1: 0.2 sack (worst OK 0.3, stretch 0.1)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 1: 0.3 pen (worst OK 0.4, stretch 0.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
+  - *Stats & pace:* If the team throws or runs less than usual, judge per-attempt or per-snap numbers (yards per carry, completion %, tackles per snap) instead of totals; coaches do the same
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -3451,6 +3746,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 2: 6 blk (floor 4.2, stretch 7.8)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 2: 0.4 sack (worst OK 0.6, stretch 0.2)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 2: 0.6 pen (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -3469,6 +3769,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 3: 9 blk (floor 6.3, stretch 11.7)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 3: 0.6 sack (worst OK 0.8, stretch 0.3)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 3: 0.9 pen (worst OK 1.3, stretch 0.4)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -3488,6 +3793,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 4: 12 blk (floor 8.4, stretch 15.6)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 4: 0.8 sack (worst OK 1.1, stretch 0.4)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 4: 1.2 pen (worst OK 1.7, stretch 0.6)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
@@ -3505,6 +3815,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 5: 15 blk (floor 10.5, stretch 19.5)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 5: 1 sack (worst OK 1.4, stretch 0.5)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 5: 1.5 pen (worst OK 2.1, stretch 0.8)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Length and frame (11)
@@ -3525,6 +3840,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 6: 18 blk (floor 12.6, stretch 23.4)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 6: 1.2 sack (worst OK 1.7, stretch 0.6)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 6: 1.8 pen (worst OK 2.5, stretch 0.9)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Discipline: few penalties, no false starts or late hits (53)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Communicating line calls (49)
@@ -3543,6 +3863,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 7: 21 blk (floor 14.7, stretch 27.3)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 7: 1.4 sack (worst OK 2, stretch 0.7)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 7: 2.1 pen (worst OK 2.9, stretch 1.1)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Monday film grade done: stance, first step, assignment, finish (43)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -3563,6 +3888,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 8: 24 blk (floor 16.8, stretch 31.2)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 8: 1.6 sack (worst OK 2.2, stretch 0.8)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 8: 2.4 pen (worst OK 3.4, stretch 1.2)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* The twice-a-week heavy, low-rep lift is still happening (25)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -3580,6 +3910,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 9: 27 blk (floor 18.9, stretch 35.1)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 9: 1.8 sack (worst OK 2.5, stretch 0.9)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 9: 2.7 pen (worst OK 3.8, stretch 1.3)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Body language on the sideline and after mistakes (134, 144)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -3597,6 +3932,11 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
+  - *Stats & pace:* Pancake or knockdown blocks: this game 3 (floor 2.1, stretch 3.9); season pace after game 10: 30 blk (floor 21, stretch 39)
+  - *Stats & pace:* Sacks allowed: this game 0.2 (worst OK 0.3, stretch 0.1); season pace after game 10: 2 sack (worst OK 2.8, stretch 1)
+  - *Stats & pace:* Penalties: this game 0.3 (worst OK 0.4, stretch 0.1); season pace after game 10: 3 pen (worst OK 4.2, stretch 1.5)
+  - *Stats & pace:* Assignment grade (film): hold near 85% each game (floor 77, stretch 94); the season average should stay there
   - *Look for:* Soreness versus injury: anything that changes how they move goes to the trainer (58)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -3615,6 +3955,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Effort to the whistle, especially on plays away from them: scouts notice (33)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -3635,6 +3977,8 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
+  - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Look for:* Pre-snap communication: calls, checks, a voice teammates follow (49)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -3661,6 +4005,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3682,6 +4027,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -3702,6 +4048,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3725,6 +4072,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -3745,6 +4093,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Body weight trending slowly and leanly, not crash changes (9)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3764,6 +4113,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Hamstring, groin, neck and shoulder work on the schedule (10, 28)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -3782,6 +4132,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Mobility done daily: ankles, hips, upper back (8)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3803,6 +4154,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Movement-screen asymmetries being worked on, not ignored (22)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -3823,6 +4175,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Lifting with clean form and tempo, no ego loads (19)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3842,6 +4195,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sleeping 8.5-9.5 hours and eating breakfast every day (136, 138)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -3867,6 +4221,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3884,6 +4239,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -3901,6 +4257,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3922,6 +4279,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -3943,6 +4301,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3961,6 +4320,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -3978,6 +4338,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -3995,6 +4356,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -4015,6 +4377,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4041,6 +4404,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Weight gain steady and lean (9)
@@ -4060,6 +4424,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4080,6 +4445,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Weight gain steady and lean (9)
@@ -4098,6 +4464,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Strength rising while technique stays clean (hang clean, trap-bar deadlift, RDL) (5, 6)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4120,6 +4487,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Sprint mechanics: shin angle, arm drive, no overstriding (3)
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Weight gain steady and lean (9)
@@ -4140,6 +4508,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Single-leg strength and quality of change of direction (7, 20)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4160,6 +4529,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Track-season results, if they run, logged as verified data (4)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Weight gain steady and lean (9)
@@ -4179,6 +4549,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Protein and water on practice days (137, 139, 140)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Low back and knees: no ego lifting (19)
@@ -4196,6 +4567,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Deload weeks honoured instead of skipped (21)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Weight gain steady and lean (9)
@@ -4221,6 +4593,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Length and frame (11)
@@ -4243,6 +4616,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Communicating line calls (49)
@@ -4268,6 +4642,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Introduces self to coaches with name, grad year and school, then a thank-you within 24 hours (119, 120)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Length and frame (11)
@@ -4291,6 +4666,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Technique holding up late in the day when tired
   - *Look for:* Get-off with no false step (34)
   - *Look for:* Communicating line calls (49)
@@ -4311,6 +4687,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Verified numbers recorded and added to the profile (75)
   - *Look for:* Pass sets: kick slide or vertical, anchor without lunging (46)
   - *Look for:* Length and frame (11)
@@ -4332,6 +4709,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Overtraining flags: sleep dropping, resting heart rate up, speed slipping
   - *Look for:* Hands: punch inside the frame, reset (37)
   - *Look for:* Communicating line calls (49)
@@ -4352,6 +4730,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Arriving rested: speed and jump holding, not slipping (21)
   - *Look for:* Pad level and knee bend (27)
   - *Look for:* Length and frame (11)
@@ -4371,6 +4750,7 @@ Pace shown on weekly lines: Wt and 40 (the median for athletes who go on to D1 t
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Look for:* Front of the line every rep at camps (118)
   - *Look for:* Finishes blocks to the whistle (57)
   - *Look for:* Communicating line calls (49)
