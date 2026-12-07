@@ -175,6 +175,7 @@ lines.push('', '## What to do with the ratings', '',
   '3. **Size, speed and the measurables** change slowly: raise them with the trainer and the training blocks (`02`), and check them against the weekly ranges.',
   '4. **Mental and academic rows** go to the sleep and mind plan (`02`), the tutor plan (`03`) and the coach.',
   '5. **Do not chase one row at the cost of another:** for example no QB bench numbers, no loss of hip mobility for a DB, no kicking volume that hurts the leg (`02` gym guardrails).', '',
+  '6. **The weekly plan trains these rows.** Every week in `roadmap/<POS>.md` and on both pages has a **Skill training** block: two skills a week, three short sessions with dates (two in season), a priority rule that puts your lowest-rated rows first, and film of the same angle to compare. Drills are in `tools/skilltrain.js`; session lengths are plan rules.', '',
   'Source: `tools/gen_skills.js`. Rebuild with `node tools/gen_skills.js`.');
 fs.writeFileSync(path.join(root, '12-what-makes-a-good-player.md'), lines.join('\n') + '\n');
 fs.writeFileSync(path.join(root, 'trackers', 'skills.csv'), csv.join('\n') + '\n');

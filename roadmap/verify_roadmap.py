@@ -72,6 +72,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         STS = {}
         RCS = {}
         DDS = {}
+        TTS = {}
         items = {}  # week -> list of following sub-lines text
         lines = check.split('\n')
         for idx, line in enumerate(lines):
@@ -122,6 +123,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
                 if lines[k7].startswith('  - *Day by day:* '): dds.append(lines[k7][len('  - *Day by day:* '):])
                 k7 += 1
             DDS[(grade, a)] = dds
+            tts = []
+            k8 = idx + 1
+            while k8 < len(lines) and lines[k8].startswith('  - '):
+                if lines[k8].startswith('  - *Skill training:* '): tts.append(lines[k8][len('  - *Skill training:* '):])
+                k8 += 1
+            TTS[(grade, a)] = tts
             ACS[(grade, a)] = acs
             items[a] = (line, subs, b, looks)
         if sorted(seen) != list(range(1, 53)): fail(f'{pos} g{grade}: checklist covers {len(seen)} weeks, dupes/gaps present')
@@ -149,6 +156,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             if STS.get((grade, w)) != SITE['pos'][pos]['stat'][f'{grade}|{w}'] or not STS.get((grade, w)): fail(f'{pos} g{grade} wk{w}: stats bullets differ from site data')
             if RCS.get((grade, w)) != SITE['pos'][pos]['recruit'][f'{grade}|{w}'] or len(RCS.get((grade, w), [])) < 3: fail(f'{pos} g{grade} wk{w}: contacts-and-film bullets differ from site data')
             if DDS.get((grade, w)) != SITE['days'][f'{grade}|{w}'] or len(DDS.get((grade, w), [])) < 8: fail(f'{pos} g{grade} wk{w}: day-by-day bullets differ from site data')
+            if TTS.get((grade, w)) != SITE['pos'][pos]['train'][f'{grade}|{w}'] or len(TTS.get((grade, w), [])) < 2: fail(f'{pos} g{grade} wk{w}: skill-training bullets differ from site data')
             if items[w][3] != x[-1] or not x[-1]: fail(f'{pos} g{grade} wk{w}: look-for bullets differ from site data')
         # 5. scorecard
         for r in [x for x in grows if x['test_week']]:

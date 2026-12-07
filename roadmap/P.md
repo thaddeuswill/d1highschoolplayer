@@ -59,6 +59,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Aug 8: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -92,6 +96,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Aug 15: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -124,6 +132,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Aug 22: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -157,6 +169,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Aug 29: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -190,6 +206,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Sep 5: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -228,6 +248,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Sep 12: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -263,6 +287,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Sep 19: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -299,6 +327,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Sep 26: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -334,6 +366,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Oct 3: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -372,6 +408,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Oct 10: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -407,6 +447,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Oct 17: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -443,6 +487,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Oct 24: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -478,6 +526,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Oct 31: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -513,6 +565,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Nov 7: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -549,6 +605,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Nov 14: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -584,6 +644,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Nov 21: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -626,6 +690,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Nov 24: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -659,6 +728,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 1: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -692,6 +766,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 8: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -729,6 +808,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -763,6 +845,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 22: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -798,6 +886,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 29: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -829,6 +922,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 5: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -861,6 +959,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 12: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -895,6 +998,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Directional control: target punts to the sideline and inside the 20: log hits
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -927,6 +1032,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 26: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -966,6 +1076,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 2: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -998,6 +1113,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 9: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -1029,6 +1149,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 16: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -1062,6 +1187,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1097,6 +1224,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 2: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -1129,6 +1261,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 9: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -1162,6 +1299,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 16: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -1195,6 +1337,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 23: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -1228,6 +1375,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1266,6 +1415,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -1300,6 +1452,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 13: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -1337,6 +1495,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 20: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -1369,6 +1532,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 27: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -1404,6 +1572,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 4: one short skill session (10 minutes): Directional control: target punts to the sideline and inside the 20: log hits
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1438,6 +1608,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 11: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu May 13: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -1475,6 +1650,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 18: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu May 20: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -1508,6 +1688,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 25: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu May 27: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -1540,6 +1725,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 1: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -1579,6 +1769,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -1613,6 +1805,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 15: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -1651,6 +1848,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -1686,6 +1886,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 29: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -1722,6 +1928,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 6: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -1757,6 +1968,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -1789,6 +2002,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 20: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -1821,6 +2039,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 27: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -1939,6 +2162,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Aug 8: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -1973,6 +2200,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Aug 15: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -2007,6 +2238,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Aug 22: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -2042,6 +2277,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Aug 29: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -2078,6 +2317,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Sep 5: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2120,6 +2363,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Sep 12: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2156,6 +2403,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Sep 19: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2193,6 +2444,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Sep 26: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2229,6 +2484,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Oct 3: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2269,6 +2528,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Oct 10: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2307,6 +2570,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Oct 17: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2345,6 +2612,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Oct 24: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2381,6 +2652,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Oct 31: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2417,6 +2692,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Nov 7: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -2454,6 +2733,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Nov 14: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -2490,6 +2773,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Nov 21: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -2534,6 +2821,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Nov 24: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -2571,6 +2863,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 1: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -2609,6 +2906,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 8: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -2650,6 +2952,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -2688,6 +2993,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 22: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -2726,6 +3037,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 29: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -2763,6 +3079,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 5: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -2799,6 +3120,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 12: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -2836,6 +3162,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Operation time: stopwatch from snap to kick with the snapper
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -2871,6 +3199,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 26: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -2915,6 +3248,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 2: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -2951,6 +3289,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 9: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -2986,6 +3329,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 16: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -3024,6 +3372,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Hang time: stopwatch hang-time set: log it each session
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -3065,6 +3415,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 2: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -3101,6 +3456,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 9: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -3137,6 +3497,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 16: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -3172,6 +3537,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 23: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -3209,6 +3579,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Drop: drop-only drill without a kick: same height and angle every time
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -3252,6 +3624,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -3289,6 +3664,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 13: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -3330,6 +3711,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 20: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -3366,6 +3752,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 27: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -3404,6 +3795,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 4: one short skill session (10 minutes): Operation time: stopwatch from snap to kick with the snapper
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -3442,6 +3835,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 11: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu May 13: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -3483,6 +3881,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 18: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu May 20: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -3520,6 +3923,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 25: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu May 27: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -3556,6 +3964,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 1: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -3599,6 +4012,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Hang time: stopwatch hang-time set: log it each session
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -3636,6 +4051,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 15: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -3683,6 +4103,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -3725,6 +4148,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 29: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -3768,6 +4197,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 6: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -3809,6 +4243,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Drop: drop-only drill without a kick: same height and angle every time
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -3844,6 +4280,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 20: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -3878,6 +4319,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 27: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -4001,6 +4447,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Aug 8: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -4036,6 +4486,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Aug 15: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -4071,6 +4525,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Aug 22: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -4107,6 +4565,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Aug 29: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -4144,6 +4606,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Sep 5: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4187,6 +4653,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Sep 12: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4224,6 +4694,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Sep 19: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4262,6 +4736,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Sep 26: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4299,6 +4777,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Oct 3: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4340,6 +4822,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Oct 10: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4379,6 +4865,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Oct 17: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4418,6 +4908,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Oct 24: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4455,6 +4949,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Oct 31: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4492,6 +4990,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Nov 7: after game film, one coaching point for Hang time: stopwatch hang-time set: log it each session (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -4530,6 +5032,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Nov 14: after game film, one coaching point for Operation time: stopwatch from snap to kick with the snapper (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -4567,6 +5073,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Nov 21: after game film, one coaching point for Drop: drop-only drill without a kick: same height and angle every time (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -4612,6 +5122,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Nov 24: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -4650,6 +5165,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 1: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -4689,6 +5209,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 8: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -4730,6 +5255,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -4768,6 +5296,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 22: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -4807,6 +5341,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 29: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -4844,6 +5383,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 5: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -4880,6 +5424,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 12: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -4917,6 +5466,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -4953,6 +5504,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 26: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -4997,6 +5553,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 2: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -5033,6 +5594,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 9: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -5068,6 +5634,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 16: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -5107,6 +5678,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Directional control: target punts to the sideline and inside the 20: log hits
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -5148,6 +5721,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 2: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -5184,6 +5762,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 9: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -5220,6 +5803,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 16: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -5256,6 +5844,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 23: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -5293,6 +5886,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -5337,6 +5932,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Late-bloomer protocol check (147): no offers by junior spring is common; extend the plan to a senior summer and the PWO, FCS or D2 path (06 T4)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -5375,6 +5973,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 13: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -5417,6 +6021,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 20: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -5453,6 +6062,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 27: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -5491,6 +6105,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 4: one short skill session (10 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -5530,6 +6146,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 11: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu May 13: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -5572,6 +6193,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 18: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu May 20: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -5608,6 +6234,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 25: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu May 27: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -5644,6 +6275,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 1: skill session 1 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Foot contact then Hang time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -5688,6 +6324,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Directional control: target punts to the sideline and inside the 20: log hits
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -5726,6 +6364,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 15: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -5773,6 +6416,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -5815,6 +6461,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 29: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -5858,6 +6510,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 6: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -5899,6 +6556,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Foot contact and Hang time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -5934,6 +6593,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Directional control and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 20: skill session 1 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Directional control then Operation time; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -5968,6 +6632,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Pressure routine and Drop. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 27: skill session 1 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Pressure routine then Drop; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Punt average 40 yd; Net punt average 36 yd; Punts inside the 20 35%; Punts blocked 0
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -6091,6 +6760,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Aug 8: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6127,6 +6800,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Aug 15: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6161,6 +6838,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Aug 22: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6197,6 +6878,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Aug 29: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6235,6 +6920,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Sep 5: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6278,6 +6967,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Sep 12: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6316,6 +7009,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Sep 19: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6355,6 +7052,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Sep 26: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6393,6 +7094,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Oct 3: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6435,6 +7140,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Oct 10: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6474,6 +7183,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Oct 17: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6514,6 +7227,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Oct 24: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6552,6 +7269,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Oct 31: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6589,6 +7310,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Nov 7: after game film, one coaching point for Directional control: target punts to the sideline and inside the 20: log hits (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Punt average: hold near 40 yd each game (floor 36, stretch 44); the season average should stay there
   - *Stats & pace:* Net punt average: hold near 36 yd each game (floor 32.4, stretch 39.6); the season average should stay there
@@ -6627,6 +7352,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Same wake time every day, weekends included (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Nov 14: after game film, one coaching point for Pressure routine: practice your routine under a simulated rush, then reset after a miss (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -6665,6 +7394,10 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* After a loss or a bad game: wait 24 hours before judging it, grade the film on Monday, then reset (144)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Sat Nov 21: after game film, one coaching point for Foot contact: foot-contact drill into a net: same part of the foot, clean spiral (10 minutes)
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -6711,6 +7444,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Nov 24: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -6748,6 +7486,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 1: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -6787,6 +7530,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 8: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -6827,6 +7575,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -6864,6 +7615,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 22: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -6902,6 +7659,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Dec 29: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -6938,6 +7700,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 5: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -6974,6 +7741,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 12: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -7010,6 +7782,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Drop: drop-only drill without a kick: same height and angle every time
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -7045,6 +7819,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jan 26: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -7087,6 +7866,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Wellbeing check: if low mood, loss of interest, constant worry or poor sleep lasts more than 2 weeks, tell a parent and the school counselor or doctor. In the US, call or text 988 any time for crisis support
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 2: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -7122,6 +7906,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 9: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -7157,6 +7946,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 16: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -7195,6 +7989,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Operation time: stopwatch from snap to kick with the snapper
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -7232,6 +8028,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 2: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -7268,6 +8069,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 9: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -7301,6 +8107,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 16: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -7334,6 +8145,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 23: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -7370,6 +8186,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Hang time: stopwatch hang-time set: log it each session
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -7413,6 +8231,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -7447,6 +8268,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Short on school nights? Take a 20-30 minute nap in the afternoon, not later (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 13: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -7483,6 +8310,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 20: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -7515,6 +8347,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Apr 27: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -7551,6 +8388,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 4: one short skill session (10 minutes): Drop: drop-only drill without a kick: same height and angle every time
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -7586,6 +8425,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Short memory after a mistake: name it, fix the cue, move on in under 10 seconds (144)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 11: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu May 13: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -7622,6 +8466,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Exam weeks: protect sleep first; an extra hour of sleep beats late cramming
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 18: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu May 20: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -7656,6 +8505,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sleep target 8.5-9.5 hours a night; log the hours each morning (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue May 25: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu May 27: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -7688,6 +8542,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Phone charges outside the bedroom tonight and every night (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 1: skill session 1 (15 minutes): Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Directional control: target punts to the sideline and inside the 20: log hits
+  - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Hang time then Directional control; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -7728,6 +8587,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Operation time: stopwatch from snap to kick with the snapper
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -7764,6 +8625,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Circle check: spend time with people who push grades, effort and honesty; limit the rest (145)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 15: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -7807,6 +8673,9 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Process goal for the week: pick one thing controllable (effort, a technique cue, a film grade), not a result
   - *Sleep & mind:* Test week: normal bedtime the night before, no late nights all week; same warm-up and a cue word before each test rep
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Hang time: stopwatch hang-time set: log it each session
+  - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -7846,6 +8715,12 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
   - *Sleep & mind:* Recruiting patience: after emails or calls go out, check replies only at the set time; no reply in 2 weeks is normal, send one follow-up (05)
   - *Sleep & mind:* Decision stress: talk offers through with family and the coach; decide on the school, staff and degree, not on pressure (06)
+  - *Skill training:* Skill rating week: rate every row for your position in trackers/skills.csv from film and a coach (1-5); the two lowest rows that coaching can change become this block's first-priority skills, and the skill-camp target (11, 12)
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jun 29: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -7883,6 +8758,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Patience check: progress shows in 6-8 week blocks, so compare to the pace line, not to other players (146, 147)
   - *Sleep & mind:* Camp nerves: treat each camp rep as one more rep; same ritual, same cue word; introduce yourself, thank-you within 24 hours (118-120)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 6: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -7919,6 +8799,8 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Reset ritual after every play, rep or kick: breathe out, one cue word, next play (144)
   - *Sleep & mind:* Deload week: use the freed time for sleep and one full rest day, not extra work
+  - *Skill training:* Skills this week: Hang time and Directional control. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Hang time: stopwatch hang-time set: log it each session
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -7953,6 +8835,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Cool, dark room; screens off before bed (136)
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Visualize 5 minutes before bed: three clean reps of the hardest play at the position
+  - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 20: skill session 1 (15 minutes): Operation time: stopwatch from snap to kick with the snapper
+  - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Pressure routine: practice your routine under a simulated rush, then reset after a miss
+  - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -7986,6 +8873,11 @@ Pace shown on weekly lines: Punt and Hang (the median for athletes who go on to 
   - *Sleep & mind:* Sunday controllables list (5 minutes): sleep hours, lifts completed, film grades, emails sent, grades checked; one line on what to fix next week
   - *Sleep & mind:* Gratitude: thank a coach, teacher or parent in person or in writing this week (150)
   - *Sleep & mind:* One full day off from training this week, planned in advance, for recovery and for the mind (30)
+  - *Skill training:* Skills this week: Drop and Foot contact. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
+  - *Skill training:* Tue Jul 27: skill session 1 (15 minutes): Drop: drop-only drill without a kick: same height and angle every time
+  - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Foot contact: foot-contact drill into a net: same part of the foot, clean spiral
+  - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Drop then Foot contact; film one rep of each from the same angle and compare with last week; note one fix
+  - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps

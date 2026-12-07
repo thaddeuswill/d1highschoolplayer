@@ -51,6 +51,7 @@
   .look.stat{border-left-color:#d4572a;background:rgba(212,87,42,.08)}
   .look.rec{border-left-color:#1c8aa8;background:rgba(28,138,168,.08)}
   .look.day{border-left-color:#444;background:rgba(100,100,100,.09)}
+  .look.trn{border-left-color:#b8860b;background:rgba(184,134,11,.09)}
 </style>
 </head>
 <body>
@@ -256,6 +257,7 @@
   function stLoad(){try{return JSON.parse(localStorage.getItem(ST_KEY)||'{}');}catch(e){return {};}}
   function stFmt(x,d){return (+x.toFixed(d.dec===0?0:d.dec)).toString();}
   function dayBlock(grade,w){const L=((D.days||{})[grade+'|'+w])||[];return '<div class="look day"><b>Day by day this week (exact dates)</b><ul>'+L.map(x=>'<li'+(x.startsWith('DATED:')?' style="font-weight:600"':'')+'>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
+  function trBlock(pos,grade,w){const L=((D.pos[pos].train||{})[grade+'|'+w])||[];return '<div class="look trn"><b>Skill training this week</b><ul>'+L.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
   function rcBlock(pos,grade,w){const L=((D.pos[pos].recruit||{})[grade+'|'+w])||[];return '<div class="look rec"><b>Recruiting contacts, camps &amp; film this week</b><ul>'+L.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
   function stBlock(pos,grade,w){
     const PD=D.pos[pos]; const lines=(PD.stat||{})[grade+'|'+w]||[]; const SD=PD.statDefs; const gi=SD.games.indexOf(w);
@@ -292,6 +294,7 @@
     h+='</table></div>';
     h+=dayBlock(state.grade,w);
     h+=stBlock(state.pos,state.grade,w);
+    h+=trBlock(state.pos,state.grade,w);
     h+=rcBlock(state.pos,state.grade,w);
     const ac=r[r.length-4];
     const fu=r[r.length-3];

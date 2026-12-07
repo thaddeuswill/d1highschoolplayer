@@ -229,4 +229,6 @@ Every position also needs the same **common pieces** at the bottom.
 4. **Mental and academic rows** go to the sleep and mind plan (`02`), the tutor plan (`03`) and the coach.
 5. **Do not chase one row at the cost of another:** for example no QB bench numbers, no loss of hip mobility for a DB, no kicking volume that hurts the leg (`02` gym guardrails).
 
+6. **The weekly plan trains these rows.** Every week in `roadmap/<POS>.md` and on both pages has a **Skill training** block: two skills a week, three short sessions with dates (two in season), a priority rule that puts your lowest-rated rows first, and film of the same angle to compare. Drills are in `tools/skilltrain.js`; session lengths are plan rules.
+
 Source: `tools/gen_skills.js`. Rebuild with `node tools/gen_skills.js`.
