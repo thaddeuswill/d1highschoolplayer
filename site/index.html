@@ -55,6 +55,7 @@
   .look.mind{border-left-color:#7a5cc9;background:rgba(122,92,201,.08)}
   .look.stat{border-left-color:#d4572a;background:rgba(212,87,42,.08)}
   .look.rec{border-left-color:#1c8aa8;background:rgba(28,138,168,.08)}
+  .look.fit{border-left-color:#0b5fff;background:rgba(11,95,255,.07)}
   .look.day{border-left-color:#444;background:rgba(100,100,100,.09)}
   .look.trn{border-left-color:#b8860b;background:rgba(184,134,11,.09)}
   .look.xtr{border-left-color:#2a9d8f;background:rgba(42,157,143,.09)}.look.low{border-left-color:#8a6fb0;background:rgba(138,111,176,.10)}
@@ -491,6 +492,7 @@ function fit(p) {
   function stLoad(){try{return JSON.parse(localStorage.getItem(ST_KEY)||'{}');}catch(e){return {};}}
   function stFmt(x,d){return (+x.toFixed(d.dec===0?0:d.dec)).toString();}
   function dayBlock(grade,w){const L=((D.days||{})[grade+'|'+w])||[];return '<div class="look day"><b>Day by day this week (exact dates)</b><ul>'+L.map(x=>'<li'+(x.startsWith('DATED:')?' style="font-weight:600"':'')+'>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
+  function ftBlock(pos,grade,w){const L=((D.pos[pos].fit||{})[grade+'|'+w])||[];return '<div class="look fit"><b>Position fit this week</b><ul>'+L.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
   function trBlock(pos,grade,w){const L=((D.pos[pos].train||{})[grade+'|'+w])||[];return '<div class="look trn"><b>Skill training this week</b><ul>'+L.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
   function xlBlock(pos,grade,w){const e=((D.pos[pos].extra||{})[grade+'|'+w])||[],l=((D.pos[pos].lower||{})[grade+'|'+w])||[];const li=a=>a.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('');return '<div class="look xtr"><b>Extra work (optional, only if recovered)</b><ul>'+li(e)+'</ul></div><div class="look low"><b>Lower week version (same week, reduced)</b><ul>'+li(l)+'</ul></div>';}
   function rcBlock(pos,grade,w){const L=((D.pos[pos].recruit||{})[grade+'|'+w])||[];return '<div class="look rec"><b>Recruiting contacts, camps &amp; film this week</b><ul>'+L.map(x=>'<li>'+String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</li>').join('')+'</ul></div>';}
@@ -530,7 +532,7 @@ function fit(p) {
     h+='</table></div>';
     h+=dayBlock(state.grade,w);
     h+=stBlock(state.pos,state.grade,w);
-    h+=trBlock(state.pos,state.grade,w);
+    h+=trBlock(state.pos,state.grade,w);h+=ftBlock(state.pos,state.grade,w);
     h+=xlBlock(state.pos,state.grade,w);
     h+=rcBlock(state.pos,state.grade,w);
     const ac=r[r.length-4];
@@ -640,7 +642,7 @@ function fit(p) {
   }
   function fillMetric(){const sel_=$('metric');const cur=sel_.value;sel_.innerHTML=P().metrics.map(x=>`<option value="${x.id}">${x.label} (${x.unit})</option>`).join('');if(P().metrics.some(x=>x.id===cur))sel_.value=cur;else sel_.value=P().key[0];}
 
-  function decodeRoadmap(d){if(!d.enc)return d;const S=d.S,f=a=>a.map(i=>S[i]);Object.keys(d.pos).forEach(k=>{const P=d.pos[k];P.rows.forEach(r=>{for(let n=1;n<=4;n++)r[r.length-n]=f(r[r.length-n]);});['stat','recruit','train','extra','lower'].forEach(m=>Object.keys(P[m]).forEach(x=>{P[m][x]=f(P[m][x]);}));});Object.keys(d.days).forEach(x=>{d.days[x]=f(d.days[x]);});d.enc=0;d.S=null;return d;}
+  function decodeRoadmap(d){if(!d.enc)return d;const S=d.S,f=a=>a.map(i=>S[i]);Object.keys(d.pos).forEach(k=>{const P=d.pos[k];P.rows.forEach(r=>{for(let n=1;n<=4;n++)r[r.length-n]=f(r[r.length-n]);});['stat','recruit','train','fit','extra','lower'].forEach(m=>Object.keys(P[m]).forEach(x=>{P[m][x]=f(P[m][x]);}));});Object.keys(d.days).forEach(x=>{d.days[x]=f(d.days[x]);});d.enc=0;d.S=null;return d;}
   fetch('roadmap-data.json').then(r=>r.json()).then(d=>{
     D=decodeRoadmap(d); $('loading').classList.add('hide'); $('app').classList.remove('hide');
     $('pos').innerHTML=Object.keys(D.pos).map(k=>`<option value="${k}">${k} · ${D.pos[k].name}</option>`).join(''); if(!D.pos[state.pos])state.pos='WR'; $('pos').value=state.pos;

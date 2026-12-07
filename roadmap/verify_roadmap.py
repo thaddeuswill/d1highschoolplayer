@@ -17,7 +17,7 @@ if SITE.get('enc'):
     for _p in SITE['pos'].values():
         for _r in _p['rows']:
             for _n in range(1, 5): _r[-_n] = [_S[i] for i in _r[-_n]]
-        for _m in ('stat', 'recruit', 'train', 'extra', 'lower'):
+        for _m in ('stat', 'recruit', 'train', 'fit', 'extra', 'lower'):
             for _k in _p[_m]: _p[_m][_k] = [_S[i] for i in _p[_m][_k]]
     for _k in SITE['days']: SITE['days'][_k] = [_S[i] for i in SITE['days'][_k]]
 
@@ -81,6 +81,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
         RCS = {}
         DDS = {}
         TTS = {}
+        FTS = {}
         XWS = {}
         LWS = {}
         items = {}  # week -> list of following sub-lines text
@@ -139,6 +140,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
                 if lines[k8].startswith('  - *Skill training:* '): tts.append(lines[k8][len('  - *Skill training:* '):])
                 k8 += 1
             TTS[(grade, a)] = tts
+            fts = []
+            k10 = idx + 1
+            while k10 < len(lines) and lines[k10].startswith('  - '):
+                if lines[k10].startswith('  - *Position fit:* '): fts.append(lines[k10][len('  - *Position fit:* '):])
+                k10 += 1
+            FTS[(grade, a)] = fts
             xws, lws = [], []
             k9 = idx + 1
             while k9 < len(lines) and lines[k9].startswith('  - '):
@@ -174,6 +181,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'weekly', '*.csv'))):
             if RCS.get((grade, w)) != SITE['pos'][pos]['recruit'][f'{grade}|{w}'] or len(RCS.get((grade, w), [])) < 3: fail(f'{pos} g{grade} wk{w}: contacts-and-film bullets differ from site data')
             if DDS.get((grade, w)) != SITE['days'][f'{grade}|{w}'] or len(DDS.get((grade, w), [])) < 8: fail(f'{pos} g{grade} wk{w}: day-by-day bullets differ from site data')
             if TTS.get((grade, w)) != SITE['pos'][pos]['train'][f'{grade}|{w}'] or len(TTS.get((grade, w), [])) < 2: fail(f'{pos} g{grade} wk{w}: skill-training bullets differ from site data')
+            if FTS.get((grade, w)) != SITE['pos'][pos]['fit'][f'{grade}|{w}'] or not FTS.get((grade, w)): fail(f'{pos} g{grade} wk{w}: position-fit bullets differ from site data')
             crow = [c for c in grows if int(c['week']) == w][0]
             if ' | '.join(XWS.get((grade, w), [])) != crow['extra_work'] or not crow['extra_work']: fail(f'{pos} g{grade} wk{w}: extra-work bullets differ from csv')
             if ' | '.join(LWS.get((grade, w), [])) != crow['lower_week'] or not crow['lower_week']: fail(f'{pos} g{grade} wk{w}: lower-week bullets differ from csv')

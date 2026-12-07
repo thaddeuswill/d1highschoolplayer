@@ -78,6 +78,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 9: start at your best-fit position and keep a second one. Measurements this early are only about 45% reliable, so do not lock into a line spot because of size alone
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -130,6 +132,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -181,6 +184,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -233,6 +237,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -285,6 +290,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 1: 0.5 FG (floor 0.3, stretch 0.7)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -342,6 +348,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 2: 1 FG (floor 0.7, stretch 1.3)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -396,6 +403,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 3: 1.5 FG (floor 1, stretch 2)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -451,6 +459,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 4: 2 FG (floor 1.4, stretch 2.6)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -505,6 +514,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 5: 2.5 FG (floor 1.8, stretch 3.3)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -562,6 +572,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 6: 3 FG (floor 2.1, stretch 3.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -616,6 +627,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 7: 3.5 FG (floor 2.4, stretch 4.5)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -671,6 +683,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 8: 4 FG (floor 2.8, stretch 5.2)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -725,6 +738,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 9: 4.5 FG (floor 3.1, stretch 5.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -779,6 +793,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.5 (floor 0.3, stretch 0.7); season pace after game 10: 5 FG (floor 3.5, stretch 6.5)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -834,6 +849,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -888,6 +904,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -950,6 +967,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -1001,6 +1019,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -1052,6 +1071,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -1104,6 +1124,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Pressure routine and Approach and plant. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 9 --week 20 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -1159,6 +1181,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -1214,6 +1237,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -1265,6 +1289,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -1317,6 +1342,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -1365,6 +1391,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Kickoffs and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -1417,6 +1444,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -1476,6 +1504,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -1528,6 +1557,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -1579,6 +1609,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -1626,6 +1657,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1681,6 +1713,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -1733,6 +1766,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -1786,6 +1820,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -1839,6 +1874,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -1886,6 +1922,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pressure routine and Approach and plant. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1939,6 +1976,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 9 --week 36 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -1994,6 +2033,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -2051,6 +2091,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -2103,6 +2144,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -2153,6 +2195,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Kickoffs and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -2205,6 +2248,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -2260,6 +2304,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -2313,6 +2358,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -2365,6 +2411,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -2418,6 +2465,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -2473,6 +2521,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -2527,6 +2576,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Pressure routine and Approach and plant. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 9 --week 47 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -2584,6 +2635,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -2641,6 +2693,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -2690,6 +2743,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pressure routine and Approach and plant. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -2742,6 +2796,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -2794,6 +2849,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Field goals made 7.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -2931,6 +2987,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 10: re-run the fit after every test week and build 2-3 clips or reps at the second position (about 60% reliable)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -2984,6 +3042,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3037,6 +3096,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3091,6 +3151,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3146,6 +3207,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 1: 0.8 FG (floor 0.5, stretch 1)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3207,6 +3269,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 2: 1.5 FG (floor 1, stretch 2)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3262,6 +3325,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 3: 2.3 FG (floor 1.6, stretch 2.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3318,6 +3382,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 4: 3 FG (floor 2.1, stretch 3.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3373,6 +3438,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 5: 3.8 FG (floor 2.6, stretch 4.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3432,6 +3498,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 6: 4.5 FG (floor 3.1, stretch 5.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3489,6 +3556,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 7: 5.3 FG (floor 3.7, stretch 6.8)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3546,6 +3614,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 8: 6 FG (floor 4.2, stretch 7.8)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3601,6 +3670,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 9: 6.8 FG (floor 4.7, stretch 8.8)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3656,6 +3726,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.8 (floor 0.5, stretch 1); season pace after game 10: 7.5 FG (floor 5.2, stretch 9.8)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -3712,6 +3783,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -3767,6 +3839,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -3831,6 +3904,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -3886,6 +3960,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -3942,6 +4017,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -3998,6 +4074,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Approach and plant and Contact and follow-through. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 10 --week 20 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -4057,6 +4135,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -4115,6 +4194,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -4172,6 +4252,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -4228,6 +4309,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -4279,6 +4361,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -4334,6 +4417,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -4398,6 +4482,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -4454,6 +4539,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -4509,6 +4595,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -4561,6 +4648,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -4622,6 +4710,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -4678,6 +4767,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -4734,6 +4824,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -4789,6 +4880,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -4840,6 +4932,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Approach and plant and Contact and follow-through. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -4898,6 +4991,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 10 --week 36 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -4956,6 +5051,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -5017,6 +5113,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -5073,6 +5170,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -5126,6 +5224,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -5182,6 +5281,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -5241,6 +5341,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -5298,6 +5399,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -5354,6 +5456,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -5411,6 +5514,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -5469,6 +5573,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -5532,6 +5637,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Approach and plant and Contact and follow-through. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 10 --week 47 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -5596,6 +5703,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -5660,6 +5768,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -5715,6 +5824,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Approach and plant and Contact and follow-through. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -5770,6 +5880,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -5824,6 +5935,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Field goals made 9.5; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -5966,6 +6078,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 11 is the recruiting year: stay put unless two test weeks in a row agree AND a coach supports it, because a switch costs reps and film
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6020,6 +6134,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6074,6 +6189,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6129,6 +6245,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6185,6 +6302,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 1: 0.9 FG (floor 0.7, stretch 1.2)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6247,6 +6365,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 2: 1.9 FG (floor 1.3, stretch 2.5)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6303,6 +6422,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 3: 2.8 FG (floor 2, stretch 3.7)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6360,6 +6480,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 4: 3.8 FG (floor 2.7, stretch 4.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6416,6 +6537,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 5: 4.8 FG (floor 3.3, stretch 6.2)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6476,6 +6598,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 6: 5.7 FG (floor 4, stretch 7.4)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6534,6 +6657,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 7: 6.6 FG (floor 4.7, stretch 8.6)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6592,6 +6716,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 8: 7.6 FG (floor 5.3, stretch 9.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6648,6 +6773,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 9: 8.5 FG (floor 6, stretch 11.1)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6704,6 +6830,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Field goals made: this game 0.9 (floor 0.7, stretch 1.2); season pace after game 10: 9.5 FG (floor 6.6, stretch 12.3)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -6761,6 +6888,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Operation time: stopwatch with the holder and snapper: snap to kick on time (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -6817,6 +6945,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -6882,6 +7011,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -6938,6 +7068,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -6995,6 +7126,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -7051,6 +7183,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 11 --week 20 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -7110,6 +7244,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -7169,6 +7304,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -7226,6 +7362,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -7282,6 +7419,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -7333,6 +7471,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pressure routine and Approach and plant. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -7389,6 +7528,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -7453,6 +7593,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -7509,6 +7650,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -7564,6 +7706,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -7617,6 +7760,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Kickoffs and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -7678,6 +7822,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -7734,6 +7879,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -7790,6 +7936,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -7846,6 +7993,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -7897,6 +8045,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -7956,6 +8105,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Kickoffs and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 11 --week 36 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -8015,6 +8166,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -8077,6 +8229,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -8133,6 +8286,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -8186,6 +8340,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pressure routine and Approach and plant. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -8243,6 +8398,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -8303,6 +8459,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -8359,6 +8516,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -8415,6 +8573,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Contact and follow-through then Distance and accuracy; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -8473,6 +8632,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Kickoffs and Operation time. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -8532,6 +8692,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -8595,6 +8756,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 11 --week 47 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -8659,6 +8822,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -8723,6 +8887,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -8778,6 +8943,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Contact and follow-through and Distance and accuracy. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -8833,6 +8999,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Kickoffs then Operation time; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -8887,6 +9054,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Pressure routine then Approach and plant; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Field goals made 10; Field-goal % 75%; Extra-point % 95%; Kickoff touchback % 60%
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -9029,6 +9197,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 12: do not change positions unless a college staff asks for it; they recruit the film they have seen
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9084,6 +9254,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9137,6 +9308,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9192,6 +9364,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9249,6 +9422,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 1: 1 FG (floor 0.7, stretch 1.3)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9311,6 +9485,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 2: 2 FG (floor 1.4, stretch 2.6)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9368,6 +9543,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 3: 3 FG (floor 2.1, stretch 3.9)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9426,6 +9602,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 4: 4 FG (floor 2.8, stretch 5.2)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9483,6 +9660,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 5: 5 FG (floor 3.5, stretch 6.5)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9544,6 +9722,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 6: 6 FG (floor 4.2, stretch 7.8)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9602,6 +9781,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 7: 7 FG (floor 4.9, stretch 9.1)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9661,6 +9841,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 8: 8 FG (floor 5.6, stretch 10.4)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9718,6 +9899,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 9: 9 FG (floor 6.3, stretch 11.7)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9774,6 +9956,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Kickoffs: kickoff set: hang time and direction, log touchbacks (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Field goals made: this game 1 (floor 0.7, stretch 1.3); season pace after game 10: 10 FG (floor 7, stretch 13)
   - *Stats & pace:* Field-goal %: hold near 75% each game (floor 68, stretch 83); the season average should stay there
@@ -9831,6 +10014,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Pressure routine: practice your breath, cue word and routine with a consequence, then reset (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -9888,6 +10072,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Contact and follow-through: contact drill into a net: same contact point, full leg swing through (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -9954,6 +10139,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -10009,6 +10195,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -10066,6 +10253,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -10121,6 +10309,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 12 --week 20 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -10179,6 +10369,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -10237,6 +10428,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -10293,6 +10485,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -10349,6 +10542,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -10399,6 +10593,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Approach and plant and Contact and follow-through. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -10454,6 +10649,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -10516,6 +10712,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -10571,6 +10768,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -10626,6 +10824,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -10678,6 +10877,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -10735,6 +10935,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -10791,6 +10992,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -10844,6 +11046,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -10897,6 +11100,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -10947,6 +11151,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -11005,6 +11210,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Operation time: stopwatch with the holder and snapper: snap to kick on time
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 12 --week 36 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -11060,6 +11267,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -11116,6 +11324,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -11168,6 +11377,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -11219,6 +11429,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Approach and plant and Contact and follow-through. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Approach and plant: mark the approach steps with tape, same angle and plant foot every kick; film the feet
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -11272,6 +11483,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -11326,6 +11538,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -11380,6 +11593,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -11432,6 +11646,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Kickoffs: kickoff set: hang time and direction, log touchbacks
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Distance and accuracy then Kickoffs; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -11486,6 +11701,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Operation time and Pressure routine. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Operation time: stopwatch with the holder and snapper: snap to kick on time
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -11543,6 +11759,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -11602,6 +11819,8 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 12 --week 47 --current K) and write down the best-fit position and how many times better it is than K
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -11663,6 +11882,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -11721,6 +11941,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on P work (P are the usual moves from K) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -11771,6 +11992,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Distance and accuracy and Kickoffs. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Distance and accuracy: a 10-kick routine from the same spots: log makes and misses in the stat tracker
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -11825,6 +12047,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Pressure routine: practice your breath, cue word and routine with a consequence, then reset
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Operation time then Pressure routine; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -11878,6 +12101,7 @@ Pace shown on weekly lines: FG range and FG% (the median for athletes who go on 
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Contact and follow-through: contact drill into a net: same contact point, full leg swing through
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Approach and plant then Contact and follow-through; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put K first on the title card of your film and list your second position (P) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps

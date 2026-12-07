@@ -86,6 +86,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 9: start at your best-fit position and keep a second one. Measurements this early are only about 45% reliable, so do not lock into a line spot because of size alone
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -138,6 +140,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -189,6 +192,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'8.5" and 153 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -241,6 +245,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -293,6 +298,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 1: 105 yd (floor 74, stretch 137)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 1: 1 TD (floor 0.7, stretch 1.3)
@@ -351,6 +357,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 2: 210 yd (floor 147, stretch 273)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 2: 2 TD (floor 1.4, stretch 2.6)
@@ -406,6 +413,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'8.5" and 154 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 3: 315 yd (floor 221, stretch 410)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 3: 3 TD (floor 2.1, stretch 3.9)
@@ -462,6 +470,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 4: 420 yd (floor 294, stretch 546)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 4: 4 TD (floor 2.8, stretch 5.2)
@@ -517,6 +526,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 5: 525 yd (floor 368, stretch 683)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 5: 5 TD (floor 3.5, stretch 6.5)
@@ -575,6 +585,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 6: 630 yd (floor 441, stretch 819)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 6: 6 TD (floor 4.2, stretch 7.8)
@@ -630,6 +641,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'8.5" and 154 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 7: 735 yd (floor 515, stretch 956)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 7: 7 TD (floor 4.9, stretch 9.1)
@@ -686,6 +698,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 8: 840 yd (floor 588, stretch 1092)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 8: 8 TD (floor 5.6, stretch 10.4)
@@ -741,6 +754,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 9: 945 yd (floor 662, stretch 1229)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 9: 9 TD (floor 6.3, stretch 11.7)
@@ -796,6 +810,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 50% for totals in grade 9; rates are not scaled
   - *Stats & pace:* Passing yards: this game 105 (floor 74, stretch 137); season pace after game 10: 1050 yd (floor 735, stretch 1365)
   - *Stats & pace:* Passing TD: this game 1 (floor 0.7, stretch 1.3); season pace after game 10: 10 TD (floor 7, stretch 13)
@@ -852,6 +867,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'8.5" and 154 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -906,6 +922,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -968,6 +985,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -1019,6 +1037,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -1070,6 +1089,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9" and 155 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -1122,6 +1142,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Pre-snap reading and Ball security and risk. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 9 --week 20 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -1177,6 +1199,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -1232,6 +1255,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -1283,6 +1307,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9" and 155 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -1335,6 +1360,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -1383,6 +1409,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Drop and footwork and Accuracy at three levels. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -1435,6 +1462,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -1494,6 +1522,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9" and 156 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -1546,6 +1575,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -1597,6 +1627,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -1644,6 +1675,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pocket presence and Pre-snap reading. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1699,6 +1731,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9" and 157 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -1751,6 +1784,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -1804,6 +1838,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -1857,6 +1892,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -1904,6 +1940,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Throwing base and delivery and Drop and footwork. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9" and 158 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -1957,6 +1994,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Accuracy at three levels and Off-platform and on-the-move throws. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 9 --week 36 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -2012,6 +2051,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -2069,6 +2109,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -2121,6 +2162,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9.5" and 159 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -2171,6 +2213,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Off-platform and on-the-move throws and Pocket presence. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -2223,6 +2266,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -2278,6 +2322,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -2331,6 +2376,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9.5" and 160 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -2383,6 +2429,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -2436,6 +2483,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Ball security and risk and Throwing base and delivery. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -2491,6 +2539,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -2545,6 +2594,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Off-platform and on-the-move throws and Pocket presence. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 9 --week 47 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -2602,6 +2653,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -2659,6 +2711,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -2708,6 +2761,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Accuracy at three levels and Off-platform and on-the-move throws. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -2760,6 +2814,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'9.5" and 162 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -2812,6 +2867,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 10, 10 games): Passing yards 1575; Passing TD 15; Completion % 62%; Interceptions thrown 5.2; Rushing yards 188
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -2955,6 +3011,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 10: re-run the fit after every test week and build 2-3 clips or reps at the second position (about 60% reliable)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3008,6 +3066,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 163 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3061,6 +3120,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3115,6 +3175,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -3170,6 +3231,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 1: 158 yd (floor 110, stretch 205)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 1: 1.5 TD (floor 1, stretch 2)
@@ -3232,6 +3294,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 164 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 2: 315 yd (floor 221, stretch 410)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 2: 3 TD (floor 2.1, stretch 3.9)
@@ -3288,6 +3351,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 3: 473 yd (floor 331, stretch 614)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 3: 4.5 TD (floor 3.1, stretch 5.9)
@@ -3345,6 +3409,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 4: 630 yd (floor 441, stretch 819)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 4: 6 TD (floor 4.2, stretch 7.8)
@@ -3401,6 +3466,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 5: 788 yd (floor 551, stretch 1024)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 5: 7.5 TD (floor 5.2, stretch 9.8)
@@ -3461,6 +3527,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 164 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 6: 945 yd (floor 662, stretch 1229)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 6: 9 TD (floor 6.3, stretch 11.7)
@@ -3519,6 +3586,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 7: 1103 yd (floor 772, stretch 1433)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 7: 10.5 TD (floor 7.3, stretch 13.7)
@@ -3577,6 +3645,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 8: 1260 yd (floor 882, stretch 1638)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 8: 12 TD (floor 8.4, stretch 15.6)
@@ -3633,6 +3702,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 9: 1418 yd (floor 992, stretch 1843)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 9: 13.5 TD (floor 9.4, stretch 17.6)
@@ -3689,6 +3759,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 164 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 75% for totals in grade 10; rates are not scaled
   - *Stats & pace:* Passing yards: this game 158 (floor 110, stretch 205); season pace after game 10: 1575 yd (floor 1103, stretch 2048)
   - *Stats & pace:* Passing TD: this game 1.5 (floor 1, stretch 2); season pace after game 10: 15 TD (floor 10.5, stretch 19.5)
@@ -3746,6 +3817,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -3801,6 +3873,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -3865,6 +3938,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -3920,6 +3994,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 165 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -3976,6 +4051,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -4032,6 +4108,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Ball security and risk and Throwing base and delivery. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 10 --week 20 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -4091,6 +4169,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -4149,6 +4228,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 165 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -4206,6 +4286,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -4262,6 +4343,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -4313,6 +4395,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Accuracy at three levels and Off-platform and on-the-move throws. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -4368,6 +4451,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 166 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -4432,6 +4516,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -4488,6 +4573,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -4543,6 +4629,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -4595,6 +4682,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pre-snap reading and Ball security and risk. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10" and 167 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -4656,6 +4744,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -4712,6 +4801,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -4768,6 +4858,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -4823,6 +4914,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10.5" and 168 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -4874,6 +4966,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Drop and footwork and Accuracy at three levels. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -4932,6 +5025,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Off-platform and on-the-move throws and Pocket presence. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 10 --week 36 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -4990,6 +5085,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -5051,6 +5147,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10.5" and 169 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -5107,6 +5204,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -5160,6 +5258,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pocket presence and Pre-snap reading. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -5216,6 +5315,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -5275,6 +5375,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10.5" and 170 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -5332,6 +5433,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -5388,6 +5490,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -5445,6 +5548,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Throwing base and delivery and Drop and footwork. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -5503,6 +5607,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'10.5" and 171 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -5566,6 +5671,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Pocket presence and Pre-snap reading. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 10 --week 47 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -5630,6 +5737,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -5694,6 +5802,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -5749,6 +5858,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Off-platform and on-the-move throws and Pocket presence. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 172 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -5804,6 +5914,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -5858,6 +5969,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 11, 10 games): Passing yards 1995; Passing TD 19; Completion % 62%; Interceptions thrown 6.6; Rushing yards 238
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -6006,6 +6118,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 11 is the recruiting year: stay put unless two test weeks in a row agree AND a coach supports it, because a switch costs reps and film
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 174 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6060,6 +6174,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6114,6 +6229,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6169,6 +6285,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -6225,6 +6342,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 174 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 1: 200 yd (floor 140, stretch 259)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 1: 1.9 TD (floor 1.3, stretch 2.5)
@@ -6288,6 +6406,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 2: 399 yd (floor 279, stretch 519)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 2: 3.8 TD (floor 2.7, stretch 4.9)
@@ -6345,6 +6464,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 3: 599 yd (floor 419, stretch 778)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 3: 5.7 TD (floor 4, stretch 7.4)
@@ -6403,6 +6523,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 4: 798 yd (floor 559, stretch 1037)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 4: 7.6 TD (floor 5.3, stretch 9.9)
@@ -6460,6 +6581,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 174 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 5: 998 yd (floor 698, stretch 1297)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 5: 9.5 TD (floor 6.6, stretch 12.3)
@@ -6521,6 +6643,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 6: 1197 yd (floor 838, stretch 1556)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 6: 11.4 TD (floor 8, stretch 14.8)
@@ -6580,6 +6703,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 7: 1397 yd (floor 978, stretch 1815)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 7: 13.3 TD (floor 9.3, stretch 17.3)
@@ -6639,6 +6763,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 8: 1596 yd (floor 1117, stretch 2075)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 8: 15.2 TD (floor 10.6, stretch 19.8)
@@ -6696,6 +6821,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 175 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 9: 1796 yd (floor 1257, stretch 2334)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 9: 17.1 TD (floor 12, stretch 22.2)
@@ -6753,6 +6879,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 95% for totals in grade 11; rates are not scaled
   - *Stats & pace:* Passing yards: this game 200 (floor 140, stretch 259); season pace after game 10: 1995 yd (floor 1396, stretch 2594)
   - *Stats & pace:* Passing TD: this game 1.9 (floor 1.3, stretch 2.5); season pace after game 10: 19 TD (floor 13.3, stretch 24.7)
@@ -6811,6 +6938,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -6867,6 +6995,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -6932,6 +7061,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 175 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -6988,6 +7118,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -7045,6 +7176,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -7101,6 +7233,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Throwing base and delivery and Drop and footwork. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 11 --week 20 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -7160,6 +7294,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -7219,6 +7354,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -7276,6 +7412,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -7332,6 +7469,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -7383,6 +7521,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Off-platform and on-the-move throws and Pocket presence. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11" and 176 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -7439,6 +7578,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -7503,6 +7643,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -7559,6 +7700,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -7614,6 +7756,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11.5" and 176 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -7667,6 +7810,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Ball security and risk and Throwing base and delivery. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -7728,6 +7872,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -7784,6 +7929,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -7840,6 +7986,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11.5" and 177 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -7896,6 +8043,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -7947,6 +8095,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Accuracy at three levels and Off-platform and on-the-move throws. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -8006,6 +8155,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Pocket presence and Pre-snap reading. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 11 --week 36 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -8065,6 +8216,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -8127,6 +8279,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -8183,6 +8336,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -8236,6 +8390,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pre-snap reading and Ball security and risk. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -8293,6 +8448,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11.5" and 179 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -8353,6 +8509,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -8409,6 +8566,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -8465,6 +8623,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -8523,6 +8682,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Drop and footwork and Accuracy at three levels. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 5'11.5" and 180 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -8582,6 +8742,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -8645,6 +8806,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Pre-snap reading and Ball security and risk. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 11 --week 47 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -8709,6 +8872,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -8773,6 +8937,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 180 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -8828,6 +8993,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pocket presence and Pre-snap reading. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -8883,6 +9049,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -8937,6 +9104,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. Next season's targets (grade 12, 10 games): Passing yards 2100; Passing TD 20; Completion % 62%; Interceptions thrown 7; Rushing yards 250
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
@@ -9085,6 +9253,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 5: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Aug 8: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Grade 12: do not change positions unless a college staff asks for it; they recruit the film they have seen
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 3: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9140,6 +9310,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 12: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Aug 15: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 10: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9193,6 +9364,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 19: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Aug 22: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 17: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9248,6 +9420,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Aug 26: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Aug 29: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 182 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Pre-season: game 1 is coming. Make sure the stat sheet or GameChanger / MaxPreps entry is set up so every game is counted, and verify the stats the school reports
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Aug 24: morning weigh-in; film-grade the last game or scrimmage; heavy low-rep lift (2-4 reps)
@@ -9305,6 +9478,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 2: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Sep 5: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 1 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 1: 210 yd (floor 147, stretch 273)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 1: 2 TD (floor 1.4, stretch 2.6)
@@ -9368,6 +9542,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 9: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Sep 12: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 2 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 2: 420 yd (floor 294, stretch 546)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 2: 4 TD (floor 2.8, stretch 5.2)
@@ -9426,6 +9601,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 16: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Sep 19: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* Game 3 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 3: 630 yd (floor 441, stretch 819)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 3: 6 TD (floor 4.2, stretch 7.8)
@@ -9485,6 +9661,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 23: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Sep 26: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 183 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 4 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 4: 840 yd (floor 588, stretch 1092)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 4: 8 TD (floor 5.6, stretch 10.4)
@@ -9543,6 +9720,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Sep 30: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Oct 3: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 5 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 5: 1050 yd (floor 735, stretch 1365)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 5: 10 TD (floor 7, stretch 13)
@@ -9605,6 +9783,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 7: skill session 1 (10 minutes before practice): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Oct 10: after game film, one coaching point for Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 6 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 6: 1260 yd (floor 882, stretch 1638)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 6: 12 TD (floor 8.4, stretch 15.6)
@@ -9664,6 +9843,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 14: skill session 1 (10 minutes before practice): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Oct 17: after game film, one coaching point for Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* Game 7 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 7: 1470 yd (floor 1029, stretch 1911)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 7: 14 TD (floor 9.8, stretch 18.2)
@@ -9724,6 +9904,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 21: skill session 1 (10 minutes before practice): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Oct 24: after game film, one coaching point for Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 183 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Game 8 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 8: 1680 yd (floor 1176, stretch 2184)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 8: 16 TD (floor 11.2, stretch 20.8)
@@ -9782,6 +9963,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Oct 28: skill session 1 (10 minutes before practice): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Oct 31: after game film, one coaching point for Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* Game 9 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 9: 1890 yd (floor 1323, stretch 2457)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 9: 18 TD (floor 12.6, stretch 23.4)
@@ -9839,6 +10021,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 4: skill session 1 (10 minutes before practice): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Nov 7: after game film, one coaching point for Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* Game 10 of 10 this week (planning assumption: 10 games in weeks 5-14). Targets are for a full-time varsity starter, scaled to 100% for totals in grade 12; rates are not scaled
   - *Stats & pace:* Passing yards: this game 210 (floor 147, stretch 273); season pace after game 10: 2100 yd (floor 1470, stretch 2730)
   - *Stats & pace:* Passing TD: this game 2 (floor 1.4, stretch 2.6); season pace after game 10: 20 TD (floor 14, stretch 26)
@@ -9897,6 +10080,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 11: skill session 1 (10 minutes before practice): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Nov 14: after game film, one coaching point for Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -9954,6 +10138,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Wed Nov 18: skill session 1 (10 minutes before practice): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Nov 21: after game film, one coaching point for Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet (10 minutes)
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 183 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* Playoff or bonus game weeks: add the game to the season totals and keep per-game targets the same; the pace line does not extend past the 10-game total
   - *Stats & pace:* Season totals so far feed the highlight tape (week 16) and the next outreach email
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
@@ -10020,6 +10205,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Nov 26: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Nov 28: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 23: morning weigh-in; lift A; mobility 15 minutes
@@ -10075,6 +10261,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 3: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Dec 5: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Nov 30: morning weigh-in; lift A; mobility 15 minutes
@@ -10132,6 +10319,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 10: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Dec 12: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 7: morning weigh-in; lift A; mobility 15 minutes
@@ -10187,6 +10375,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Drop and footwork and Accuracy at three levels. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Dec 14: one light skill session (10 minutes) before the test: Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Dec 19: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 1 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 12 --week 20 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* A switch is only considered when the SAME other position is at least 1.5x better and 1+ point better at two test weeks in a row
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 14: morning weigh-in; lift A; mobility 15 minutes
@@ -10245,6 +10435,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 24: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Dec 26: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 21: morning weigh-in; lift A; mobility 15 minutes
@@ -10303,6 +10494,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Dec 31: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jan 2: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Dec 28: morning weigh-in; lift A; mobility 15 minutes
@@ -10359,6 +10551,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 7: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jan 9: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 4: morning weigh-in; lift A; mobility 15 minutes
@@ -10415,6 +10608,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 14: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Jan 16: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 183 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 11: morning weigh-in; lift A; mobility 15 minutes
@@ -10465,6 +10659,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pocket presence and Pre-snap reading. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jan 19: one short skill session (10 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 18: morning weigh-in; lift A (deload: cut sets and reps by about a third); mobility 15 minutes
@@ -10520,6 +10715,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jan 28: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Jan 30: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jan 25: morning weigh-in; lift A; mobility 15 minutes
@@ -10582,6 +10778,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 4: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Feb 6: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -10637,6 +10834,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 11: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Feb 13: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 183 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -10692,6 +10890,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Feb 18: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Feb 20: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -10744,6 +10943,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Throwing base and delivery and Drop and footwork. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Feb 23: one short skill session (10 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Feb 22: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -10801,6 +11001,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 4: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Mar 6: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 1: morning weigh-in; lift A, heavy 4-6 reps
@@ -10857,6 +11058,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 11: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Mar 13: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 183 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 8: morning weigh-in; lift A, heavy 4-6 reps
@@ -10910,6 +11112,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 18: skill session 2 (15 minutes): Throwing base and delivery: one-knee and kneeling throws to isolate hips and torso, then step-and-throw to a target 10-15 yards away; film from behind and from the side
   - *Skill training:* Sat Mar 20: skill session 3 (10 minutes each): Ball security and risk then Throwing base and delivery; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 15: morning weigh-in; lift A, heavy 4-6 reps
@@ -10963,6 +11166,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Mar 25: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Mar 27: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 22: morning weigh-in; lift A, heavy 4-6 reps
@@ -11013,6 +11217,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Off-platform and on-the-move throws and Pocket presence. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Mar 30: one short skill session (10 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
+  - *Position fit:* Put QB first on the title card of your film and list your second position (TE) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Mar 29: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -11071,6 +11276,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Pre-snap reading and Ball security and risk. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Apr 5: one light skill session (10 minutes) before the test: Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Apr 10: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 2 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 12 --week 36 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 5: morning weigh-in; lift A, heavy 4-6 reps
@@ -11126,6 +11333,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 15: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Apr 17: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 12: morning weigh-in; lift A, heavy 4-6 reps
@@ -11182,6 +11390,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 22: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Apr 24: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 19: morning weigh-in; lift A, heavy 4-6 reps
@@ -11234,6 +11443,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Apr 29: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat May 1: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Apr 26: morning weigh-in; lift A, heavy 4-6 reps
@@ -11285,6 +11495,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Ball security and risk and Throwing base and delivery. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue May 4: one short skill session (10 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 184 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 3: morning weigh-in; lift A, heavy 4-6 reps (deload: cut sets and reps by about a third)
@@ -11338,6 +11549,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 13: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat May 15: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on TE work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 10: morning weigh-in; lift A, heavy 4-6 reps
@@ -11392,6 +11604,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 20: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat May 22: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 17: morning weigh-in; lift A, heavy 4-6 reps
@@ -11446,6 +11659,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu May 27: skill session 2 (15 minutes): Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat May 29: skill session 3 (10 minutes each): Pre-snap reading then Ball security and risk; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (DB) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 24: morning weigh-in; lift A, heavy 4-6 reps
@@ -11498,6 +11712,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 3: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jun 5: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0" and 184 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon May 31: morning weigh-in; lift A, heavy 4-6 reps
@@ -11552,6 +11767,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Accuracy at three levels and Off-platform and on-the-move throws. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jun 8: one short skill session (10 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
+  - *Position fit:* Second position: spend 10 minutes of a skill session on WR work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 7: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -11609,6 +11825,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jun 17: skill session 2 (15 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
   - *Skill training:* Sat Jun 19: skill session 3 (10 minutes each): Pocket presence then Pre-snap reading; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 14: morning weigh-in; power lift with jumps
@@ -11668,6 +11885,8 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Skills this week: Ball security and risk and Throwing base and delivery. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Mon Jun 21: one light skill session (10 minutes) before the test: Ball security and risk: hold the ball high and tight in the pocket while a partner swipes; decision drill: throw away or check down
   - *Skill training:* Sat Jun 26: film one rep of each skill from the same angle and compare with the last clip
+  - *Position fit:* TEST WEEK 3 of 3 this year: enter your results in the Position fit card (or run node tools/posfit.js --grade 12 --week 47 --current QB) and write down the best-fit position and how many times better it is than QB
+  - *Position fit:* Compare with the previous test: if the same other position led both times and a coach agrees, start reps there; if not, the count resets
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 21: morning weigh-in; power lift with jumps
@@ -11729,6 +11948,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 1: skill session 2 (15 minutes): Accuracy at three levels: target work at short, intermediate and deep depths in 10-throw sets; log completions in the stat tracker
   - *Skill training:* Sat Jul 3: skill session 3 (10 minutes each): Drop and footwork then Accuracy at three levels; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Read last week's fit result with your coach: did the same other position lead again? Only a repeat counts toward a move (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jun 28: morning weigh-in; power lift with jumps
@@ -11787,6 +12007,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 8: skill session 2 (15 minutes): Pocket presence: pocket-slide drill with reaching bags: step up, slide, eyes downfield
   - *Skill training:* Sat Jul 10: skill session 3 (10 minutes each): Off-platform and on-the-move throws then Pocket presence; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Second position: spend 10 minutes of a skill session on DB work (WR, DB, TE are the usual moves from QB) and tell your coach so a few reps get filmed
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 5: morning weigh-in; power lift with jumps
@@ -11837,6 +12058,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Lower week:* Two lower weeks in a row means talk to the trainer, a parent and the coach before going back to full volume (58)
   - *Skill training:* Skills this week: Pre-snap reading and Ball security and risk. Priority rule: if either of the two lowest-rated rows in trackers/skills.csv is not on this list, train that row first this week
   - *Skill training:* Tue Jul 13: one short skill session (10 minutes): Pre-snap reading: film drill: from a freeze frame name the front, coverage and hot route before the reveal, five plays a week
+  - *Position fit:* Measure and weigh yourself the same way once a month; growth of 2 inches or 20 lb can change which position fits best (06 T10)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 12: morning weigh-in; power lift with jumps (deload: cut sets and reps by about a third)
@@ -11891,6 +12113,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 22: skill session 2 (15 minutes): Drop and footwork: cone drop series for each drop depth: feet land on the line, reset, throw on the last step; film the feet
   - *Skill training:* Sat Jul 24: skill session 3 (10 minutes each): Throwing base and delivery then Drop and footwork; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Put QB first on the title card of your film and list your second position (WR) only if you have clips at it (04)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 19: morning weigh-in; power lift with jumps
@@ -11944,6 +12167,7 @@ Pace shown on weekly lines: Velo and 40 (the median for athletes who go on to D1
   - *Skill training:* Thu Jul 29: skill session 2 (15 minutes): Off-platform and on-the-move throws: roll left and right and throw across the body; throws with a bag closing in
   - *Skill training:* Sat Jul 31: skill session 3 (10 minutes each): Accuracy at three levels then Off-platform and on-the-move throws; film one rep of each from the same angle and compare with last week; note one fix
   - *Skill training:* Quality rule: stop a drill when form breaks (19); never add drills or contact on a day the plan has a heavy lift or a game; tackling and blocking drills stay at controlled speed with the head out of the play (36, 56)
+  - *Position fit:* Frame check: the D1 25th-percentile frame for QB this week is about 6'0.5" and 184 lb. Below on both for two tests means look at a different position; above on weight but not speed means a heavier one (16)
   - *Stats & pace:* No game this week. College stats are a new scale: keep the senior-season totals and film on the profile and confirm the final stat line is accurate on every site
   - *Day by day:* Every day: 90-minute study block, phone out of the bedroom, 8.5-9.5 hours of sleep, breakfast with 30-40 g protein, water through the day
   - *Day by day:* Mon Jul 26: morning weigh-in; power lift with jumps
