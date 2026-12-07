@@ -19,7 +19,7 @@ console.log('|---|---|---|---|---|---|');
 Object.keys(M.POSITIONS).forEach((pos) => {
   const t = M.typicalProfile(pos, 'd1', 0), p4 = M.typicalProfile(pos, 'p4', 0);
   const cells = M.POSITIONS[pos].metrics.map((mt) => {
-    const f = (v) => v.toFixed(mt.step < 0.2 ? 2 : mt.step < 0.9 ? 1 : 0);
+    const f = (v) => mt.id === 'height' ? M.fmtHt(v) : v.toFixed(mt.step < 0.2 ? 2 : mt.step < 0.9 ? 1 : 0);
     return `${mt.label.replace(/ \(.*/, '')}: ${f(t[mt.id])} (P4 ${f(p4[mt.id])})`;
   });
   while (cells.length < 5) cells.push('');

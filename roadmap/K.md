@@ -7,6 +7,7 @@ Generated from `weekly/K.csv` (208 weeks). Scouting and technique detail is in `
 - **Week 1 = first week of August** (school-year start); dates are the Monday of that week on the 2026-27 calendar.
 - **Ranges are for athletes who go on to sign D1 (FBS or FCS)** at that grade and week. **Floor** = the worst 10% (lowest acceptable); **Target** = median; **Stretch** = best 10%. For timed events a *lower* number is better, so the floor is the *slowest* acceptable time.
 - **Test weeks** (20, 36, 47) use laser timing and the same surface, shoes and time of day. **Deload weeks** are reduced volume.
+- **Height is in feet and inches** (for example 6'1.5"); every other length (vertical, 40 time, etc.) keeps its own unit. The calculator accepts 6'1.5", 6-1 or 73.5 (inches).
 - Two consecutive results **below the floor** means: check health and sleep first, then `06` T4 and the calculator levers.
 
 | Metric | Unit | Better is | Pace line key |

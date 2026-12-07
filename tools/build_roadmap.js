@@ -14,7 +14,7 @@ const DY = require('./daily.js');
 const root = path.join(__dirname, '..');
 fs.mkdirSync(path.join(root, 'roadmap'), { recursive: true });
 
-function splitCSV(line) { const o = []; let c = '', q = false; for (const ch of line) { if (ch === '"') q = !q; else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
+function splitCSV(line) { const o = []; let c = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (ch === '"') { if (q && line[i + 1] === '"') { c += '"'; i++; } else q = !q; } else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
 function readCSV(f) { const L = fs.readFileSync(f, 'utf8').split('\n').filter(Boolean); const h = splitCSV(L[0]); return { h, rows: L.slice(1).map((l) => splitCSV(l)) }; }
 
 const SHORT = { height: 'Ht', weight: 'Wt', forty: '40', vertical: 'Vert', agility: '5-10-5', bench: 'Bench', throwvel: 'Velo', fgrange: 'FG range', fgpct: 'FG%', touchback: 'TB%', puntdist: 'Punt', hang: 'Hang', optime: 'Op time', snaptime: 'Snap', snapacc: 'Acc%' };
@@ -43,6 +43,7 @@ POS.forEach((pos) => {
   md += '- **Week 1 = first week of August** (school-year start); dates are the Monday of that week on the 2026-27 calendar.\n';
   md += '- **Ranges are for athletes who go on to sign D1 (FBS or FCS)** at that grade and week. **Floor** = the worst 10% (lowest acceptable); **Target** = median; **Stretch** = best 10%. For timed events a *lower* number is better, so the floor is the *slowest* acceptable time.\n';
   md += '- **Test weeks** (20, 36, 47) use laser timing and the same surface, shoes and time of day. **Deload weeks** are reduced volume.\n';
+  md += '- **Height is in feet and inches** (for example 6\'1.5"); every other length (vertical, 40 time, etc.) keeps its own unit. The calculator accepts 6\'1.5", 6-1 or 73.5 (inches).\n';
   md += '- Two consecutive results **below the floor** means: check health and sleep first, then `06` T4 and the calculator levers.\n\n';
   md += '| Metric | Unit | Better is | Pace line key |\n|---|---|---|---|\n';
   metrics.forEach((m) => { md += `| ${m.label} | ${m.unit} | ${m.dir > 0 ? 'higher' : 'lower'} | ${SHORT[m.id]} |\n`; });

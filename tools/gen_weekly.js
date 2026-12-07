@@ -40,7 +40,7 @@ function action(grade, w) {
 }
 
 const fmt = (metric, v) => {
-  v = Math.max(0, v); if (metric.unit === '%') v = Math.min(100, v);
+  v = Math.max(0, v); if (metric.id === 'height') return M.fmtHt(v); if (metric.unit === '%') v = Math.min(100, v);
   const dp = metric.step < 0.02 ? 2 : metric.step < 0.2 ? 2 : metric.step < 0.9 ? 1 : 0;
   return v.toFixed(dp);
 };
@@ -59,7 +59,7 @@ Object.keys(M.POSITIONS).forEach((pos) => {
       P.metrics.forEach((mt) => {
         const d1 = M.prospectRange(mt, grade, week, 'd1');
         const p4 = M.prospectRange(mt, grade, week, 'p4');
-        [d1.pop, d1.floor, d1.p25, d1.target, d1.p75, d1.stretch, p4.target].forEach((v) => r.push(fmt(mt, v)));
+        [d1.pop, d1.floor, d1.p25, d1.target, d1.p75, d1.stretch, p4.target].forEach((v) => { const t = fmt(mt, v); r.push(t.includes('"') ? '"' + t.replace(/"/g, '""') + '"' : t); });
       });
       rows.push(r.join(','));
     }
@@ -82,6 +82,7 @@ md += '- **Rows:** 208 per position = 4 grade-years x 52 weeks. Week 1 = first w
 md += '- **`age_peer_avg`:** average for same-grade varsity players at that position (assumption).\n';
 md += '- **D1 range:** the central 80% of athletes who go on to sign D1 (FBS or FCS) at that exact week. `floor_p10` is the WORSE end (slowest 40, lightest weight, etc.); `stretch_p90` is the better end. Falling below the floor for 2 consecutive tests means: re-read `06` T4 and the calculator levers.\n';
 md += '- **`p4_target`:** the median for athletes who go on to a Power-4 program.\n';
+md += '- **Height** is written in feet and inches (6\'1.5", quoted in the CSV); the model stores it in inches.\n';
 md += '- **`test_week`:** run the full battery (laser 40, vertical, agility, height, weight, position test) in these weeks. **`deload`:** reduced-volume week.\n';
 md += '- Ranges are WIDER in 9th/10th grade (late bloomers) and narrow by senior year.\n\n';
 Object.keys(summary).forEach((pos) => {

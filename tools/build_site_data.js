@@ -12,7 +12,7 @@ const ST = require('./stats.js');
 const RC = require('./recruit.js');
 const DY = require('./daily.js');
 const root = path.join(__dirname, '..');
-function splitCSV(line) { const o = []; let c = '', q = false; for (const ch of line) { if (ch === '"') q = !q; else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
+function splitCSV(line) { const o = []; let c = '', q = false; for (let i = 0; i < line.length; i++) { const ch = line[i]; if (ch === '"') { if (q && line[i + 1] === '"') { c += '"'; i++; } else q = !q; } else if (ch === ',' && !q) { o.push(c); c = ''; } else c += ch; } o.push(c); return o; }
 const SHORT = { height: 'Height', weight: 'Weight', forty: '40-yd', vertical: 'Vertical', agility: '5-10-5', bench: 'Bench', throwvel: 'Velocity', fgrange: 'FG range', fgpct: 'FG %', touchback: 'Touchbacks', puntdist: 'Punt dist', hang: 'Hang time', optime: 'Op time', snaptime: 'Snap time', snapacc: 'Accuracy' };
 const KEY = { QB: ['throwvel', 'forty'], RB: ['forty', 'vertical'], WR: ['forty', 'vertical'], TE: ['weight', 'forty'], OL: ['weight', 'forty'], DL: ['weight', 'forty'], LB: ['forty', 'vertical'], DB: ['forty', 'vertical'], K: ['fgrange', 'fgpct'], P: ['puntdist', 'hang'], LS: ['snaptime', 'snapacc'] };
 const out = { generated: 'tools/build_site_data.js', cols: ['peer', 'floor', 'p25', 'target', 'p75', 'stretch', 'p4'], phaseGuide: {
@@ -28,7 +28,7 @@ Object.keys(M.POSITIONS).forEach((pos) => {
   const rows = L.slice(1).map((l) => {
     const c = splitCSV(l);
     const r = [+c[ix('grade')], +c[ix('week')], c[ix('week_of')], c[ix('phase')], c[ix('test_week')] ? 1 : 0, c[ix('deload')] ? 1 : 0, c[ix('action')]];
-    metrics.forEach((m) => ['age_peer_avg', 'd1_floor_p10', 'd1_p25', 'd1_target_p50', 'd1_p75', 'd1_stretch_p90', 'p4_target'].forEach((k) => r.push(c[ix(m.id + '_' + k)])));
+    metrics.forEach((m) => ['age_peer_avg', 'd1_floor_p10', 'd1_p25', 'd1_target_p50', 'd1_p75', 'd1_stretch_p90', 'p4_target'].forEach((k) => r.push(m.id === 'height' ? String(M.parseHt(c[ix(m.id + '_' + k)])) : c[ix(m.id + '_' + k)])));
     if (!seenDays[r[0] + '|' + r[1]]) seenDays[r[0] + '|' + r[1]] = DY.daily(r[0], r[1], r[3], r[4], r[5]);
     r.push(acad(r[0], r[1]));
     const wi = metrics.findIndex((m) => m.id === 'weight');

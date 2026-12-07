@@ -141,35 +141,35 @@
   const m = (id, label, unit, dir, mean, sd, w, gain, step) => ({ id, label, unit, dir, mean, sd, w, gain, step: step || 1 });
   const POSITIONS = {
     QB: { name: 'Quarterback', metrics: [
-      m('height', 'Height', 'in', 1, 71.5, 2.4, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 180, 22, 0.30, 25, 1),
+      m('height', 'Height', 'ft-in', 1, 71.5, 2.4, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 180, 22, 0.30, 25, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.95, 0.25, 0.35, -0.25, 0.01), m('vertical', 'Vertical', 'in', 1, 28, 4, 0.30, 4, 0.5),
       m('throwvel', 'Throw velocity (radar)', 'mph', 1, 50, 5, 0.55, 8, 1)] },
     RB: { name: 'Running Back', metrics: [
-      m('height', 'Height', 'in', 1, 69.5, 2.5, 0.20, 3, 0.5), m('weight', 'Weight', 'lb', 1, 185, 24, 0.30, 28, 1),
+      m('height', 'Height', 'ft-in', 1, 69.5, 2.5, 0.20, 3, 0.5), m('weight', 'Weight', 'lb', 1, 185, 24, 0.30, 28, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.80, 0.22, 0.60, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.50, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.50, 0.25, 0.40, -0.20, 0.01)] },
     WR: { name: 'Wide Receiver', metrics: [
-      m('height', 'Height', 'in', 1, 70.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 168, 20, 0.25, 25, 1),
+      m('height', 'Height', 'ft-in', 1, 70.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 168, 20, 0.25, 25, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.80, 0.20, 0.65, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.50, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.45, 0.22, 0.40, -0.20, 0.01)] },
     TE: { name: 'Tight End', metrics: [
-      m('height', 'Height', 'in', 1, 73.5, 2.3, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 210, 26, 0.40, 35, 1),
+      m('height', 'Height', 'ft-in', 1, 73.5, 2.3, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 210, 26, 0.40, 35, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 5.00, 0.25, 0.45, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 27, 4.5, 0.35, 4, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.70, 0.25, 0.25, -0.20, 0.01)] },
     OL: { name: 'Offensive Line', metrics: [
-      m('height', 'Height', 'in', 1, 73.5, 2.6, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 250, 38, 0.65, 45, 1),
+      m('height', 'Height', 'ft-in', 1, 73.5, 2.6, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 250, 38, 0.65, 45, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 5.35, 0.30, 0.30, -0.30, 0.01), m('vertical', 'Vertical', 'in', 1, 24, 4.5, 0.30, 4, 0.5),
       m('bench', 'Bench press 225 lb', 'reps', 1, 9, 4, 0.35, 8, 1)] },
     DL: { name: 'Defensive Line', metrics: [
-      m('height', 'Height', 'in', 1, 72.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 220, 38, 0.50, 40, 1),
+      m('height', 'Height', 'ft-in', 1, 72.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 220, 38, 0.50, 40, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 5.00, 0.30, 0.50, -0.30, 0.01), m('vertical', 'Vertical', 'in', 1, 27, 4.5, 0.40, 4, 0.5),
       m('bench', 'Bench press 225 lb', 'reps', 1, 10, 4, 0.30, 8, 1)] },
     LB: { name: 'Linebacker', metrics: [
-      m('height', 'Height', 'in', 1, 71, 2.3, 0.30, 3, 0.5), m('weight', 'Weight', 'lb', 1, 198, 24, 0.40, 30, 1),
+      m('height', 'Height', 'ft-in', 1, 71, 2.3, 0.30, 3, 0.5), m('weight', 'Weight', 'lb', 1, 198, 24, 0.40, 30, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.85, 0.22, 0.50, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 30, 4.5, 0.45, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.55, 0.22, 0.35, -0.20, 0.01)] },
     DB: { name: 'Defensive Back', metrics: [
-      m('height', 'Height', 'in', 1, 70, 2.5, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 165, 20, 0.30, 25, 1),
+      m('height', 'Height', 'ft-in', 1, 70, 2.5, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 165, 20, 0.30, 25, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.75, 0.20, 0.65, -0.27, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.55, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.45, 0.20, 0.45, -0.20, 0.01)] },
     K: { name: 'Kicker', metrics: [
@@ -327,7 +327,22 @@
     return v;
   }
 
-  const api = { LEVELS, POSITIONS, FACTORS, RELIABILITY, SPREAD_BY_GRADE, Z, phaseOf, seasonWeight, popMean, prospectRange, probabilities, levers, typicalProfile, effectiveOffers, OFFER_LR };
+  // Height helpers: heights are stored and modeled in inches; shown to people as feet and inches (6'1.5").
+  function fmtHt(v) {
+    v = Math.round(v * 2) / 2; let ft = Math.floor(v / 12), inch = v - ft * 12;
+    if (inch >= 12) { ft += 1; inch = 0; }
+    return ft + "'" + (inch % 1 === 0 ? String(inch) : inch.toFixed(1)) + '"';
+  }
+  function parseHt(raw) {
+    const t = String(raw == null ? '' : raw).trim().toLowerCase(); if (t === '') return NaN;
+    let m = t.match(/^(\d{1,2})\s*(?:'|ft|feet|foot|-|\s)\s*(\d{1,2}(?:\.\d+)?)?\s*(?:"|in|inches)?$/);
+    if (m) return +m[1] * 12 + (m[2] ? +m[2] : 0);
+    m = t.match(/^(\d+(?:\.\d+)?)$/); if (m) { const n = +m[1]; return n >= 36 ? n : NaN; }
+    return NaN;
+  }
+  const isHt = (mt) => mt && mt.id === 'height';
+  const parseMetric = (mt, raw) => (isHt(mt) ? parseHt(raw) : (raw === '' || raw == null ? NaN : parseFloat(raw)));
+  const api = { fmtHt, parseHt, parseMetric, isHt, LEVELS, POSITIONS, FACTORS, RELIABILITY, SPREAD_BY_GRADE, Z, phaseOf, seasonWeight, popMean, prospectRange, probabilities, levers, typicalProfile, effectiveOffers, OFFER_LR };
   root.D1Model = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -364,7 +379,7 @@
       const d=document.createElement('div'); d.className='metric';
       const l=document.createElement('div'); const lab=document.createElement('label'); lab.htmlFor='m_'+mt.id; lab.textContent=mt.label+' ('+mt.unit+')'; lab.style.margin='10px 0 3px';
       l.appendChild(lab); const hint=document.createElement('div'); hint.className='note'; hint.id='h_'+mt.id; l.appendChild(hint);
-      const i=document.createElement('input'); i.type='number'; i.id='m_'+mt.id; i.step=mt.step; i.inputMode='decimal'; i.addEventListener('input',render);
+      const i=document.createElement('input'); i.type=M.isHt(mt)?'text':'number'; if(M.isHt(mt)) i.placeholder="e.g. 6'1.5\""; i.id='m_'+mt.id; i.step=mt.step; i.inputMode='decimal'; i.addEventListener('input',render);
       d.appendChild(l); d.appendChild(i); box.appendChild(d);
     });
   }
@@ -374,14 +389,14 @@
       let v;
       if(kind==='avg') v=M.popMean(mt,g,w);
       else v=M.prospectRange(mt,g,w,'d1').target;
-      const dp=mt.step<0.02?2:mt.step<0.2?2:mt.step<0.9?1:0; $('m_'+mt.id).value=v.toFixed(dp);
+      const dp=mt.step<0.02?2:mt.step<0.2?2:mt.step<0.9?1:0; $('m_'+mt.id).value=M.isHt(mt)?M.fmtHt(v):v.toFixed(dp);
     });
     render();
   }
 
   function inputs(){
     const pos=$('pos').value, values={};
-    M.POSITIONS[pos].metrics.forEach((mt)=>{ const raw=$('m_'+mt.id).value; values[mt.id]=raw===''?NaN:parseFloat(raw); });
+    M.POSITIONS[pos].metrics.forEach((mt)=>{ const raw=$('m_'+mt.id).value; values[mt.id]=M.parseMetric(mt,raw); });
     const n=(id)=>Math.max(0,parseInt($(id).value||'0',10)||0);
     return { position:pos, grade:+$('grade').value, week:Math.max(1,Math.min(52,+$('week').value||1)), values,
       gpaIdx:+$('f_gpa').value, coresIdx:+$('f_cores').value, honorsIdx:+$('f_honors').value, verifiedIdx:+$('f_verified').value,
@@ -405,7 +420,7 @@
     if(better(x,r.floor)) return ['Below target','c-warn'];
     return ['Below floor','c-bad'];
   }
-  const fmt=(mt,v)=>{ v=Math.max(0,v); if(mt.unit==='%') v=Math.min(100,v); const dp=mt.step<0.2?2:mt.step<0.9?1:0; return v.toFixed(dp); };
+  const fmt=(mt,v)=>{ v=Math.max(0,v); if(M.isHt(mt)) return M.fmtHt(v); if(mt.unit==='%') v=Math.min(100,v); const dp=mt.step<0.2?2:mt.step<0.9?1:0; return v.toFixed(dp); };
 
   function render(){
     const inp=inputs(); const pos=M.POSITIONS[inp.position];

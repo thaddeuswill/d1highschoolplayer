@@ -145,7 +145,7 @@
       const d=document.createElement('div'); d.className='metric';
       const l=document.createElement('div'); const lab=document.createElement('label'); lab.htmlFor='m_'+mt.id; lab.textContent=mt.label+' ('+mt.unit+')'; lab.style.margin='10px 0 3px';
       l.appendChild(lab); const hint=document.createElement('div'); hint.className='note'; hint.id='h_'+mt.id; l.appendChild(hint);
-      const i=document.createElement('input'); i.type='number'; i.id='m_'+mt.id; i.step=mt.step; i.inputMode='decimal'; i.addEventListener('input',render);
+      const i=document.createElement('input'); i.type=M.isHt(mt)?'text':'number'; if(M.isHt(mt)) i.placeholder="e.g. 6'1.5\""; i.id='m_'+mt.id; i.step=mt.step; i.inputMode='decimal'; i.addEventListener('input',render);
       d.appendChild(l); d.appendChild(i); box.appendChild(d);
     });
   }
@@ -155,14 +155,14 @@
       let v;
       if(kind==='avg') v=M.popMean(mt,g,w);
       else v=M.prospectRange(mt,g,w,'d1').target;
-      const dp=mt.step<0.02?2:mt.step<0.2?2:mt.step<0.9?1:0; $('m_'+mt.id).value=v.toFixed(dp);
+      const dp=mt.step<0.02?2:mt.step<0.2?2:mt.step<0.9?1:0; $('m_'+mt.id).value=M.isHt(mt)?M.fmtHt(v):v.toFixed(dp);
     });
     render();
   }
 
   function inputs(){
     const pos=$('pos').value, values={};
-    M.POSITIONS[pos].metrics.forEach((mt)=>{ const raw=$('m_'+mt.id).value; values[mt.id]=raw===''?NaN:parseFloat(raw); });
+    M.POSITIONS[pos].metrics.forEach((mt)=>{ const raw=$('m_'+mt.id).value; values[mt.id]=M.parseMetric(mt,raw); });
     const n=(id)=>Math.max(0,parseInt($(id).value||'0',10)||0);
     return { position:pos, grade:+$('grade').value, week:Math.max(1,Math.min(52,+$('week').value||1)), values,
       gpaIdx:+$('f_gpa').value, coresIdx:+$('f_cores').value, honorsIdx:+$('f_honors').value, verifiedIdx:+$('f_verified').value,
@@ -186,7 +186,7 @@
     if(better(x,r.floor)) return ['Below target','c-warn'];
     return ['Below floor','c-bad'];
   }
-  const fmt=(mt,v)=>{ v=Math.max(0,v); if(mt.unit==='%') v=Math.min(100,v); const dp=mt.step<0.2?2:mt.step<0.9?1:0; return v.toFixed(dp); };
+  const fmt=(mt,v)=>{ v=Math.max(0,v); if(M.isHt(mt)) return M.fmtHt(v); if(mt.unit==='%') v=Math.min(100,v); const dp=mt.step<0.2?2:mt.step<0.9?1:0; return v.toFixed(dp); };
 
   function render(){
     const inp=inputs(); const pos=M.POSITIONS[inp.position];

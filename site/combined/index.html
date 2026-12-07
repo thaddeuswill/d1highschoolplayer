@@ -180,35 +180,35 @@
   const m = (id, label, unit, dir, mean, sd, w, gain, step) => ({ id, label, unit, dir, mean, sd, w, gain, step: step || 1 });
   const POSITIONS = {
     QB: { name: 'Quarterback', metrics: [
-      m('height', 'Height', 'in', 1, 71.5, 2.4, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 180, 22, 0.30, 25, 1),
+      m('height', 'Height', 'ft-in', 1, 71.5, 2.4, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 180, 22, 0.30, 25, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.95, 0.25, 0.35, -0.25, 0.01), m('vertical', 'Vertical', 'in', 1, 28, 4, 0.30, 4, 0.5),
       m('throwvel', 'Throw velocity (radar)', 'mph', 1, 50, 5, 0.55, 8, 1)] },
     RB: { name: 'Running Back', metrics: [
-      m('height', 'Height', 'in', 1, 69.5, 2.5, 0.20, 3, 0.5), m('weight', 'Weight', 'lb', 1, 185, 24, 0.30, 28, 1),
+      m('height', 'Height', 'ft-in', 1, 69.5, 2.5, 0.20, 3, 0.5), m('weight', 'Weight', 'lb', 1, 185, 24, 0.30, 28, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.80, 0.22, 0.60, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.50, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.50, 0.25, 0.40, -0.20, 0.01)] },
     WR: { name: 'Wide Receiver', metrics: [
-      m('height', 'Height', 'in', 1, 70.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 168, 20, 0.25, 25, 1),
+      m('height', 'Height', 'ft-in', 1, 70.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 168, 20, 0.25, 25, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.80, 0.20, 0.65, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.50, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.45, 0.22, 0.40, -0.20, 0.01)] },
     TE: { name: 'Tight End', metrics: [
-      m('height', 'Height', 'in', 1, 73.5, 2.3, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 210, 26, 0.40, 35, 1),
+      m('height', 'Height', 'ft-in', 1, 73.5, 2.3, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 210, 26, 0.40, 35, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 5.00, 0.25, 0.45, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 27, 4.5, 0.35, 4, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.70, 0.25, 0.25, -0.20, 0.01)] },
     OL: { name: 'Offensive Line', metrics: [
-      m('height', 'Height', 'in', 1, 73.5, 2.6, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 250, 38, 0.65, 45, 1),
+      m('height', 'Height', 'ft-in', 1, 73.5, 2.6, 0.50, 3, 0.5), m('weight', 'Weight', 'lb', 1, 250, 38, 0.65, 45, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 5.35, 0.30, 0.30, -0.30, 0.01), m('vertical', 'Vertical', 'in', 1, 24, 4.5, 0.30, 4, 0.5),
       m('bench', 'Bench press 225 lb', 'reps', 1, 9, 4, 0.35, 8, 1)] },
     DL: { name: 'Defensive Line', metrics: [
-      m('height', 'Height', 'in', 1, 72.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 220, 38, 0.50, 40, 1),
+      m('height', 'Height', 'ft-in', 1, 72.5, 2.6, 0.40, 3, 0.5), m('weight', 'Weight', 'lb', 1, 220, 38, 0.50, 40, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 5.00, 0.30, 0.50, -0.30, 0.01), m('vertical', 'Vertical', 'in', 1, 27, 4.5, 0.40, 4, 0.5),
       m('bench', 'Bench press 225 lb', 'reps', 1, 10, 4, 0.30, 8, 1)] },
     LB: { name: 'Linebacker', metrics: [
-      m('height', 'Height', 'in', 1, 71, 2.3, 0.30, 3, 0.5), m('weight', 'Weight', 'lb', 1, 198, 24, 0.40, 30, 1),
+      m('height', 'Height', 'ft-in', 1, 71, 2.3, 0.30, 3, 0.5), m('weight', 'Weight', 'lb', 1, 198, 24, 0.40, 30, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.85, 0.22, 0.50, -0.28, 0.01), m('vertical', 'Vertical', 'in', 1, 30, 4.5, 0.45, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.55, 0.22, 0.35, -0.20, 0.01)] },
     DB: { name: 'Defensive Back', metrics: [
-      m('height', 'Height', 'in', 1, 70, 2.5, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 165, 20, 0.30, 25, 1),
+      m('height', 'Height', 'ft-in', 1, 70, 2.5, 0.35, 3, 0.5), m('weight', 'Weight', 'lb', 1, 165, 20, 0.30, 25, 1),
       m('forty', '40-yd dash (laser)', 's', -1, 4.75, 0.20, 0.65, -0.27, 0.01), m('vertical', 'Vertical', 'in', 1, 31, 4.5, 0.55, 4.5, 0.5),
       m('agility', '5-10-5 shuttle', 's', -1, 4.45, 0.20, 0.45, -0.20, 0.01)] },
     K: { name: 'Kicker', metrics: [
@@ -366,7 +366,22 @@
     return v;
   }
 
-  const api = { LEVELS, POSITIONS, FACTORS, RELIABILITY, SPREAD_BY_GRADE, Z, phaseOf, seasonWeight, popMean, prospectRange, probabilities, levers, typicalProfile, effectiveOffers, OFFER_LR };
+  // Height helpers: heights are stored and modeled in inches; shown to people as feet and inches (6'1.5").
+  function fmtHt(v) {
+    v = Math.round(v * 2) / 2; let ft = Math.floor(v / 12), inch = v - ft * 12;
+    if (inch >= 12) { ft += 1; inch = 0; }
+    return ft + "'" + (inch % 1 === 0 ? String(inch) : inch.toFixed(1)) + '"';
+  }
+  function parseHt(raw) {
+    const t = String(raw == null ? '' : raw).trim().toLowerCase(); if (t === '') return NaN;
+    let m = t.match(/^(\d{1,2})\s*(?:'|ft|feet|foot|-|\s)\s*(\d{1,2}(?:\.\d+)?)?\s*(?:"|in|inches)?$/);
+    if (m) return +m[1] * 12 + (m[2] ? +m[2] : 0);
+    m = t.match(/^(\d+(?:\.\d+)?)$/); if (m) { const n = +m[1]; return n >= 36 ? n : NaN; }
+    return NaN;
+  }
+  const isHt = (mt) => mt && mt.id === 'height';
+  const parseMetric = (mt, raw) => (isHt(mt) ? parseHt(raw) : (raw === '' || raw == null ? NaN : parseFloat(raw)));
+  const api = { fmtHt, parseHt, parseMetric, isHt, LEVELS, POSITIONS, FACTORS, RELIABILITY, SPREAD_BY_GRADE, Z, phaseOf, seasonWeight, popMean, prospectRange, probabilities, levers, typicalProfile, effectiveOffers, OFFER_LR };
   root.D1Model = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -449,10 +464,11 @@
   const rowsFor=(g)=>P().rows.filter(r=>r[0]===(g||state.grade));
   const cur=()=>rowsFor().find(r=>r[1]===state.week);
   const mv=(r,i,col)=>r[7+i*7+D.cols.indexOf(col)];
+  const dv=(r,i,col)=>{const x=mv(r,i,col);return D.pos[state.pos].metrics[i].id==='height'?M.fmtHt(+x):x;};
   const rkey=(g,w,id)=>`${state.pos}|${g}|${w}|${id}`; const ckey=(w,k)=>`${state.pos}|${state.grade}|${w}|${k}`;
   const actions=(r)=>r[6]?r[6].split(' | '):[];
   const tags=(r)=>(r[4]?'<span class="chip c-test">TEST</span>':'')+(r[5]?'<span class="chip c-dl">DELOAD</span>':'');
-  const fmt=(mt,v)=>{v=Math.max(0,v);if(mt.unit==='%')v=Math.min(100,v);const dp=mt.step<0.2?2:mt.step<0.9?1:0;return v.toFixed(dp);};
+  const fmt=(mt,v)=>{v=Math.max(0,v);if(mt.id==='height')return M.fmtHt(v);if(mt.unit==='%')v=Math.min(100,v);const dp=mt.step<0.2?2:mt.step<0.9?1:0;return v.toFixed(dp);};
   const esc=(s)=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 
   function status(mt,x,r,i){const f=+mv(r,i,'floor'),p=+mv(r,i,'p25'),t=+mv(r,i,'target'),s=+mv(r,i,'stretch');const b=(a,c)=>mt.dir>0?a>=c:a<=c;
@@ -464,7 +480,7 @@
     MP().metrics.forEach(mt=>{
       const d=document.createElement('div');d.className='metric';
       const l=document.createElement('div');l.innerHTML=`<label for="m_${mt.id}" style="margin:9px 0 3px">${mt.label} (${mt.unit})</label><div class="note" id="h_${mt.id}"></div>`;
-      const i=document.createElement('input');i.type='number';i.id='m_'+mt.id;i.step=mt.step;i.inputMode='decimal';
+      const i=document.createElement('input');i.type=mt.id==='height'?'text':'number';if(mt.id==='height')i.placeholder="e.g. 6'1.5\"";i.id='m_'+mt.id;i.step=mt.step;i.inputMode='decimal';
       const v=state.values[state.pos]&&state.values[state.pos][mt.id];if(v!==undefined&&v!=='')i.value=v;
       i.addEventListener('input',()=>{(state.values[state.pos]=state.values[state.pos]||{})[mt.id]=i.value;save();update();});
       d.appendChild(l);d.appendChild(i);box.appendChild(d);
@@ -479,11 +495,11 @@
     ['p4','g5','fcs','other'].forEach(k=>{const e=$('o_'+k);e.value=state.offers[k];e.oninput=()=>{state.offers[k]=Math.max(0,parseInt(e.value||'0',10)||0);save();update();};});
   }
   function inputs(){
-    const values={};MP().metrics.forEach(mt=>{const raw=$('m_'+mt.id).value;values[mt.id]=raw===''?NaN:parseFloat(raw);});
+    const values={};MP().metrics.forEach(mt=>{const raw=$('m_'+mt.id).value;values[mt.id]=M.parseMetric(mt,raw);});
     const F=state.factors;
     return {position:state.pos,grade:state.grade,week:state.week,values,gpaIdx:F.gpa,coresIdx:F.cores,honorsIdx:F.honors,verifiedIdx:F.verified,campsIdx:F.camps,outreachIdx:F.outreach,injuryIdx:F.injury,offers:Object.assign({},state.offers)};
   }
-  function setValues(fn){MP().metrics.forEach(mt=>{const v=fn(mt);if(v===undefined)return;const el=$('m_'+mt.id);el.value=v;(state.values[state.pos]=state.values[state.pos]||{})[mt.id]=el.value;});save();update();}
+  function setValues(fn){MP().metrics.forEach(mt=>{const v=fn(mt);if(v===undefined)return;const el=$('m_'+mt.id);el.value=(mt.id==='height'&&v!==''&&!isNaN(+v))?M.fmtHt(+v):v;(state.values[state.pos]=state.values[state.pos]||{})[mt.id]=el.value;});save();update();}
 
   // ---------- calculator output
   function band(p){if(p>=0.95)return['95%+: near-certain if the offers hold and you qualify','c-top'];if(p>=0.75)return['In the 75-95% zone','c-good'];if(p>=0.40)return['Realistic shot: convert it to a written offer','c-warn'];if(p>=0.10)return['Possible: needs more offers or stronger numbers','c-warn'];return['Long odds right now: widen to FCS / D2 / D3 and build','c-bad'];}
@@ -499,7 +515,7 @@
   }
 
   // ---------- roadmap week card
-  function pace(r){return P().key.map(id=>{const i=P().metrics.findIndex(x=>x.id===id);return `${P().metrics[i].short} ${mv(r,i,'target')} ${P().metrics[i].unit}`;}).join(' · ');}
+  function pace(r){return P().key.map(id=>{const i=P().metrics.findIndex(x=>x.id===id);return `${P().metrics[i].short} ${dv(r,i,'target')} ${P().metrics[i].unit}`;}).join(' · ');}
 
   const ST_KEY='rm_stats';
   const stEsc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;');
@@ -537,8 +553,8 @@
     actions(r).forEach((a,j)=>{h+=`<label class="cb"><input type="checkbox" data-w="${w}" data-k="a${j}" ${checks[ckey(w,'a'+j)]?'checked':''}> <span>${esc(a)}</span></label>`;});
     h+=`<div class="scroll"><table><tr><th>Metric</th><th>You</th><th>Same-grade avg</th><th>Floor</th><th>Target</th><th>Stretch</th><th>Power-4</th><th>Status</th></tr>`;
     MP().metrics.forEach((mt,i)=>{const x=inp.values[mt.id];const [s,c]=Number.isNaN(x)?['–','']:status(P().metrics[i],x,r,i);
-      h+=`<tr><td>${mt.label} (${mt.unit})</td><td><b>${Number.isNaN(x)?'–':fmt(mt,x)}</b></td><td>${mv(r,i,'peer')}</td><td>${mv(r,i,'floor')}</td><td><b>${mv(r,i,'target')}</b></td><td>${mv(r,i,'stretch')}</td><td>${mv(r,i,'p4')}</td><td>${s==='–'?'':`<span class="chip ${c}">${s}</span>`}</td></tr>`;
-      const hint=$('h_'+mt.id);if(hint)hint.textContent='D1 target this week: '+mv(r,i,'target');});
+      h+=`<tr><td>${mt.label} (${mt.unit})</td><td><b>${Number.isNaN(x)?'–':fmt(mt,x)}</b></td><td>${dv(r,i,'peer')}</td><td>${dv(r,i,'floor')}</td><td><b>${dv(r,i,'target')}</b></td><td>${dv(r,i,'stretch')}</td><td>${dv(r,i,'p4')}</td><td>${s==='–'?'':`<span class="chip ${c}">${s}</span>`}</td></tr>`;
+      const hint=$('h_'+mt.id);if(hint)hint.textContent='D1 target this week: '+dv(r,i,'target');});
     h+='</table></div>';
     h+=dayBlock(state.grade,w);
     h+=stBlock(state.pos,state.grade,w);
@@ -600,11 +616,11 @@
     const band2=(a,b)=>rows.map((r,k)=>`${X(k).toFixed(1)},${Y(val(r,a)).toFixed(1)}`).concat(rows.map((r,k)=>k).reverse().map(k=>`${X(k).toFixed(1)},${Y(val(rows[k],b)).toFixed(1)}`)).join(' ');
     const line=c=>rows.map((r,k)=>`${k?'L':'M'}${X(k).toFixed(1)},${Y(val(r,c)).toFixed(1)}`).join('');
     let s='';for(let g=0;g<4;g++){const x0=X(g*52),x1=X(g*52+51);s+=`<rect x="${x0}" y="${T}" width="${x1-x0}" height="${H-T-B}" fill="${g%2?'transparent':'var(--soft)'}" opacity=".6"/><text x="${(x0+x1)/2}" y="${H-8}" text-anchor="middle">Grade ${9+g}</text>`;}
-    for(let t=0;t<=4;t++){const v=lo+(hi-lo)*t/4;s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(mt.unit==='s'?2:(mt.unit==='in'||mt.unit==='mph')?1:0)}</text>`;}
+    for(let t=0;t<=4;t++){const v=lo+(hi-lo)*t/4;s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${mt.id==='height'?M.fmtHt(v):v.toFixed(mt.unit==='s'?2:(mt.unit==='in'||mt.unit==='mph')?1:0)}</text>`;}
     s+=`<polygon points="${band2('floor','stretch')}" fill="var(--accent)" opacity=".13"/><polygon points="${band2('p25','p75')}" fill="var(--accent)" opacity=".22"/><path d="${line('peer')}" fill="none" stroke="var(--mute)" stroke-dasharray="4 3" stroke-width="1.5"/><path d="${line('target')}" fill="none" stroke="var(--accent)" stroke-width="2.2"/>`;
     const gi=(state.grade-9)*52+state.week-1;s+=`<line x1="${X(gi)}" x2="${X(gi)}" y1="${T}" y2="${H-B}" stroke="var(--ink)" stroke-dasharray="2 3"/>`;
     const clamp=v=>Math.max(lo,Math.min(hi,v));
-    loggedList().filter(x=>x.id===mt.id).forEach(x=>{const k=(x.g-9)*52+x.w-1;const v=parseFloat(x.v);if(!Number.isNaN(v))s+=`<circle cx="${X(k)}" cy="${Y(clamp(v))}" r="5" fill="var(--good)" stroke="var(--card)" stroke-width="1.5"><title>${mt.label} ${v} (grade ${x.g} week ${x.w})</title></circle>`;});
+    loggedList().filter(x=>x.id===mt.id).forEach(x=>{const k=(x.g-9)*52+x.w-1;const v=M.parseMetric(mt,x.v);if(!Number.isNaN(v))s+=`<circle cx="${X(k)}" cy="${Y(clamp(v))}" r="5" fill="var(--good)" stroke="var(--card)" stroke-width="1.5"><title>${mt.label} ${v} (grade ${x.g} week ${x.w})</title></circle>`;});
     const cv=inp.values[mt.id];if(!Number.isNaN(cv)){const cx=X(gi),cy=Y(clamp(cv));s+=`<path d="M${cx},${cy-7} L${cx+7},${cy} L${cx},${cy+7} L${cx-7},${cy} Z" fill="var(--warn)" stroke="var(--card)" stroke-width="1.5"><title>In the form: ${cv}</title></path>`;}
     $('chart').innerHTML=s;$('dirNote').textContent=mt.dir>0?'Higher is better':'Lower is better';
   }
