@@ -27,9 +27,12 @@ LEVEL_Q = {'p4': 0.008, 'fbs': 0.016, 'd1': 0.030, 'ncaa': 0.075}
 SIM = dict(                                                    # SimConfig
     e_phys=0.25, e_skill=0.20, rho=0.40, measured_share=0.49, factor_scale=0.5,
     lean_gain_cap_lbs_week=0.4,                                # clean weight gain cap per week
-    load={'In-season': 0.55, 'Base': 0.60, 'Build': 0.80, 'Peak': 0.70},
-    base_recovery=7.0, deload_recovery=20.0, sleep_recovery=3.0,
-    injury_base=0.0035, injury_fatigue_slope=0.00012, injury_mobility_cut=0.35, injury_weeks=(1, 8),
+    # fatigue: f_next = f*decay + load.  decay is slower with poor sleep (low adherence) and fast on deload weeks.
+    load={'In-season': 17.0, 'Base': 12.0, 'Build': 20.0, 'Peak': 17.0},    # fatigue points added per normal week
+    decay_good_sleep=0.70, decay_poor_sleep=0.84, decay_deload=0.40,
+    load_noise_planned=0.12, load_noise_unplanned=0.45,                   # weekly load variability; spikes when no plan is followed
+    spike_ratio=1.35,                                                     # load above this multiple of the 4-week average counts as a spike
+    injury_base=0.0048, injury_fatigue_slope=0.55, injury_spike_mult=2.2, injury_mobility_cut=0.35, injury_weeks=(1, 7),
     gpa_target_gain=0.35, gpa_sem_sd=0.22, camp_weeks=(40, 41, 42, 43, 44, 45, 46), social_flag_p=0.0008,
     outreach_start_grade=10, rng_seed=500,
 )
@@ -58,7 +61,7 @@ class PlayerState:
     season_phase: str = 'in_season'; weekly_adherence: float = 0.55; rng_seed: int = 500
     # latent (not shown): goodness draws and cumulative training effect
     u0: np.ndarray = None; dev: np.ndarray = None; talent: float = 0.0; c_train: float = 0.0
-    c_skill: float = 0.0; camps_done: int = 0; injured_ever_limiting: bool = False; bottleneck: str = ''
+    chronic_load: float = 10.0; c_skill: float = 0.0; camps_done: int = 0; injured_ever_limiting: bool = False; bottleneck: str = ''
 
 
 def parse_ht(s):
@@ -137,21 +140,26 @@ def step(s, row, rng, adherence_mult=1.0):
         if s.injury_weeks_left == 0: s.injury_status = 'healthy'
         s.fatigue = max(0, s.fatigue - 6)
     else:
-        load = SIM['load'][ph] * (0.4 if deload else 1.0) * (0.6 + 0.4 * adh) * 12
-        rec = SIM['deload_recovery'] if deload else SIM['base_recovery']
-        rec += SIM['sleep_recovery'] * adh * 2
-        s.fatigue = float(np.clip(s.fatigue + load - rec, 0, 100))
-        s.injury_risk = (SIM['injury_base'] + SIM['injury_fatigue_slope'] * max(0, s.fatigue - 55) * 10) * (1 - SIM['injury_mobility_cut'] * adh)
+        sleep = 0.25 + 0.75 * adh                                     # share of the 8.5-9.5 h sleep target actually hit
+        decay = SIM['decay_deload'] if deload else SIM['decay_good_sleep'] + (SIM['decay_poor_sleep'] - SIM['decay_good_sleep']) * (1 - sleep)
+        noise = SIM['load_noise_planned'] + (SIM['load_noise_unplanned'] - SIM['load_noise_planned']) * (1 - adh)
+        mult = float(np.exp(rng.normal(0, noise)))
+        load = SIM['load'][ph] * (0.45 if deload else 1.0) * mult * (0.7 + 0.3 * adh)
+        spike = load > SIM['spike_ratio'] * s.chronic_load
+        s.chronic_load = 0.75 * s.chronic_load + 0.25 * load
+        s.fatigue = float(np.clip(s.fatigue * decay + load, 0, 100))
+        s.injury_risk = SIM['injury_base'] * (1 + SIM['injury_fatigue_slope'] * max(0, s.fatigue - 40) / 10) * (SIM['injury_spike_mult'] if spike else 1.0) * (1 - SIM['injury_mobility_cut'] * adh)
+        s.injury_risk = float(min(s.injury_risk, 0.2))
         if rng.random() < s.injury_risk:
             s.injury_weeks_left = int(rng.integers(*SIM['injury_weeks'])) + 1; s.injury_status = 'out_weeks'
             if s.injury_weeks_left <= 2: s.injury_status = 'minor_soreness'
-            if g >= 10 and s.injury_weeks_left >= 4: s.injured_ever_limiting = True
-        elif s.fatigue > 70: s.injury_status = 'niggle'
+            if g >= 11 and s.injury_weeks_left >= 4: s.injured_ever_limiting = True
+        elif s.fatigue > 62: s.injury_status = 'niggle'
         else: s.injury_status = 'healthy'
     s.recovery_score = 100 - s.fatigue
     # training: effect per week scaled by adherence, season weight and fatigue penalty; nothing while out
     if s.injury_status != 'out_weeks':
-        fp = 1.0 - 0.5 * max(0, s.fatigue - 60) / 40
+        fp = 1.0 - 0.5 * max(0, s.fatigue - 55) / 45
         base = SHARE[g] * SWN[w - 1] * adh * fp
         s.c_train += SIM['e_phys'] * base; s.c_skill += SIM['e_skill'] * base
         s.position_skill_rating = float(np.clip(s.position_skill_rating + 0.9 * adh * base * 52 * 0.25, 0, 100))
@@ -209,7 +217,7 @@ def pillar_scores(s, row):
     film = 0.5 * s.highlight_quality_score / 100 + 0.3 * s.position_skill_rating / 100 + 0.2 * float(s.full_game_tape_ready)
     acad = float(np.clip((s.core_gpa - 2.0) / 1.5, 0, 1)) * (0.4 if s.eligibility_flag == 'ineligible' else 0.75 if s.eligibility_flag == 'at_risk' else 1.0)
     outreach = 0.5 if g < SIM['outreach_start_grade'] else float(np.clip(0.6 * s.outreach_consistency + 0.4 * min(1, s.target_schools_count / 40), 0, 1))
-    health = float(np.clip(1 - s.fatigue / 100 * 0.6 - (0.3 if s.injury_status in ('out_weeks', 'niggle') else 0.0), 0, 1))
+    health = float(np.clip(1 - 0.8 * np.clip((s.fatigue - 30) / 50, 0, 1) - (0.45 if s.injury_status == 'out_weeks' else 0.25 if s.injury_status in ('niggle', 'minor_soreness') else 0.0), 0, 1))
     return dict(measurables=meas, film=film, academics=acad, outreach=outreach, health=health)
 
 
