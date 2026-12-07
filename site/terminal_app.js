@@ -173,8 +173,8 @@
     camps: 'Go to 3 or more college-hosted camps at schools you actually fit (camp check).', outreach: 'Send 40 or more personal emails with the film link, then follow up.',
     injury: 'Follow the lower-week version until cleared; trainer first, testing second.', metric: 'Run the weekly lift and skill blocks for this position; retest at the next test week.'
   };
-  function renderDx(e) {
-    const p = S.p, g = p.grade, w = p.week, d1 = e.t.d1, det = e.r.detail.d1, rho = M.RELIABILITY[g];
+  function dxRows(p, e) {
+    const g = p.grade, w = p.week, d1 = e.t.d1, det = e.r.detail.d1, rho = M.RELIABILITY[g];
     const hasOff = (p.offers.p4 + p.offers.g5 + p.offers.fcs + p.offers.other) > 0, c = hasOff ? 0.3 : 0.5;
     const raw = e.inp._raw, hand = p.timing === 'hand';
     const base = (ov) => evalP(p, ov).r.p.d1;
@@ -197,6 +197,12 @@
       rows.push({ grp: 'TRAIN', name: m.label.toUpperCase(), now: `${fmtV(m, v)} ${m.unit}`, goal: `${fmtV(m, tg)} ${m.unit} (D1 target)`, x, gain, how: HOW.metric, tab: 'ledger', order: 1 });
     });
     rows.sort((a, b) => b.gain - a.gain);
+    return rows;
+  }
+  function renderDx(e) {
+    const p = S.p, g = p.grade, w = p.week, d1 = e.t.d1, det = e.r.detail.d1, rho = M.RELIABILITY[g];
+    const hasOff = (p.offers.p4 + p.offers.g5 + p.offers.fcs + p.offers.other) > 0, c = hasOff ? 0.3 : 0.5;
+    const rows = dxRows(p, e), base = (ov) => evalP(p, ov).r.p.d1, vals = (ch) => Object.assign({}, e.inp.values, ch || {});
     const above = d1 >= 0.5;
     $('dx-head').innerHTML = above ? `<span style="color:var(--sig-green)">ABOVE 50%</span> · D1 ${pctS(d1)}% NOW · THE ITEMS BELOW ARE WHAT WOULD PULL IT BACK DOWN` : `<span style="color:var(--sig-red)">UNDER 50%</span> · D1 ${pctS(d1)}% NOW · ${(50 - d1 * 100).toFixed(1)} POINTS SHORT`;
     $('dx-meter').innerHTML = `<div class="meter-track" style="position:relative;height:10px"><div class="meter-fill" style="width:${Math.max(0.6, d1 * 100)}%;background-color:${above ? 'var(--sig-green)' : 'var(--sig-red)'}"></div><div style="position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--ink-primary)"></div></div><div class="prob-sub">BASE RATE 3.0% · YOU ${pctS(d1)}% · THRESHOLD 50%</div>`;
@@ -405,14 +411,14 @@
 
   // ----- actions
   function tab(t) {
-    S.tab = t; ['simulator', 'ledger', 'manual', 'roster'].forEach((k) => { $('view-' + k).classList.toggle('hidden', k !== t); $('tab-' + k).classList.toggle('active', k === t); $('tab-' + k).setAttribute('aria-selected', String(k === t)); });
+    S.tab = t; ['simulator', 'ledger', 'manual', 'roster', 'print'].forEach((k) => { $('view-' + k).classList.toggle('hidden', k !== t); $('tab-' + k).classList.toggle('active', k === t); $('tab-' + k).setAttribute('aria-selected', String(k === t)); });
     save(); try { if (location.hash !== '#' + t) history.replaceState(null, '', '#' + t); } catch (e) { /* sandbox */ }
     renderAll(); window.scrollTo(0, 0);
   }
   function theme() { S.dark = !S.dark; document.documentElement.classList.toggle('dark', S.dark); $('theme-label').textContent = S.dark ? 'DAY FILM' : 'NIGHT FILM'; save(); renderAll(); }
   function reset() { S = DEFAULT(); save(); document.documentElement.classList.remove('dark'); init2(); }
   function setPos(k) { S.p.pos = k; S.led.pos = k; if (D) $('ledger-pos').value = k; save(); buildPosStrip(); buildSliders(); syncInputs(); renderAll(); }
-  function renderAll() { if (!D) return; renderEstimator(); renderLedger(); if (S.tab === 'manual') { renderManual(); } if (S.tab === 'roster') renderRoster(); }
+  function renderAll() { if (!D) return; renderEstimator(); renderLedger(); if (S.tab === 'manual') { renderManual(); } if (S.tab === 'roster') renderRoster(); if (S.tab === 'print') renderPrint(); }
   function archetype(a) { const p = S.p; p.vals[p.pos] = {}; posM(p.pos).forEach((m) => { const r = rangeAt(m, p.grade, p.week); p.vals[p.pos][m.id] = a === 'avg' ? popAt(m, p.grade, p.week) : a === 'p25' ? r.p25 : r.target; }); delete p.wing[p.pos]; save(); buildSliders(); syncInputs(); renderAll(); }
   function copyEl(id) { const t = $(id).textContent; try { navigator.clipboard.writeText(t); } catch (e) { /* refused */ } const b = document.querySelector(`[data-el="${id}"]`); if (b) { const o = b.textContent; b.textContent = 'COPIED'; setTimeout(() => { b.textContent = o; }, 1200); } }
   function loadLogged() {
@@ -435,7 +441,7 @@
     else if (a === 'chk') { const k = ck(S.led.pos, S.led.grade, S.led.week, t.dataset.c, t.dataset.i); if (S.checks[k]) delete S.checks[k]; else S.checks[k] = 1; save(); renderLedger(); }
     else if (a === 'complete') { weekItems(S.led.pos, S.led.grade, S.led.week).forEach((c, ci) => c.items.forEach((_, i) => { S.checks[ck(S.led.pos, S.led.grade, S.led.week, ci, i)] = 1; })); save(); renderLedger(); }
     else if (a === 'loadlogged') loadLogged(); else if (a === 'core') { S.ncaa[t.dataset.k] = Math.max(0, S.ncaa[t.dataset.k] + +t.dataset.d); save(); renderAll(); }
-    else if (a === 'copy') copyEl(t.dataset.el); 
+    else if (a === 'copy') copyEl(t.dataset.el); else if (a === 'prs') { PR().sheet = t.dataset.v; save(); renderPrint(); } else if (a === 'prc') { PR().scope = t.dataset.v; save(); renderPrint(); } else if (a === 'print') printNow(); else if (a === 'prcopy') { try { navigator.clipboard.writeText($('print-sheet').innerText); t.textContent = 'COPIED'; setTimeout(() => { t.textContent = 'COPY AS TEXT'; }, 1200); } catch (e2) { /* refused */ } } 
     else if (a === 'campgo') campGo(); else if (a === 'sort') { S.rsort = { k: t.dataset.k, d: S.rsort.k === t.dataset.k ? -S.rsort.d : -1 }; save(); renderRoster(); }
     else if (a === 'loadr') { S.p = Object.assign(newProspect(), clone(S.roster[+t.dataset.i])); save(); init2(); tab('simulator'); } else if (a === 'delr') { S.roster.splice(+t.dataset.i, 1); save(); renderRoster(); }
     else if (a === 'cmdrun') { const it = cmdItems[+t.dataset.i]; closeCmd(); if (it) it[2](); }
@@ -451,6 +457,135 @@
     $('cc_out').innerHTML = `<div><span class="chip ${cls}">${r.verdict}</span> <b class="mono">SCORE ${r.score}</b> <span class="note">(${esc(r.thresholds || '7+ go, 4-6 maybe, under 4 skip')}; grade ${g})</span></div><div class="look"><b>Why</b><ul>${r.reasons.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div><div class="look"><b>Ask before paying</b><ul>${r.ask.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div>` + (r.instead.length ? `<div class="look"><b>Spend on this instead</b><ul>${r.instead.map((x) => '<li>' + esc(x) + '</li>').join('')}</ul></div>` : '');
   }
 
+  // ----- printable coach sheets: weekly group/player sheet, quarterly report, school-fit page
+  const PR = () => (S.pr || (S.pr = { sheet: 'week', scope: 'group', who: 'active', pos: S.p.pos, grade: S.p.grade, week: S.led.week, team: '', coach: '' }));
+  const MON = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+  const dlab = (s) => { const [mm, dd] = s.split('-'); return MON[+mm - 1] + ' ' + +dd; };
+  const line = (n, h) => Array.from({ length: n }, () => `<div class="fill" style="height:${h || 20}px"></div>`).join('');
+  const box = '<span class="cbx"></span>';
+  function prPlayers() {
+    const c = PR(), roster = S.roster || [];
+    const mk = (p) => Object.assign({ p }, { e: evalP(p === S.p ? p : Object.assign({}, p, { coresPace: true })) });
+    if (c.scope === 'group') return roster.filter((p) => p.pos === c.pos).map(mk);
+    if (c.who === 'active') return [mk(S.p)];
+    const p = roster[+c.who]; return p ? [mk(p)] : [mk(S.p)];
+  }
+  function sheetHead(title, sub, c, r) {
+    return `<div class="sh-top"><div><h1>${esc(title)}</h1><div class="sh-sub">${esc(sub)}</div></div><div class="sh-meta"><div>TEAM / SCHOOL <span class="fill-in">${esc(c.team)}</span></div><div>COACH <span class="fill-in">${esc(c.coach)}</span></div></div></div>`;
+  }
+  const sheetFoot = '<div class="sh-foot">Planning estimates from the playbook model, not a promise of a scholarship or a roster spot. Coach: write by hand, then give this page to the player and a parent.</div>';
+  function metricRows(pos, r, p, withNow) {
+    const mt = D.pos[pos].metrics, vs = p && p.vals && p.vals[pos] || {};
+    return mt.map((m, i) => {
+      if (m.id === 'height') return '';
+      const f = (col) => { const x = mv(r, i, col); return x; };
+      const now = withNow && vs[m.id] != null ? fmtV(posM(pos).find((q) => q.id === m.id) || m, vs[m.id]) : '';
+      return `<tr><td><b>${esc(m.label)}</b> <span class="mu">${esc(m.unit)}</span></td><td class="w">${esc(now)}</td><td class="w"></td><td class="n">${esc(f('floor'))}</td><td class="n">${esc(f('p25'))}</td><td class="n"><b>${esc(f('target'))}</b></td><td>${box} AHEAD ${box} ON TRACK ${box} BEHIND</td></tr>`;
+    }).join('');
+  }
+  const metricHead = '<thead><tr><th>METRIC</th><th>LAST</th><th>RESULT</th><th>D1 FLOOR</th><th>D1 25TH</th><th>D1 TARGET</th><th>STATUS</th></tr></thead>';
+  function planBlock(pos, g, w) {
+    const cols = weekItems(pos, g, w);
+    const short = (t) => { const x = clean(t).replace(/^[A-Z ]+: /, (m) => m); if (x.length <= 105) return x; const cut = x.slice(0, 105), sp = cut.lastIndexOf(' '); return cut.slice(0, sp > 60 ? sp : 105) + '…'; };
+    return `<div class="sh-h">THIS WEEK'S PLAN (SHORT FORM · FULL DETAIL ON THE WEEKLY LEDGER TAB)</div><div class="sh-cols">${cols.map((c) => `<div><div class="sh-ch">${esc(c.title)}</div>${c.items.slice(0, 6).map((t) => `<div class="sh-it">${box}<span>${esc(short(t))}</span></div>`).join('')}</div>`).join('')}</div>`;
+  }
+  function weekGroupSheet(c) {
+    const r = rowAt(c.pos, c.grade, c.week), pl = prPlayers(), n = Math.max(10, pl.length + 2);
+    const rows = Array.from({ length: n }, (_, i) => { const x = pl[i]; return `<tr><td class="w nm">${x ? esc(x.p.name) : ''}</td><td class="w g">${x ? x.p.grade : ''}</td><td class="w"></td><td class="w c">${box}</td><td class="w c"></td><td class="w"></td><td class="w"></td></tr>`; }).join('');
+    return `<div class="sheet">${sheetHead(`${c.pos} GROUP · WEEKLY COACH SHEET`, `Grade ${c.grade} plan · week of ${dlab(r[2])} · ${r[3]}${r[4] ? ' · TEST WEEK' : ''}${r[5] ? ' · DELOAD' : ''}`, c, r)}
+      ${r[6] ? `<div class="sh-ms"><b>MILESTONE:</b> ${esc(r[6].split(' | ').join(' · '))}</div>` : ''}
+      ${planBlock(c.pos, c.grade, c.week)}
+      <div class="sh-h">COACH FILLS IN, ONE ROW PER PLAYER</div>
+      <table class="sh-t"><thead><tr><th style="width:17%">PLAYER</th><th style="width:5%">GR</th><th style="width:15%">${r[4] ? 'TEST RESULTS' : 'LIFT / DRILL DONE'}</th><th style="width:7%">FILM</th><th style="width:9%">EFFORT 1–5</th><th>WORK ON THIS WEEK</th><th style="width:20%">PARENT / PLAYER NOTE</th></tr></thead><tbody>${rows}</tbody></table>
+      <div class="sh-h">GROUP NOTES</div>${line(3)}${sheetFoot}</div>`;
+  }
+  function weekPlayerSheet(c, x) {
+    const r = rowAt(c.pos, c.grade, c.week), p = x.p, top = dxRows(p, x.e).filter((q) => q.gain > 0.0005).slice(0, 3);
+    return `<div class="sheet">${sheetHead(`WEEKLY SHEET · ${p.name.toUpperCase()} · ${c.pos}`, `Grade ${c.grade} · week of ${dlab(r[2])} · ${r[3]}${r[4] ? ' · TEST WEEK' : ''}${r[5] ? ' · DELOAD' : ''}`, c, r)}
+      ${r[6] ? `<div class="sh-ms"><b>MILESTONE:</b> ${esc(r[6].split(' | ').join(' · '))}</div>` : ''}
+      ${planBlock(c.pos, c.grade, c.week)}
+      <div class="sh-h">COACH FILLS IN</div>
+      <table class="sh-t">${metricHead}<tbody>${metricRows(c.pos, r, p, true)}</tbody></table>
+      <div class="sh-rate">SKILL GRADE 1–5: TECHNIQUE <span class="fill-in s"></span> FOOTBALL IQ <span class="fill-in s"></span> EFFORT <span class="fill-in s"></span> FILM STUDY <span class="fill-in s"></span></div>
+      <div class="sh-h">WORK ON THIS WEEK (COACH WRITES, PLAYER AND PARENT KEEP THIS HALF)</div>
+      ${top.length ? `<div class="sh-sug">Model suggests starting with: ${top.map((q) => esc(q.name.toLowerCase())).join(', ')}.</div>` : ''}${line(3)}
+      <div class="sh-h">KEEP DOING</div>${line(1)}<div class="sh-h">PARENT: HOW TO HELP THIS WEEK</div>${line(1)}${sheetFoot}</div>`;
+  }
+  function quarterSheet(c, x) {
+    const p = x.p, q = Math.ceil(c.week / 13), w0 = (q - 1) * 13 + 1, w1 = Math.min(52, q * 13);
+    const r0 = rowAt(c.pos, c.grade, w0), r1 = rowAt(c.pos, c.grade, w1);
+    const miles = []; for (let k = w0; k <= w1; k++) { const rr = rowAt(c.pos, c.grade, k); if (rr[6]) miles.push(`<li><b>${dlab(rr[2])}:</b> ${esc(rr[6].split(' | ').join(' · '))}</li>`); }
+    const top = dxRows(p, x.e).filter((z) => z.gain > 0.0005).slice(0, 3);
+    const mt = D.pos[c.pos].metrics, vs = p.vals && p.vals[c.pos] || {};
+    const trs = mt.map((m, i) => { if (m.id === 'height') return ''; const have = vs[m.id] != null ? fmtV(posM(c.pos).find((z) => z.id === m.id) || m, vs[m.id]) : '';
+      return `<tr><td><b>${esc(m.label)}</b> <span class="mu">${esc(m.unit)}</span></td><td class="w">${esc(have)}</td><td class="w"></td><td class="n">${esc(mv(r1, i, 'p25'))}</td><td class="n"><b>${esc(mv(r1, i, 'target'))}</b></td><td>${box} AHEAD ${box} ON TRACK ${box} BEHIND</td></tr>`; }).join('');
+    return `<div class="sheet">${sheetHead(`QUARTERLY REPORT · ${p.name.toUpperCase()} · ${c.pos}`, `Grade ${c.grade} · quarter ${q} · ${dlab(r0[2])} to ${dlab(r1[2])}`, c, r1)}
+      <div class="sh-h">MEASURABLES (TARGETS ARE FOR THE LAST WEEK OF THE QUARTER)</div>
+      <table class="sh-t"><thead><tr><th>METRIC</th><th>START OF QUARTER</th><th>END OF QUARTER</th><th>D1 25TH</th><th>D1 TARGET</th><th>STATUS</th></tr></thead><tbody>${trs}</tbody></table>
+      <div class="sh-two"><div><div class="sh-h">ACADEMICS AND ELIGIBILITY</div><div class="sh-kv">Core GPA <span class="fill-in s">${p.gpa.toFixed(2)}</span> Cores done <span class="fill-in s"></span> of 16</div><div class="sh-kv">${box} On pace for 10/7 ${box} Tutor needed ${box} Counselor meeting set</div>
+        <div class="sh-h">EXPOSURE</div><div class="sh-kv">Schools emailed <span class="fill-in s"></span> Replies <span class="fill-in s"></span> Camps attended <span class="fill-in s"></span></div><div class="sh-kv">${box} Film updated ${box} Laser 40 on file ${box} Profile current</div></div>
+        <div><div class="sh-h">COACH RATING 1–5</div><div class="sh-kv">Technique <span class="fill-in s"></span> Football IQ <span class="fill-in s"></span></div><div class="sh-kv">Effort <span class="fill-in s"></span> Leadership <span class="fill-in s"></span></div><div class="sh-kv">Durability <span class="fill-in s"></span> Film study <span class="fill-in s"></span></div>
+        <div class="sh-h">COACH'S TIER OPINION</div><div class="sh-kv">${box} P4 ${box} G5 ${box} FCS ${box} D2 ${box} D3 ${box} NAIA / JUCO</div><div class="sh-kv">Best position now <span class="fill-in"></span></div></div></div>
+      ${miles.length ? `<div class="sh-h">THIS QUARTER'S MILESTONES</div><ul class="sh-ul">${miles.join('')}</ul>` : ''}
+      <div class="sh-h">TOP PRIORITIES FOR NEXT QUARTER</div>${top.length ? `<div class="sh-sug">Model suggests: ${top.map((z) => esc(z.name.toLowerCase() + ': ' + z.now + ' to ' + z.goal)).join('; ')}.</div>` : ''}${line(3)}
+      <div class="sh-h">COACH COMMENTS FOR PARENT AND PLAYER</div>${line(3)}${sheetFoot}</div>`;
+  }
+  const TIERINFO = [
+    ['P4', 'Power 4 FBS (full scholarships)', 'Needs elite size and speed for the position and film against top competition. Contact is mostly by invitation to their camps. Do not pass on a better-fit lower level to chase it.'],
+    ['G5', 'Group of 5 FBS (full scholarships)', 'Reachable for players who test at or near the D1 target line. Target schools within a day\'s drive that run camps and recruit your region.'],
+    ['FCS', 'FCS (partial scholarships, common walk-on route)', 'Best fit for players at the D1 25th-percentile line who are still growing. Strong academics help with aid stacking.'],
+    ['D2/D3/NAIA', 'Division II, III, NAIA and JUCO', 'Most players who play in college land here. Look for roster need at your position, academic fit, and coaches who answer. Academic aid can make D3 cost-competitive.']];
+  function fitSheet(c, x) {
+    const p = x.p, t = x.e.t, vals = Object.assign({}, x.e.inp.values), pr = projected(p), pt = tiers(pr);
+    const probs = [t.p4, t.g5, t.fcs, t.pwo], fut = [pt.p4, pt.g5, pt.fcs, pt.pwo];
+    let safe = 0; probs.forEach((v, i) => { if (v > probs[safe]) safe = i; });
+    const role = (i) => (i < safe - 1 ? 'REACH+' : i === safe - 1 ? 'REACH' : i === safe ? 'TARGET' : i === safe + 1 ? 'SAFETY' : 'SAFETY');
+    const first = ['REACH+', 'REACH', 'TARGET', 'SAFETY'];
+    const fit = PF.fit({ grade: p.grade, week: p.week, values: vals, height: vals.height, wingspan: p.wing && p.wing[p.pos] != null ? +p.wing[p.pos] : (vals.height != null ? vals.height + 2 : null), current: POS_LIST.slice(0, 8).includes(p.pos) ? p.pos : null });
+    const alt = fit.ranked.slice(0, 3).map((z) => z.pos).join(', ');
+    const split = { 'REACH+': 2, REACH: 8, TARGET: 16, SAFETY: 16 };
+    const rows = TIERINFO.map((z, i) => `<tr><td><b>${z[0]}</b><br><span class="mu">${esc(z[1])}</span></td><td class="n">${pctS(probs[i])}%<br><span class="mu">≈ ${(probs[i] * 500).toFixed(probs[i] * 500 < 10 ? 1 : 0)} / 500</span></td><td class="n">${pctS(fut[i])}%</td><td><b>${role(i)}</b></td><td>${esc(z[2])}</td></tr>`).join('');
+    const blank = Array.from({ length: 8 }, () => '<tr><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td><td class="w"></td></tr>').join('');
+    return `<div class="sheet">${sheetHead(`WHERE TO LOOK · ${p.name.toUpperCase()} · ${c.pos}`, `Grade ${p.grade} · class of ${2026 + (13 - p.grade)} · ${p.gpa.toFixed(2)} core GPA`, c, null)}
+      <div class="sh-h">WHAT THE MODEL SAYS TODAY (ESTIMATE FOR PLAYERS WITH THIS PROFILE)</div>
+      <table class="sh-t"><thead><tr><th>LEVEL</th><th>CHANCE NOW</th><th>SENIOR YR WITH PLAN</th><th>FOR YOUR LIST</th><th>WHAT TO DO</th></tr></thead><tbody>${rows}</tbody></table>
+      <div class="sh-sug">Most likely landing level now: <b>${TIERINFO[safe][0]}</b>. Any D1 (P4, G5 or FCS): ${pctS(t.d1)}% now, ${pctS(pt.d1)}% by senior year with the plan. Positions that fit this body and these numbers best: ${esc(alt)}.</div>
+      <div class="sh-h">BUILD A 40-SCHOOL LIST FROM THESE LEVELS</div>
+      <div class="sh-kv">About ${split['REACH+'] + split.REACH} reach schools, ${split.TARGET} target, ${split.SAFETY} safety. Move up a level only when a coach replies, invites you to camp, or your verified numbers pass that level's line.</div>
+      <div class="sh-h">CHECK EACH SCHOOL BEFORE IT GOES ON THE LIST</div>
+      <div class="sh-it">${box}<span>Roster need: how many ${c.pos}s graduate in the next two years, and how deep is the room?</span></div>
+      <div class="sh-it">${box}<span>Size and speed match: do their ${c.pos}s look like you now or at senior year?</span></div>
+      <div class="sh-it">${box}<span>Academic fit: your major is offered and your core GPA clears their admission line.</span></div>
+      <div class="sh-it">${box}<span>Distance and cost: can the family afford camps and an unofficial visit?</span></div>
+      <div class="sh-it">${box}<span>Contact: the position coach has your film and has answered once.</span></div>
+      <div class="sh-h">SCHOOLS TO CONTACT</div>
+      <table class="sh-t"><thead><tr><th>SCHOOL</th><th>LEVEL</th><th>POSITION COACH</th><th>EMAILED (DATE)</th><th>REPLY / CAMP</th></tr></thead><tbody>${blank}</tbody></table>
+      <div class="sh-h">COACH NOTES ON TIER AND FIT</div>${line(2)}${sheetFoot}</div>`;
+  }
+  function renderPrint() {
+    const c = PR(), r = rowAt(c.pos, c.grade, c.week); if (!r) return;
+    ['week', 'quarter', 'fit'].forEach((k) => $('pr-s-' + k).classList.toggle('active', c.sheet === k));
+    ['group', 'player'].forEach((k) => $('pr-c-' + k).classList.toggle('active', c.scope === k));
+    $('pr-pos').innerHTML = POS_LIST.map((k) => `<option value="${k}" ${k === c.pos ? 'selected' : ''}>${k} · ${esc(M.POSITIONS[k].name.toUpperCase())}</option>`).join('');
+    $('pr-grade').innerHTML = [9, 10, 11, 12].map((g) => `<option value="${g}" ${g === c.grade ? 'selected' : ''}>GRADE ${g}</option>`).join('');
+    $('pr-week').innerHTML = D.pos[c.pos].rows.filter((z) => z[0] === c.grade).map((z) => `<option value="${z[1]}" ${z[1] === c.week ? 'selected' : ''}>WEEK OF ${dlab(z[2])}${z[4] ? ' · TEST' : ''}</option>`).join('');
+    const ro = S.roster || [];
+    $('pr-who').innerHTML = `<option value="active" ${c.who === 'active' ? 'selected' : ''}>ACTIVE PROSPECT · ${esc(S.p.name.toUpperCase())} (${S.p.pos})</option>` + ro.map((z, i) => `<option value="${i}" ${String(c.who) === String(i) ? 'selected' : ''}>${esc(z.name.toUpperCase())} (${z.pos})</option>`).join('');
+    $('pr-who-wrap').classList.toggle('hidden', c.scope === 'group');
+    $('pr-team').value = c.team; $('pr-coach').value = c.coach;
+    // player scope uses the chosen player's position and grade
+    let html = '';
+    if (c.sheet === 'week' && c.scope === 'group') html = weekGroupSheet(c);
+    else {
+      let pl = prPlayers(); const cc = Object.assign({}, c);
+      if (c.scope === 'player') { cc.pos = pl[0].p.pos; }
+      if (!pl.length) pl = [{ p: Object.assign(newProspect(), { name: '', pos: c.pos, grade: c.grade, week: c.week }), e: null }].map((z) => { z.p.vals = {}; z.e = evalP(Object.assign({}, z.p, { coresPace: true })); return z; });
+      html = pl.map((x) => (c.sheet === 'week' ? weekPlayerSheet(cc, x) : c.sheet === 'quarter' ? quarterSheet(cc, x) : fitSheet(cc, x))).join('');
+    }
+    $('print-sheet').innerHTML = html;
+  }
+  function printNow() { try { window.print(); } catch (e) { /* blocked */ } $('pr-hint').classList.remove('hidden'); }
+
   // ----- input wiring
   function wire() {
     $('in-name').addEventListener('input', () => { S.p.name = $('in-name').value; save(); renderEstimator(); if (S.tab === 'manual') renderOutreach(); });
@@ -464,6 +599,8 @@
     $('ledger-wk-slider').addEventListener('input', () => { S.led.week = +$('ledger-wk-slider').value; save(); renderLedger(); });
     ['out-school', 'out-coach', 'out-hudl'].forEach((id) => $(id).addEventListener('input', () => renderOutreach()));
         $('roster-search').addEventListener('input', renderRoster);
+    [['pr-pos', 'pos'], ['pr-grade', 'grade'], ['pr-week', 'week'], ['pr-who', 'who']].forEach(([id, k]) => $(id).addEventListener('change', () => { PR()[k] = k === 'grade' || k === 'week' ? +$(id).value : $(id).value; if (k === 'grade') PR().week = Math.min(PR().week, 52); save(); renderPrint(); }));
+    $('pr-team').addEventListener('input', () => { PR().team = $('pr-team').value; save(); renderPrint(); }); $('pr-coach').addEventListener('input', () => { PR().coach = $('pr-coach').value; save(); renderPrint(); });
     $('guide-sel').addEventListener('change', () => { S.guide = $('guide-sel').value; save(); renderGuide(); });
     $('cmd-input').addEventListener('input', () => { cmdSel = 0; renderCmd(); });
     $('cmd-input').addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') { cmdSel = Math.min(cmdItems.length - 1, cmdSel + 1); renderCmd(); e.preventDefault(); } else if (e.key === 'ArrowUp') { cmdSel = Math.max(0, cmdSel - 1); renderCmd(); e.preventDefault(); } else if (e.key === 'Enter') { const it = cmdItems[cmdSel]; closeCmd(); if (it) it[2](); } });
@@ -472,10 +609,10 @@
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); if ($('cmd-modal').classList.contains('hidden')) openCmd(); else closeCmd(); return; }
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) { if (e.key === 'Escape') { closeCmd(); $('csv-modal').classList.add('hidden'); } return; }
       if (e.key === '/') { e.preventDefault(); if (S.tab === 'roster') $('roster-search').focus(); else openCmd(); }
-      else if (e.key === '1') tab('simulator'); else if (e.key === '2') tab('ledger'); else if (e.key === '3') tab('manual'); else if (e.key === '4') tab('roster');
+      else if (e.key === '1') tab('simulator'); else if (e.key === '2') tab('ledger'); else if (e.key === '3') tab('manual'); else if (e.key === '4') tab('roster'); else if (e.key === '5') tab('print');
       else if (e.key.toLowerCase() === 't') theme(); else if (e.key.toLowerCase() === 'r') reset(); else if (e.key === 'Escape') { closeCmd(); $('csv-modal').classList.add('hidden'); }
     });
-    window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster'].includes(h) && h !== S.tab) tab(h); });
+    window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster', 'print'].includes(h) && h !== S.tab) tab(h); });
   }
   function init2() {
     document.documentElement.classList.toggle('dark', S.dark); $('theme-label').textContent = S.dark ? 'DAY FILM' : 'NIGHT FILM';
@@ -486,7 +623,7 @@
   function decodeRoadmap(d) { if (!d.enc) return d; const Sx = d.S, f = (a) => a.map((i) => Sx[i]); Object.keys(d.pos).forEach((k) => { const P = d.pos[k]; P.rows.forEach((r) => { for (let n = 1; n <= 4; n++) r[r.length - n] = f(r[r.length - n]); }); ['stat', 'recruit', 'train', 'fit', 'extra', 'lower'].forEach((m) => Object.keys(P[m]).forEach((x) => { P[m][x] = f(P[m][x]); })); }); Object.keys(d.days).forEach((x) => { d.days[x] = f(d.days[x]); }); d.enc = 0; d.S = null; return d; }
   Promise.all([fetch('roadmap-data.json').then((r) => r.json()), fetch('guides.json').then((r) => r.json())]).then(([d, g]) => {
     D = decodeRoadmap(d); GUIDES = g; $('loading').classList.add('hidden'); wire();
-    const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster'].includes(h)) S.tab = h;
+    const h = location.hash.slice(1); if (['simulator', 'ledger', 'manual', 'roster', 'print'].includes(h)) S.tab = h;
     init2();
   }).catch((e) => { $('loading').innerHTML = '<div class="panel-body mono" style="color:var(--sig-red)">COULD NOT LOAD DATA: ' + esc(e.message) + '</div>'; });
 })();

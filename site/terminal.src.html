@@ -47,6 +47,7 @@
         <button id="tab-ledger" class="nav-tab" role="tab" data-act="tab" data-tab="ledger"><span>02 WEEKLY LEDGER</span><span class="keycap">2</span></button>
         <button id="tab-manual" class="nav-tab" role="tab" data-act="tab" data-tab="manual"><span>03 TOOLS + GUIDES</span><span class="keycap">3</span></button>
         <button id="tab-roster" class="nav-tab" role="tab" data-act="tab" data-tab="roster"><span>04 ROSTER</span><span class="keycap">4</span></button>
+        <button id="tab-print" class="nav-tab" role="tab" data-act="tab" data-tab="print"><span>05 PRINT SHEETS</span><span class="keycap">5</span></button>
       </nav>
       <div class="topbar-actions no-print">
         <button class="btn btn-sm" data-act="cmd"><span>CMD</span><span class="keycap">⌘K</span></button>
@@ -58,7 +59,7 @@
   </header>
 
   <div class="shell">
-    <div class="telemetry-strip">
+    <div class="telemetry-strip no-print">
       <div class="telemetry-cell"><div class="telemetry-label">ACTIVE PROSPECT</div><div id="tel-name" class="telemetry-val">–</div></div>
       <div class="telemetry-cell"><div class="telemetry-label">FBS CONTACT WINDOW</div><div id="tel-window" class="telemetry-val">–</div></div>
       <div class="telemetry-cell"><div class="telemetry-label" id="tel-m-label">VERIFIED 40-YD</div><div id="tel-forty" class="telemetry-val">–</div></div>
@@ -66,7 +67,7 @@
       <div class="telemetry-cell"><div class="telemetry-label">PLAN ADHERENCE</div><div id="tel-adh" class="telemetry-val">–</div></div>
       <div class="telemetry-cell"><div class="telemetry-label">D1 ODDS (NOW)</div><div id="tel-d1" class="telemetry-val">–</div></div>
     </div>
-    <div class="diff-strip" style="margin-bottom:16px"><div class="diff-metrics"><span>MODEL ESTIMATES CALIBRATED TO NCAA BASE RATES (D1 = 3.0% OF HIGH SCHOOL PLAYERS).</span><span>75–95% APPEARS ONLY WITH WRITTEN D1 OFFERS.</span><span>PLAN RULES ARE ASSUMPTIONS, NOT NCAA RULES.</span></div></div>
+    <div class="diff-strip no-print" style="margin-bottom:16px"><div class="diff-metrics"><span>MODEL ESTIMATES CALIBRATED TO NCAA BASE RATES (D1 = 3.0% OF HIGH SCHOOL PLAYERS).</span><span>75–95% APPEARS ONLY WITH WRITTEN D1 OFFERS.</span><span>PLAN RULES ARE ASSUMPTIONS, NOT NCAA RULES.</span></div></div>
 
     <div id="loading" class="panel"><div class="panel-body mono">LOADING ROADMAP DATA…</div></div>
 
@@ -223,6 +224,27 @@
         <div class="panel-header"><div class="panel-title"><span class="sec-code">GUIDES</span> THE FULL PLAYBOOK, FILE BY FILE</div><select id="guide-sel" class="select-input" style="width:auto;max-width:60%"></select></div>
         <div id="guide-view" class="prose"></div>
       </div>
+    </section>
+
+    <!-- 05 PRINT -->
+    <section id="view-print" role="tabpanel" class="hidden" style="display:flex;flex-direction:column;gap:16px">
+      <div class="panel no-print">
+        <div class="panel-header"><div class="panel-title"><span class="sec-code">PRINT</span> COACH SHEETS FOR EACH POSITION GROUP · FILL IN BY HAND, THEN HAND BACK TO PLAYER AND PARENT</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-sm" data-act="prcopy">COPY AS TEXT</button><button class="btn btn-sm" style="background:var(--ink-primary);color:var(--bg-surface)" data-act="print">PRINT</button></div></div>
+        <div class="panel-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+          <div><div class="field-label">SHEET</div><div class="seg-row"><button id="pr-s-week" class="seg-opt" data-act="prs" data-v="week">WEEKLY</button><button id="pr-s-quarter" class="seg-opt" data-act="prs" data-v="quarter">QUARTERLY</button><button id="pr-s-fit" class="seg-opt" data-act="prs" data-v="fit">WHERE TO LOOK</button></div></div>
+          <div><div class="field-label">FOR</div><div class="seg-row"><button id="pr-c-group" class="seg-opt" data-act="prc" data-v="group">POSITION GROUP</button><button id="pr-c-player" class="seg-opt" data-act="prc" data-v="player">ONE PLAYER</button></div></div>
+          <div><div class="field-label">POSITION GROUP</div><select id="pr-pos" class="select-input"></select></div>
+          <div id="pr-who-wrap"><div class="field-label">PLAYER</div><select id="pr-who" class="select-input"></select></div>
+          <div><div class="field-label">GRADE</div><select id="pr-grade" class="select-input"></select></div>
+          <div><div class="field-label">WEEK</div><select id="pr-week" class="select-input"></select></div>
+          <div><div class="field-label">TEAM / SCHOOL (PRINTS ON SHEET)</div><input id="pr-team" class="text-input" type="text" /></div>
+          <div><div class="field-label">COACH (PRINTS ON SHEET)</div><input id="pr-coach" class="text-input" type="text" /></div>
+        </div>
+        <div class="note" style="padding:0 16px 12px">Weekly = the week's plan plus a results row per player. Quarterly = a report with measurables, grades and next priorities. Where to look = the school levels that fit, with a list to build. A position group prints one page of rows (weekly) or one page per roster player (quarterly and where to look). Roster players come from the Roster tab; blank rows print when the group has none.</div>
+        <div id="pr-hint" class="note hidden" style="padding:0 16px 12px;color:var(--sig-amber);font-weight:700">If nothing happened when you pressed PRINT, this viewer blocks printing: use your browser's print command (Ctrl or Cmd + P) or open the page file from the repo in a browser. COPY AS TEXT pastes the sheet into any document.</div>
+      </div>
+      <div id="print-sheet"></div>
     </section>
 
     <!-- 04 ROSTER -->
