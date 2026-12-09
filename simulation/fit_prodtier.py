@@ -9,7 +9,7 @@ Input CSV (one row per player, evaluated at the end of grade 12 unless a grade c
 
 The model fitted is  logit P(D1) = calculator logit + a + beta * tanh((prod_index * m[tier] - 50) / 32)
 with the 3A-4A multiplier fixed at 1.00, and a ridge pull toward today's plan values so a small file cannot swing the numbers.
-Nothing is applied automatically: the result is written to simulation/fitted_prodtier.json for you to review, then copied into calculator/prodtier.js.
+If the file deliberately oversamples D1 signees, pass --true-rate 0.03 to correct the intercept. Nothing is applied automatically: the result is written to simulation/fitted_prodtier.json for you to review, then copied into calculator/prodtier.js.
 
 Run:  python3 simulation/fit_prodtier.py players.csv        python3 simulation/fit_prodtier.py --demo   (synthetic file, tests the pipeline only)
 """
@@ -116,7 +116,7 @@ def demo(path):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('csv', nargs='?'); ap.add_argument('--demo', action='store_true'); ap.add_argument('--lam', type=float, default=2.0, help='ridge pull toward the plan values (higher = stickier)'); ap.add_argument('--boot', type=int, default=150)
+    ap = argparse.ArgumentParser(); ap.add_argument('csv', nargs='?'); ap.add_argument('--demo', action='store_true'); ap.add_argument('--lam', type=float, default=2.0, help='ridge pull toward the plan values (higher = stickier)'); ap.add_argument('--boot', type=int, default=150); ap.add_argument('--true-rate', type=float, default=None, help='true D1 share of the population when the file deliberately oversamples D1 signees, e.g. 0.03; corrects the intercept a')
     a = ap.parse_args()
     path = a.csv
     if a.demo: path = os.path.join(HERE, 'demo_players.csv'); demo(path)
@@ -141,6 +141,9 @@ def main():
     names = ['intercept a', 'production effect beta', 'multiplier 1A-2A', 'multiplier 5A-6A', 'multiplier 7A / NATL']
     L = [f'# Fit of the tier and production rules ({os.path.basename(path)})', '', f'{n} players, {int(y.sum())} D1 signees, per tier {tiers.tolist()}, ridge {a.lam}.', '', '| Parameter | Plan value | Fitted | 90% bootstrap range |', '|---|---|---|---|']
     for i, nm in enumerate(names): L.append(f'| {nm} | {PRIOR[i]:.2f} | {th[i]:.2f} | {lo[i]:.2f} to {hi[i]:.2f} |')
+    if a.true_rate:
+        lg = lambda p: np.log(p / (1 - p)); delta = lg(y.mean()) - lg(a.true_rate)
+        L += ['', f'Oversampling correction: file D1 share {100 * y.mean():.1f}% vs true {100 * a.true_rate:.1f}% shifts the intercept by {delta:+.2f}. Corrected intercept a = {th[0] - delta:.2f}. This is valid only if D1 signees were oversampled uniformly across tiers and production levels; the multipliers and production effect are not shifted.']
     L += ['', '3A-4A multiplier is fixed at 1.00. A fitted value whose range contains the plan value is not evidence for changing it.', '', '## 5-fold cross-validated accuracy', '', '| Model | Brier | Log loss | AUC |', '|---|---|---|---|']
     for k, v in cv.items(): L.append(f'| {k} | {v["brier"]:.5f} | {v["logloss"]:.5f} | {v["auc"]:.4f} |')
     L += ['', 'Only adopt the fitted values if the fitted row beats the plan row here AND the ranges exclude the plan values. Re-run with more players before changing the terminal.']
