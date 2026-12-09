@@ -48,36 +48,10 @@
     const q = (over && over.prod != null) ? Object.assign({}, p, { prod: over.prod }) : p; return Object.assign({ position: p.pos, grade: p.grade, week: p.week, values: v, offers: Object.assign({}, p.offers), _raw: raw, _prodLn: prodLn(q) }, idx, over || {});
   }
   function mapIdxFor(p) { return { gpaIdx: gpaIdx(p.gpa), coresIdx: p.coresPace === false ? 0 : (p === S.p ? (coresOnPace(p.grade) ? 1 : 0) : 1), honorsIdx: p.fac.honors, verifiedIdx: p.timing === 'hand' ? 0 : p.fac.verified, campsIdx: p.fac.camps, outreachIdx: p.fac.outreach, injuryIdx: p.fac.injury }; }
-  // ----- competition tier + varsity production (plan rules; every number here is an assumption, see the note on the page)
-  const TIERS = [{ k: '1A-2A', m: 0.78 }, { k: '3A-4A', m: 1.00 }, { k: '5A-6A', m: 1.12 }, { k: '7A / NATL', m: 1.24 }];
-  const tierOf = (p) => TIERS[p.comp == null ? 1 : p.comp] || TIERS[1];
-  const prodOf = (p) => (p.prod == null ? 50 : p.prod);
-  const PROD_POS = ['QB', 'RB', 'WR', 'TE', 'OL', 'DL', 'LB', 'DB'];
-  // stat anchors per position: [label, value at index 0, value at index 75 (the D1-translatable line), decimals, cap]
-  const PSTAT = {
-    QB: [['COMP %', 44, 62, 0, 80], ['YPA', 5.0, 8.2, 1, 12], ['TD:INT', 0.8, 3.0, 1, 9]], RB: [['RUSH YDS', 400, 1500, 0, 3500], ['YPC', 3.6, 6.2, 1, 10], ['TD', 3, 22, 0, 45]],
-    WR: [['REC YDS', 120, 1050, 0, 2500], ['TD', 0, 10, 0, 28], ['YPR', 9.5, 15.5, 1, 26]], TE: [['REC YDS', 40, 620, 0, 1500], ['TD', 0, 8, 0, 20], ['YPR', 8.0, 13.5, 1, 22]],
-    OL: [['PANCAKES/GM', 0.3, 3.0, 1, 7], ['SACK-FREE %', 80, 96, 0, 100]], DL: [['TFL', 1, 18, 0, 40], ['SACKS', 0, 9, 1, 25]],
-    LB: [['SOLO TKL', 20, 85, 0, 160], ['TFL', 1, 12, 0, 30], ['MISSED TKL %', 20, 8, 0, 0]], DB: [['PBU', 0, 9, 0, 25], ['INT', 0, 3, 0, 12], ['COMP % ALLOWED', 62, 42, 0, 20]]
-  };
-  const pstats = (pos, idx) => (PSTAT[pos] || []).map(([l, a, b, dp, cap]) => { let v = a + (b - a) * (idx / 75); v = b > a ? Math.min(v, cap) : Math.max(v, cap); return `${dp ? v.toFixed(dp) : Math.round(v).toLocaleString('en-US')} ${l}`; });
-  const weightedProd = (p) => Math.min(100, prodOf(p) * tierOf(p).m);
-  const PROD_BETA = 0.7;   // max swing about exp(+-0.7), diminishing above 75 (tanh)
-  function prodLn(p, wOverride) {
-    if (!PROD_POS.includes(p.pos)) return 0;
-    const w = wOverride != null ? wOverride : weightedProd(p); let ln = PROD_BETA * Math.tanh((w - 50) / 32);
-    const blocked = gpaIdx(p.gpa) === 0 || (p.grade >= 10 && !p.film);   // stats never override an academic disqualifier or missing film
-    if (blocked) ln = Math.min(ln, 0);
-    if (p.grade === 9) ln *= 0.5;   // freshman and JV production carries little weight
-    return ln;
-  }
-  const sig = (x) => 1 / (1 + Math.exp(-x)), lgt = (x) => Math.log(x / (1 - x));
-  function PROB(inp) {
-    const r = M.probabilities(inp), ln = inp._prodLn || 0; if (!ln) return r;
-    const sh = (x, f) => sig(lgt(Math.min(0.999999, Math.max(1e-9, x))) + ln * f);
-    const q = Object.assign({}, r.p); q.ncaa = sh(q.ncaa, 0.5); q.d1 = Math.min(q.ncaa, sh(q.d1, 1)); q.fbs = Math.min(q.d1, sh(q.fbs, 1.15)); q.p4 = Math.min(q.fbs, sh(q.p4, 1.3));
-    return Object.assign({}, r, { p: q, prodLn: ln });
-  }
+  // ----- competition tier + varsity production: shared rules live in calculator/prodtier.js
+  const PT = window.ProdTier, TIERS = PT.TIERS, PROD_POS = PT.PROD_POS, PSTAT = PT.PSTAT, tierOf = PT.tierOf, prodOf = PT.prodOf, pstats = PT.pstats, weightedProd = PT.weightedProd;
+  const prodLn = (p, w) => PT.prodLn(Object.assign({}, p, { film: p.film }), w);
+  function PROB(inp) { const r = M.probabilities(inp), ln = inp._prodLn || 0; return ln ? Object.assign({}, r, { p: PT.shift(r.p, ln), prodLn: ln }) : r; }
   const tiers = (r) => { const p = r.p; return { p4: p.p4, g5: Math.max(0, p.fbs - p.p4), fcs: Math.max(0, p.d1 - p.fbs), pwo: Math.max(0, p.ncaa - p.d1), none: Math.max(0, 1 - p.ncaa), d1: p.d1, ncaa: p.ncaa, fbs: p.fbs }; };
   const evalP = (p, over) => { const inp = inputOf(p, over); const r = PROB(inp); return { inp, r, t: tiers(r) }; };
   function projected(p, adhOverride) {   // plan projection: remaining training share x adherence x 0.25 sd on every non-height metric, evaluated in the spring of grade 12

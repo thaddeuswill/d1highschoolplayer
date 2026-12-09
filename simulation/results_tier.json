@@ -1,0 +1,339 @@
+{
+ "playbook": {
+  "n": 18800,
+  "base_rate": 0.08648936170212766,
+  "models": {
+   "calculator only": {
+    "brier": 0.06357016875497971,
+    "logloss": 0.21730269438184246,
+    "auc": 0.8937000867039065,
+    "mean_pred": 0.045039638316668545
+   },
+   "plus tier x production": {
+    "brier": 0.058385780598637686,
+    "logloss": 0.19515131540864533,
+    "auc": 0.9133947150581323,
+    "mean_pred": 0.05342787086620663
+   },
+   "plus production, tier ignored": {
+    "brier": 0.0582976553220921,
+    "logloss": 0.19480148605127387,
+    "auc": 0.9134889677765998,
+    "mean_pred": 0.05372586757941393
+   }
+  },
+  "by_tier": {
+   "1A-2A": {
+    "n": 4711,
+    "observed": 0.08681808533220123,
+    "mean_prod_raw": 58.036929670916464,
+    "calculator only": 0.044680427283047476,
+    "plus tier x production": 0.04845039691390672,
+    "plus production, tier ignored": 0.05800351610266791
+   },
+   "3A-4A": {
+    "n": 6484,
+    "observed": 0.08698334361505243,
+    "mean_prod_raw": 49.77840816934103,
+    "calculator only": 0.04519492041232894,
+    "plus tier x production": 0.05401782699730335,
+    "plus production, tier ignored": 0.05401782699730335
+   },
+   "5A-6A": {
+    "n": 5433,
+    "observed": 0.08521995214430333,
+    "mean_prod_raw": 46.09770373493312,
+    "calculator only": 0.04486290398553005,
+    "plus tier x production": 0.05542515326414176,
+    "plus production, tier ignored": 0.05125080588690715
+   },
+   "7A / NATL": {
+    "n": 2172,
+    "observed": 0.08747697974217311,
+    "mean_prod_raw": 42.05229967651562,
+    "calculator only": 0.04579727721731422,
+    "plus tier x production": 0.05746671477379043,
+    "plus production, tier ignored": 0.049767277854158305
+   }
+  },
+  "by_prod": {
+   "0-30": {
+    "n": 2679,
+    "observed": 0.0,
+    "calculator only": 0.007290302157692734,
+    "plus tier x production": 0.00480498941946331,
+    "plus production, tier ignored": 0.0046581466887788804
+   },
+   "30-50": {
+    "n": 6732,
+    "observed": 0.007724301841948901,
+    "calculator only": 0.02226137359236382,
+    "plus tier x production": 0.02051765904246811,
+    "plus production, tier ignored": 0.019469576666442764
+   },
+   "50-70": {
+    "n": 6791,
+    "observed": 0.08025327639522897,
+    "calculator only": 0.05438674158547094,
+    "plus tier x production": 0.06490008354881248,
+    "plus production, tier ignored": 0.06424445619596467
+   },
+   "70-85": {
+    "n": 2056,
+    "observed": 0.313715953307393,
+    "calculator only": 0.10028269154429306,
+    "plus tier x production": 0.1334310495588542,
+    "plus production, tier ignored": 0.13891443804109752
+   },
+   "85-100": {
+    "n": 542,
+    "observed": 0.7084870848708487,
+    "calculator only": 0.1878770072456033,
+    "plus tier x production": 0.2553059403746442,
+    "plus production, tier ignored": 0.26680029290767143
+   }
+  },
+  "high_prod_by_tier": {
+   "1A-2A": {
+    "n": 1193,
+    "observed": 0.2908633696563286,
+    "calculator only": 0.09671148094891618,
+    "plus tier x production": 0.11821750584515525,
+    "plus production, tier ignored": 0.13819435683856487
+   },
+   "3A-4A": {
+    "n": 817,
+    "observed": 0.4430844553243574,
+    "calculator only": 0.12715426489231693,
+    "plus tier x production": 0.17693722475796084,
+    "plus production, tier ignored": 0.17693722475796084
+   },
+   "5A-6A": {
+    "n": 470,
+    "observed": 0.5276595744680851,
+    "calculator only": 0.14591311735209075,
+    "plus tier x production": 0.20963207958212315,
+    "plus production, tier ignored": 0.20021712196082905
+   },
+   "7A / NATL": {
+    "n": 118,
+    "observed": 0.6101694915254238,
+    "calculator only": 0.17092843557305895,
+    "plus tier x production": 0.24230324637236658,
+    "plus production, tier ignored": 0.2261713195864648
+   }
+  },
+  "p4_mean": {
+   "calculator only": 0.014776702871882739,
+   "plus tier x production": 0.0200085678171606,
+   "plus production, tier ignored": 0.020138863420725742
+  }
+ },
+ "control": {
+  "n": 18800,
+  "base_rate": 0.028617021276595746,
+  "models": {
+   "calculator only": {
+    "brier": 0.023215741417288438,
+    "logloss": 0.08834429145508713,
+    "auc": 0.9213096730407749,
+    "mean_pred": 0.01948817141900247
+   },
+   "plus tier x production": {
+    "brier": 0.021814835786601035,
+    "logloss": 0.0807541595571781,
+    "auc": 0.9377037413704448,
+    "mean_pred": 0.02418537477051049
+   },
+   "plus production, tier ignored": {
+    "brier": 0.021793963989476615,
+    "logloss": 0.08067924666927946,
+    "auc": 0.9377815025329376,
+    "mean_pred": 0.024329505068227526
+   }
+  },
+  "by_tier": {
+   "1A-2A": {
+    "n": 4711,
+    "observed": 0.02823179791976226,
+    "mean_prod_raw": 58.00410933976498,
+    "calculator only": 0.019563066113780024,
+    "plus tier x production": 0.021897205599407502,
+    "plus production, tier ignored": 0.026627366144329926
+   },
+   "3A-4A": {
+    "n": 6484,
+    "observed": 0.02945712523133868,
+    "mean_prod_raw": 49.755771644313,
+    "calculator only": 0.019594123126680785,
+    "plus tier x production": 0.024513201212708932,
+    "plus production, tier ignored": 0.024513201212708932
+   },
+   "5A-6A": {
+    "n": 5433,
+    "observed": 0.02816123688569851,
+    "mean_prod_raw": 46.09782319104797,
+    "calculator only": 0.0190553917213895,
+    "plus tier x production": 0.02480169957822663,
+    "plus production, tier ignored": 0.022751398016151544
+   },
+   "7A / NATL": {
+    "n": 2172,
+    "observed": 0.028084714548802948,
+    "mean_prod_raw": 42.1353185264114,
+    "calculator only": 0.020091980036612053,
+    "plus tier x production": 0.02662802929791827,
+    "plus production, tier ignored": 0.0227445816260512
+   }
+  },
+  "by_prod": {
+   "0-30": {
+    "n": 2634,
+    "observed": 0.0,
+    "calculator only": 0.0027024762528287875,
+    "plus tier x production": 0.0017604531108176091,
+    "plus production, tier ignored": 0.0017050256562126714
+   },
+   "30-50": {
+    "n": 6811,
+    "observed": 0.0007341065922771986,
+    "calculator only": 0.008651924481473417,
+    "plus tier x production": 0.007958603590739084,
+    "plus production, tier ignored": 0.0075077232689995605
+   },
+   "50-70": {
+    "n": 6783,
+    "observed": 0.015037593984962405,
+    "calculator only": 0.023163832139015048,
+    "plus tier x production": 0.028473275878281884,
+    "plus production, tier ignored": 0.028004544462666404
+   },
+   "70-85": {
+    "n": 2037,
+    "observed": 0.10996563573883161,
+    "calculator only": 0.04629912431566735,
+    "plus tier x production": 0.0649113736157114,
+    "plus production, tier ignored": 0.06742577407214861
+   },
+   "85-100": {
+    "n": 535,
+    "observed": 0.38691588785046727,
+    "calculator only": 0.09140084664304027,
+    "plus tier x production": 0.1317444201824104,
+    "plus production, tier ignored": 0.1391914535398587
+   }
+  },
+  "high_prod_by_tier": {
+   "1A-2A": {
+    "n": 1167,
+    "observed": 0.10711225364181662,
+    "calculator only": 0.0455499404395056,
+    "plus tier x production": 0.05769911416828795,
+    "plus production, tier ignored": 0.06871066245852372
+   },
+   "3A-4A": {
+    "n": 814,
+    "observed": 0.1977886977886978,
+    "calculator only": 0.06001494603798712,
+    "plus tier x production": 0.08840481345399488,
+    "plus production, tier ignored": 0.08840481345399488
+   },
+   "5A-6A": {
+    "n": 467,
+    "observed": 0.2334047109207709,
+    "calculator only": 0.06701481322802026,
+    "plus tier x production": 0.10362561345957816,
+    "plus production, tier ignored": 0.09821951984385371
+   },
+   "7A / NATL": {
+    "n": 124,
+    "observed": 0.2903225806451613,
+    "calculator only": 0.07988632935266865,
+    "plus tier x production": 0.12111441113892599,
+    "plus production, tier ignored": 0.1112770356537294
+   }
+  },
+  "p4_mean": {
+   "calculator only": 0.005829339017538544,
+   "plus tier x production": 0.008313165376710214,
+   "plus production, tier ignored": 0.008378014215967013
+  }
+ },
+ "sensitivity": [
+  {
+   "scale": 0.0,
+   "inflate": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "brier_base": 0.06370518067507151,
+   "brier_mod": 0.05881897685966353,
+   "brier_notier": 0.05841431041954372,
+   "obs_gap": -0.0007302325439285245,
+   "gap_mod": 0.019327548129529845,
+   "gap_notier": 0.0026083746112862335
+  },
+  {
+   "scale": 0.5,
+   "inflate": [
+    4.0,
+    0.0,
+    -2.0,
+    -4.0
+   ],
+   "brier_base": 0.06370518067507151,
+   "brier_mod": 0.058687147518906364,
+   "brier_notier": 0.05842615890002877,
+   "obs_gap": -0.0007302325439285245,
+   "gap_mod": 0.014855979498322312,
+   "gap_notier": -0.002317560674845495
+  },
+  {
+   "scale": 1.0,
+   "inflate": [
+    8.0,
+    0.0,
+    -4.0,
+    -8.0
+   ],
+   "brier_base": 0.06370518067507151,
+   "brier_mod": 0.05859514528902255,
+   "brier_notier": 0.058483066324717566,
+   "obs_gap": -0.0007302325439285245,
+   "gap_mod": 0.010143299476997963,
+   "gap_notier": -0.007159676082450411
+  },
+  {
+   "scale": 1.5,
+   "inflate": [
+    12.0,
+    0.0,
+    -6.0,
+    -12.0
+   ],
+   "brier_base": 0.06370518067507151,
+   "brier_mod": 0.05854836922272405,
+   "brier_notier": 0.05858131414209226,
+   "obs_gap": -0.0007302325439285245,
+   "gap_mod": 0.005279045701621368,
+   "gap_notier": -0.011839340667607043
+  },
+  {
+   "scale": 2.0,
+   "inflate": [
+    16.0,
+    0.0,
+    -8.0,
+    -16.0
+   ],
+   "brier_base": 0.06370518067507151,
+   "brier_mod": 0.05855182556682589,
+   "brier_notier": 0.05871731180955698,
+   "obs_gap": -0.0007302325439285245,
+   "gap_mod": 0.0003608241967984621,
+   "gap_notier": -0.016281633643985875
+  }
+ ]
+}
