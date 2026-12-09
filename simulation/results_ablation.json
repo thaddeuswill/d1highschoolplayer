@@ -1,0 +1,136 @@
+{
+ "reps": 200,
+ "seed": 7,
+ "rows": [
+  {
+   "observed": 0.028617021276595746,
+   "predicted": 0.01948817141900247,
+   "ratio": 0.6809992986565919,
+   "brier": 0.023215741417288438,
+   "auc": 0.9213096730407749,
+   "n": 18800,
+   "group": "reference",
+   "name": "no playbook (control arm)"
+  },
+  {
+   "observed": 0.08648936170212766,
+   "predicted": 0.045039638316668545,
+   "ratio": 0.5207535057523792,
+   "brier": 0.06357016875497971,
+   "auc": 0.8937000867039065,
+   "n": 18800,
+   "group": "reference",
+   "name": "full playbook"
+  },
+  {
+   "observed": 0.07191489361702127,
+   "predicted": 0.03582363839277454,
+   "ratio": 0.498139350432072,
+   "brier": 0.05517534389037512,
+   "auc": 0.8952846615742738,
+   "n": 18800,
+   "group": "leave one out",
+   "name": "full playbook minus physical"
+  },
+  {
+   "observed": 0.07585106382978724,
+   "predicted": 0.045039638316668545,
+   "ratio": 0.5937904630809037,
+   "brier": 0.05611734721101288,
+   "auc": 0.8933064205335922,
+   "n": 18800,
+   "group": "leave one out",
+   "name": "full playbook minus skill"
+  },
+  {
+   "observed": 0.07308510638297873,
+   "predicted": 0.039843885341770656,
+   "ratio": 0.545171065811709,
+   "brier": 0.053708520949707524,
+   "auc": 0.9040399319660044,
+   "n": 18800,
+   "group": "leave one out",
+   "name": "full playbook minus academics"
+  },
+  {
+   "observed": 0.051382978723404256,
+   "predicted": 0.02800586056592112,
+   "ratio": 0.5450415927943241,
+   "brier": 0.04081261187603087,
+   "auc": 0.902528111214743,
+   "n": 18800,
+   "group": "leave one out",
+   "name": "full playbook minus exposure"
+  },
+  {
+   "observed": 0.08590425531914894,
+   "predicted": 0.04467421541816598,
+   "ratio": 0.5200465943414987,
+   "brier": 0.06328859155080878,
+   "auc": 0.8935719555267707,
+   "n": 18800,
+   "group": "leave one out",
+   "name": "full playbook minus injury"
+  },
+  {
+   "observed": 0.03648936170212766,
+   "predicted": 0.02459860394755803,
+   "ratio": 0.6741308370467798,
+   "brier": 0.028953848978700687,
+   "auc": 0.9167109279712453,
+   "n": 18800,
+   "group": "add one in",
+   "name": "no-playbook state plus physical"
+  },
+  {
+   "observed": 0.03425531914893617,
+   "predicted": 0.01948817141900247,
+   "ratio": 0.568909351983302,
+   "brier": 0.027924545474997522,
+   "auc": 0.9178578612685915,
+   "n": 18800,
+   "group": "add one in",
+   "name": "no-playbook state plus skill"
+  },
+  {
+   "observed": 0.03409574468085107,
+   "predicted": 0.021961633897443843,
+   "ratio": 0.6441165636067773,
+   "brier": 0.02769542220760014,
+   "auc": 0.9086369930924777,
+   "n": 18800,
+   "group": "add one in",
+   "name": "no-playbook state plus academics"
+  },
+  {
+   "observed": 0.05079787234042553,
+   "predicted": 0.031450910500149705,
+   "ratio": 0.6191383428301722,
+   "brier": 0.03883954796555415,
+   "auc": 0.9111795434508031,
+   "n": 18800,
+   "group": "add one in",
+   "name": "no-playbook state plus exposure"
+  },
+  {
+   "observed": 0.029308510638297872,
+   "predicted": 0.019657509187730817,
+   "ratio": 0.6707099323581477,
+   "brier": 0.02377503139631539,
+   "auc": 0.9210980309788002,
+   "n": 18800,
+   "group": "add one in",
+   "name": "no-playbook state plus injury"
+  },
+  {
+   "observed": 0.13287234042553192,
+   "predicted": 0.045039638316668545,
+   "ratio": 0.33896925554578405,
+   "brier": 0.09946020168716177,
+   "auc": 0.8878863611070429,
+   "n": 18800,
+   "group": "functional form",
+   "name": "full playbook, factor weight x2 in the world"
+  }
+ ]
+}
