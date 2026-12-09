@@ -37,7 +37,7 @@ def brier(p, y): return float(((p - y) ** 2).mean())
 def logloss(p, y): p = np.clip(p, 1e-6, 1 - 1e-6); return float(-(y * np.log(p) + (1 - y) * np.log(1 - p)).mean())
 
 
-def collect(R, seed, arm):
+def collect(R, seed, arm, want_items=False):
     rng = np.random.default_rng(seed); th = sc.thresholds(np.random.default_rng(seed + 1)); items, meta = [], []
     for pos, n in sc.POS_COUNTS.items():
         N = R * n; d = sc.draw_group(pos, N, rng); b = sc.build(pos, d, arm == 'playbook')
@@ -55,7 +55,7 @@ def collect(R, seed, arm):
             meta.append((pos, int(tier[i]), float(prod[i]), bool(signed[i]), pos in SKIP))
     f = tempfile.NamedTemporaryFile('w', suffix='.json', delete=False); json.dump(items, f); f.close()
     pred = np.array(json.loads(subprocess.run(['node', sc.BRIDGE, 'predict3', f.name], capture_output=True, check=True).stdout)); os.unlink(f.name)
-    return pred, meta
+    return (pred, meta, items) if want_items else (pred, meta)
 
 
 def analyse(pred, meta):
@@ -119,6 +119,7 @@ def report(R, seed, adh, res):
           '- If "tier ignored" over-predicts the small-school rows and "plus tier x production" does not, the multipliers are doing their job. That depends on the assumed inflation numbers above: change them and the answer can change.',
           '- Both models under-predict the top production buckets (the odds effect is capped at about x1.9, while production here is very informative: noise sd 11 against a 14-point slope). Real box scores are noisier than this, so the cap is the safer direction.',
           '- The calculator, which was calibrated on the no-playbook cohort, also under-predicts the playbook arm overall (4.5% predicted vs 8.7% signed). That gap existed before the production mod; see REPORT.md.',
+          '- Why the playbook arm is under-predicted is NOT established by this run. One hypothesis: the simulated playbook also builds non-measurable skill, film and visibility, which the calculator can only see through the exposure factors, so it reads the same measurables as less promising than they are. Testing that would need a run with those pieces switched off one at a time.',
           '- This validates the mechanism against an assumed world. It does not validate the 0.78 / 1.00 / 1.12 / 1.24 values against real recruiting data, which this repo does not have.']
     open(os.path.join(OUT, 'REPORT_TIER.md'), 'w').write('\n'.join(L) + '\n')
 
